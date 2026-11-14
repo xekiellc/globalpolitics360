@@ -1,22 +1,42 @@
 {
-  "lastUpdated": "2026-11-14T05:47:27.203Z",
+  "lastUpdated": "2026-11-14T13:16:29.235Z",
   "channelCount": 12,
-  "videoCount": 0,
+  "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 0,
-  "latest": [],
+  "taggedCount": 29,
+  "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cueW91dHVi",
+      "videoId": "Uv2w4VTU-iQ",
+      "show": "All-In Podcast",
+      "title": "Jensen OUT as Nvidia CEO: &quot;Spy&quot; Scandal, Export Restrictions, Market Impact",
+      "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ",
+      "date": "2026-11-14T02:50:18.000Z",
+      "image": "https://i2.ytimg.com/vi/Uv2w4VTU-iQ/hqdefault.jpg",
+      "desc": "(0:00) Bestie intros!\n(1:20) Jensen Huang out as CEO: Spy allegations, classified memo leak, who wanted Jensen out?\n(31:22) Market impact: AI trade, what happens to &quot;The Bank of Nvidia,&quot; China's strategy\n(44:19) Export controls, totalitarian AI risks, China hawks\n(58:26) Who should be Nvid",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    }
+  ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "mU50U913_JA",
-      "show": "Danny Jones Podcast",
-      "title": "NEW Ancient Site Found in North America.",
-      "url": "https://www.youtube.com/watch?v=mU50U913_JA",
-      "date": "2026-11-13T20:00:34.000Z",
-      "image": "https://i2.ytimg.com/vi/mU50U913_JA/hqdefault.jpg",
-      "desc": "Full Episode:",
-      "guestTags": []
+      "videoId": "Uv2w4VTU-iQ",
+      "show": "All-In Podcast",
+      "title": "Jensen OUT as Nvidia CEO: &quot;Spy&quot; Scandal, Export Restrictions, Market Impact",
+      "url": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ",
+      "date": "2026-11-14T02:50:18.000Z",
+      "image": "https://i2.ytimg.com/vi/Uv2w4VTU-iQ/hqdefault.jpg",
+      "desc": "(0:00) Bestie intros!\n(1:20) Jensen Huang out as CEO: Spy allegations, classified memo leak, who wanted Jensen out?\n(31:22) Market impact: AI trade, what happens to &quot;The Bank of Nvidia,&quot; China's strategy\n(44:19) Export controls, totalitarian AI risks, China hawks\n(58:26) Who should be Nvid",
+      "guestTags": [
+        "Jensen Huang"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Jensen Huang": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
