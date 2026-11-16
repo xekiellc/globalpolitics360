@@ -1,7 +1,70 @@
 {
-  "lastUpdated": "2026-11-16T05:47:40.077Z",
+  "lastUpdated": "2026-11-16T15:21:23.668Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "The Dream of the 1990s Is Alive Again in Cybersecurity",
+      "url": "https://www.a16z.news/p/the-dream-of-the-1990s-is-alive-again",
+      "date": "2026-11-16T15:02:26.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/9cd6eef8-bca2-4597-8f0f-9804eea358d6_2842x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Hong Kong to License Crypto Dealers and Custodians by Year-End",
+      "url": "https://bitcoinmagazine.com/news/hong-kong-license-crypto-dealers-custodian",
+      "date": "2026-11-16T14:45:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Hong-Kong-to-License-Crypto-Dealers-and-Custodians-by-Year-End.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Sweden&#8217;s H100 Taps Coinbase Prime and Deribit for Its 3,506 Bitcoin Treasury as It Courts Family Offices",
+      "url": "https://bitcoinmagazine.com/news/h100-coinbase-prime-bitcoin-treasury",
+      "date": "2026-11-16T14:15:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/03/H100-Eyes-Strategic-Bitcoin-Acquisition-to-Triple-its-BTC-Holdings-and-Expand-Institutional-Scale.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strive (ASST) Buys 251 Bitcoin for $17.5 Million as Shares Drop 10% Premarket",
+      "url": "https://bitcoinmagazine.com/news/strive-buys-251-bitcoin-holdings-43404",
+      "date": "2026-11-16T13:55:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Adds-185-Million-in-Bitcoin-as-Holdings-Reach-19000-BTC.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Trades Near $64,000 After Weekend Plunge to $62,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-near-64000-tech",
+      "date": "2026-11-16T13:42:14.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Trades-Near-64000-After-Weekend-Plunge-Below-62000.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strategy (MSTR) Adds 485 Bitcoin for $33.4 Million as It Spends $228 Million Buying Back Preferred Stock",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-485-bitcoin-holdings",
+      "date": "2026-11-16T13:38:30.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/03/Strategy-MSTR-Breaks-13-Week-Bitcoin-Buying-Streak-Holdings-Hold-at-762099-BTC.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Peruvian Bull: The Yen Carry Trade and Bitcoin’s Road to $300k",
+      "url": "https://bitcoinmagazine.com/videos/peruvian-bull-the-yen-carry-trade-and-bitcoins-road-to-300k",
+      "date": "2026-11-15T15:00:05.000Z",
+      "image": "https://www.youtube.com/embed/RsPBmLb6tTY",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Bitcoin Price Falls 14% in a Week to $65,000 as Weekend Selling Breaks Friday&#8217;s Low",
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-crashes-13-percent-65600",
@@ -39,24 +102,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "FutureBit&#8217;s Apollo III Bitcoin Miner Hits Micro Center Shelves in Its First Brick-and-Mortar Launch",
-      "url": "https://bitcoinmagazine.com/news/futurebit-apollo-iii-hits-micro-center-shelves",
-      "date": "2026-11-13T16:39:33.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/02/FutureBit-launches-Apollo-III-U.S.-Engineered-Home-Bitcoin-Miner.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Robinhood&#8217;s Crypto Trading Volume Falls 48% in October as Event Contracts More Than Double",
-      "url": "https://bitcoinmagazine.com/news/robinhood-crypto-volume-falls-48-percent",
-      "date": "2026-11-13T15:30:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/11/Robinhood-Considers-Adding-Bitcoin-as-a-Reserve-Treasury-as-Crypto-Revenue-Surges.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Big Pharma Can Rival Big Software",
       "url": "https://www.a16z.news/p/big-pharma-can-rival-big-software",
       "date": "2026-11-13T15:03:24.000Z",
@@ -66,33 +111,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "Over 300 Pro-Crypto Lawmakers Are Coming Into Congress",
-      "url": "https://bitcoinmagazine.com/videos/over-300-pro-crypto-lawmakers-are-coming-into-congress",
-      "date": "2026-11-13T15:00:13.000Z",
-      "image": "https://img.youtube.com/vi/kqAD0sjfkz0/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "President Trump Taps Two Democrats in Bipartisan Slate of SEC and CFTC Nominees as Both Agencies Run Short-Handed",
-      "url": "https://bitcoinmagazine.com/news/trump-sec-cftc-nominees-bipartisan",
-      "date": "2026-11-13T14:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/President-Trump-Taps-Two-Democrats-in-Bipartisan-Slate-of-SEC-and-CFTC-Nominees-.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Briefly Crashes to $67,500, Lowest Since August, as Dollar Holds 19-Month High",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-near-69100-dollar",
-      "date": "2026-11-13T14:11:44.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Bitcoin-Stocks-Led-By-Strategy-MSTR-Take-a-Beating-as-BTC-Price-Sells-Off-.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Weekly Dose of Optimism #219",
       "url": "https://www.notboring.co/p/weekly-dose-of-optimism-219",
       "date": "2026-11-13T13:59:44.000Z",
@@ -100,15 +118,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Digital Credit: Comparing The Six Bitcoin Preferred Stocks",
-      "url": "https://bitcoinmagazine.com/bitcoin-for-corporations/digital-credit-comparing-the-six-bitcoin-preferred-stocks",
-      "date": "2026-11-13T12:03:47.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/fe4171d8-fca4-4028-b84e-511e4b7d04fb.png",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Super Intelligence-Era Critical Infrastructure Cyber Defense Plan",
@@ -304,15 +313,6 @@
       "url": "https://www.a16z.news/p/ad-50-2026-production-is-deterrence",
       "date": "2026-10-29T14:00:21.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/227e3c8a-83dc-43da-961b-0ed758755ac1_2842x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "The New Security Agenda",
-      "url": "https://www.a16z.news/p/the-new-security-agenda",
-      "date": "2026-10-28T16:00:31.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/5981cd0a-eb7e-4e94-90ca-c001d877d583_2842x1600.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
