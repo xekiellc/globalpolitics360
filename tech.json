@@ -1,7 +1,115 @@
 {
-  "lastUpdated": "2026-11-17T10:26:06.098Z",
+  "lastUpdated": "2026-11-17T20:40:51.001Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Wall Street Bought $4.2B of Bitcoin in Q3: What You Need to Know",
+      "url": "https://bitcoinmagazine.com/videos/wall-street-bought-4-2b-of-bitcoin-in-q3-what-you-need-to-know",
+      "date": "2026-11-17T19:35:45.000Z",
+      "image": "https://img.youtube.com/vi/8OYN9mWcFxg/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Situational Awareness Dumps Bitcoin Miners After Citadel Sale",
+      "url": "https://bitcoinmagazine.com/news/aschenbrenner-fund-dumps-bitcoin-miners",
+      "date": "2026-11-17T18:15:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/08/AI-Hyperscalers-Are-Pricing-Bitcoin-Miners-Off-the-Grid-and-Why-Its-a-Win-Win.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Coinbase Launches ChatGPT Plugin for Trading Bitcoin, Stocks, and Derivatives",
+      "url": "https://bitcoinmagazine.com/news/coinbase-chatgpt-plugin-bitcoin-trading",
+      "date": "2026-11-17T16:45:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-Launches-ChatGPT-Plugin-for-Trading-Bitcoin-Stocks-and-Derivatives-.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Trezor Shipping Partner Breach Exposes 27,000 Orders as Customers Report Scam Calls",
+      "url": "https://bitcoinmagazine.com/news/trezor-skladon-partner-breach-27000-orders",
+      "date": "2026-11-17T16:20:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Trezor-Shipping-Partner-Breach-Exposes-27000-Orders-as-Customers-Report-Scam-Calls.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Wells Fargo More Than Doubles Its Bitcoin ETF Stake to $2.35 Billion",
+      "url": "https://bitcoinmagazine.com/news/wells-fargo-ibit-stake-doubles-strategy-cut",
+      "date": "2026-11-17T16:00:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "The Boring Company & the Future Underground",
+      "url": "https://www.a16z.news/p/the-boring-company-and-the-future",
+      "date": "2026-11-17T15:30:54.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/129013d5-3779-4a09-8176-14bb98c73454_2842x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Goldman Sachs More Than Doubles Its Bitcoin ETF Holdings to $1.28 Billion",
+      "url": "https://bitcoinmagazine.com/news/goldman-sachs-bitcoin-etf-holdings",
+      "date": "2026-11-17T15:19:20.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/3.5-Trillion-Goldman-Sachs-Files-for-Bitcoin-Premium-Income-ETF.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Policy Institute Renames to Finney Foundation for Open Technology",
+      "url": "https://bitcoinmagazine.com/news/bpi-becomes-finney-foundation-open-tech",
+      "date": "2026-11-17T15:17:44.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Pics-52.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Twenty One Capital (XXI) Buys 154 Bitcoin, Its First Purchase of 2026",
+      "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-154-bitcoin",
+      "date": "2026-11-17T15:11:12.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Investing in First Person Labs",
+      "url": "https://www.a16z.news/p/investing-in-first-person-labs",
+      "date": "2026-11-17T15:10:59.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/9ac46ff2-2e02-48a5-96fe-fa9542806a00_1800x945.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Russia Lets Everyday Investors Buy Bitcoin Starting Today",
+      "url": "https://bitcoinmagazine.com/news/russia-retail-bitcoin-buying-starts",
+      "date": "2026-11-17T15:03:29.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Russia-Lets-Everyday-Investors-Buy-Bitcoin-Starting-Today.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "&#8220;We Need to Change Our Management&#8221;: Ricardo Salinas on Mexico&#8217;s Future, Bukele and Bitcoin",
+      "url": "https://bitcoinmagazine.com/business/we-need-to-change-our-management-ricardo-salinas-on-mexicos-future-bukele-and-bitcoin",
+      "date": "2026-11-17T14:54:10.000Z",
+      "image": "https://www.youtube.com/embed/KQ2LK1FzwLw",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Ep 169: Private Equity Legend Geoff Rehnert on the Secret to Bain Capital's Success, AI's Impact on PE, and How to Build an Industry-Leading Firm",
       "url": "https://blog.joelonsdale.com/p/ep-169-private-equity-legend-geoff",
@@ -10,96 +118,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Why Bitcoin’s June Low May Not Be the Bottom — $58K the Key Test",
-      "url": "https://bitcoinmagazine.com/videos/why-bitcoins-june-low-may-not-be-the-bottom-58k-the-key-test",
-      "date": "2026-11-16T21:43:56.000Z",
-      "image": "https://img.youtube.com/vi/vh17bWcjDQM/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Holds Near $65,000 as Nvidia Turmoil Drags Nasdaq Down 2.5%",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-65000-nvidia",
-      "date": "2026-11-16T21:20:36.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/10/Pics-23.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Senate Agriculture Committee to Hear Trump&#8217;s CFTC Nominees Tuesday",
-      "url": "https://bitcoinmagazine.com/news/cftc-nominees-senate-hearing-tuesday",
-      "date": "2026-11-16T20:44:23.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/02/Senate-Democrats-Press-DOJ-Treasury-to-Probe-Binance-Over-Trump-Ties-Iran-Sanctions-Allegations.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Rob Hamilton: The AI “Black Hole” is Pulling Liquidity Away from Bitcoin",
-      "url": "https://bitcoinmagazine.com/videos/rob-hamilton-the-ai-black-hole-is-pulling-liquidity-away-from-bitcoin",
-      "date": "2026-11-16T20:35:17.000Z",
-      "image": "https://img.youtube.com/vi/9EE3F91J1vo/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "T. Rowe Price’s Blue Macellari: Institutions “Not Backing Away” From Bitcoin",
-      "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-institutions-not-backing-away-from-bitcoin",
-      "date": "2026-11-16T19:44:40.000Z",
-      "image": "https://img.youtube.com/vi/H5bi8hBMDTw/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "$36B Wealth Firm Strategist: Bitcoin’s Supercycle Is “Still Intact”",
-      "url": "https://bitcoinmagazine.com/videos/36b-wealth-firm-strategist-bitcoins-supercycle-is-still-intact",
-      "date": "2026-11-16T19:17:14.000Z",
-      "image": "https://img.youtube.com/vi/m7ygyYMe3mg/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "German Bundestag Lets Customs Freeze Crypto Over €100,000 Without a Criminal Case as the Bill Goes to the Bundesrat",
-      "url": "https://bitcoinmagazine.com/news/german-bundestag-crypto-over-100000",
-      "date": "2026-11-16T18:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/German-Bundestag-Lets-Customs-Freeze-Crypto-Over-E100000-Without-a-Criminal-Case-as-the-Bill-Goes-to-the-Bundesrat.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "George Mekhail: Bitcoin’s Price Is a “Distraction” as Wall Street Quietly Accumulates",
-      "url": "https://bitcoinmagazine.com/videos/george-mekhail-bitcoins-price-is-a-distraction-as-wall-street-quietly-accumulates",
-      "date": "2026-11-16T17:15:17.000Z",
-      "image": "https://img.youtube.com/vi/uAvmynMSVhM/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Harvard Holds 3.04 Million Bitcoin ETF Shares Steady",
-      "url": "https://bitcoinmagazine.com/news/harvard-holds-ibit-stake-steady-304-mil",
-      "date": "2026-11-16T16:00:10.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/11/Harvard-Endowments-Biggest-Public-Position-Is-Now-Bitcoin.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Supreme Court Ends Custodia Bank&#8217;s Fight for a Fed Master Account, Leaving the Fed Free to Deny Crypto Banks Access",
-      "url": "https://bitcoinmagazine.com/news/supreme-court-ends-custodia-fed-master",
-      "date": "2026-11-16T15:24:11.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Supreme-Court-Ends-Custodia-Banks-Fight-for-a-Fed-Master-Account-Leaving-the-Fed-Free-to-Deny-Crypto-Banks-Access.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "The Dream of the 1990s Is Alive Again in Cybersecurity",
@@ -300,15 +318,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "Charts of the Week: Job FUD Fades",
-      "url": "https://www.a16z.news/p/charts-of-the-week-job-fud-fades",
-      "date": "2026-10-30T14:09:49.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/5fb357d7-cbbe-4bc1-9d76-432ea8ef9d91_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
       "title": "Weekly Dose of Optimism #217",
       "url": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
       "date": "2026-10-30T12:58:11.000Z",
@@ -316,15 +325,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "AD 50 2026: Production is Deterrence",
-      "url": "https://www.a16z.news/p/ad-50-2026-production-is-deterrence",
-      "date": "2026-10-29T14:00:21.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/227e3c8a-83dc-43da-961b-0ed758755ac1_2842x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
       "title": "Ep 167: The Company That Evaluates the AI Labs — Vals AI CEO Rayan Krishnan on Measuring Frontier Models & the Race to Recursive Self-Improvement",

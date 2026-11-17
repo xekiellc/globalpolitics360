@@ -1,10 +1,36 @@
 {
-  "lastUpdated": "2026-11-17T10:26:10.599Z",
+  "lastUpdated": "2026-11-17T20:40:58.324Z",
   "showCount": 22,
   "episodeCount": 9,
   "archiveCount": 13,
-  "taggedCount": 1886,
+  "taggedCount": 1887,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "JRE MMA Show #189 with Tommy McMililen",
+      "audioUrl": "https://traffic.megaphone.fm/GLT7685860836.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT7685860836.mp3",
+      "date": "2026-11-17T18:00:00.000Z",
+      "duration": "8682",
+      "image": "https://megaphone.imgix.net/podcasts/e4225d06-e238-11f1-8b63-ab796739cefe/image/3af13aedebea55521f19b57a05fbe000.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Joe sits down with Tommy McMillen, a professional mixed martial artist competing in the UFC Featherweight division.www.ufc.com/athlete/tommy-mcmillenwww.youtube.com/@TommyGunMafia\n\n\n\nDownload Uber Eats and order now. http://ubereats.com\n\n\n\nARMRA - 30% off with code: Rogan\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "11/17/26: Nvidia Says Jensen Not Coming Back, AOC Ex Aide On Mistakes She Made, Emma Vigeland On Dem Leadership Fight",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/17bed5a6-029c-42d1-99e9-b505010e6942/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/11-17-26-nvidia-says-jensen-not-coming-back-aoc-ex-aide-on-mistakes-she-made-emma-vigeland-on-dem-leadership-fight",
+      "date": "2026-11-17T16:39:49.000Z",
+      "duration": "3270",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Saagar discuss Nvidia says Jensen Huang is not coming back, AOC ex aide on how to avoid her mistakes, Emma Vigeland on Dem leadership fight. &nbsp; Emma Vigeland: https://www.youtube.com/channel/UC-3jIAlnQmbbVMV6gR7K8aQSaikat Chakrabarti: https://paa.ge/saikat/en &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;w",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "After Party with Emily Jashinsky",
@@ -20,18 +46,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "11/16/26: Trump Missing During FAA Meltdown, Dem Congressman Rejects Jeffries, Van Hollen Schumer Battle Erupts",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/36029086-8747-44aa-b1a0-b5040121d8fe/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/11-16-26-trump-missing-during-faa-meltdown-dem-congressman-rejects-jeffries-van-hollen-schumer-battle-erupts",
-      "date": "2026-11-16T17:49:18.000Z",
-      "duration": "4014",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Saagar discuss Trump completely MIA during FAA crisis, Dem Congressman says no on Jeffries, Chris Van Hollen says Schumer is lying about his support. &nbsp; Derek Thompson: https://www.youtube.com/@PlainEnglishwithDerekThompsonDon Leonard: https://donforohio.com/ &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;w",
-      "guestTags": []
-    },
-    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
       "title": "#357 Payne Lindsey - “He Was the First Monster I Ever Really Encountered”",
@@ -41,18 +55,6 @@
       "duration": "14246",
       "image": "https://megaphone.imgix.net/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Payne Lindsey is a filmmaker, podcast host, and co-founder of Tenderfoot TV, best known for co-creating and hosting the true-crime podcast Up and Vanished. His investigation into the disappearance of Georgia teacher Tara Grinstead brought renewed attention to the long-unsolved case and launched his career in investigative podcasting. He also hosts Atlanta Monster and Radio Rental, and his work has",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "Huberman Lab",
-      "title": "Mushrooms for the Mind &amp; Immune System | Paul Stamets",
-      "audioUrl": "https://traffic.megaphone.fm/SCIM1074623919.mp3",
-      "listenUrl": "https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets",
-      "date": "2026-11-16T09:00:00.000Z",
-      "duration": "8935",
-      "image": "https://megaphone.imgix.net/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Paul Stamets is widely regarded as the father of modern applied mycology for his work on fungi and their applications in human health. We discuss how mushrooms and other fungi affect, and can improve, our immune system; how certain non-psychedelic mushrooms can enhance cognition and brain plasticity; and the use of psilocybin for depression, anxiety, and other mental health conditions, as well as ",
       "guestTags": []
     },
     {
@@ -121,6 +123,32 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "JRE MMA Show #189 with Tommy McMililen",
+      "audioUrl": "https://traffic.megaphone.fm/GLT7685860836.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT7685860836.mp3",
+      "date": "2026-11-17T18:00:00.000Z",
+      "duration": "8682",
+      "image": "https://megaphone.imgix.net/podcasts/e4225d06-e238-11f1-8b63-ab796739cefe/image/3af13aedebea55521f19b57a05fbe000.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Joe sits down with Tommy McMillen, a professional mixed martial artist competing in the UFC Featherweight division.www.ufc.com/athlete/tommy-mcmillenwww.youtube.com/@TommyGunMafia\n\n\n\nDownload Uber Eats and order now. http://ubereats.com\n\n\n\nARMRA - 30% off with code: Rogan\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "11/17/26: Nvidia Says Jensen Not Coming Back, AOC Ex Aide On Mistakes She Made, Emma Vigeland On Dem Leadership Fight",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/17bed5a6-029c-42d1-99e9-b505010e6942/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/11-17-26-nvidia-says-jensen-not-coming-back-aoc-ex-aide-on-mistakes-she-made-emma-vigeland-on-dem-leadership-fight",
+      "date": "2026-11-17T16:39:49.000Z",
+      "duration": "3270",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Saagar discuss Nvidia says Jensen Huang is not coming back, AOC ex aide on how to avoid her mistakes, Emma Vigeland on Dem leadership fight. &nbsp; Emma Vigeland: https://www.youtube.com/channel/UC-3jIAlnQmbbVMV6gR7K8aQSaikat Chakrabarti: https://paa.ge/saikat/en &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;w",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "After Party with Emily Jashinsky",
       "title": "The TRUTH About Trump Corruption, &quot;Call Her Daddy&quot; Drama &amp; COVID&apos;s Lasting Damage, with Jennifer Sey",
@@ -135,18 +163,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "11/16/26: Trump Missing During FAA Meltdown, Dem Congressman Rejects Jeffries, Van Hollen Schumer Battle Erupts",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/36029086-8747-44aa-b1a0-b5040121d8fe/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/11-16-26-trump-missing-during-faa-meltdown-dem-congressman-rejects-jeffries-van-hollen-schumer-battle-erupts",
-      "date": "2026-11-16T17:49:18.000Z",
-      "duration": "4014",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Saagar discuss Trump completely MIA during FAA crisis, Dem Congressman says no on Jeffries, Chris Van Hollen says Schumer is lying about his support. &nbsp; Derek Thompson: https://www.youtube.com/@PlainEnglishwithDerekThompsonDon Leonard: https://donforohio.com/ &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;w",
-      "guestTags": []
-    },
-    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
       "title": "#357 Payne Lindsey - “He Was the First Monster I Ever Really Encountered”",
@@ -156,18 +172,6 @@
       "duration": "14246",
       "image": "https://megaphone.imgix.net/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Payne Lindsey is a filmmaker, podcast host, and co-founder of Tenderfoot TV, best known for co-creating and hosting the true-crime podcast Up and Vanished. His investigation into the disappearance of Georgia teacher Tara Grinstead brought renewed attention to the long-unsolved case and launched his career in investigative podcasting. He also hosts Atlanta Monster and Radio Rental, and his work has",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "Huberman Lab",
-      "title": "Mushrooms for the Mind &amp; Immune System | Paul Stamets",
-      "audioUrl": "https://traffic.megaphone.fm/SCIM1074623919.mp3",
-      "listenUrl": "https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets",
-      "date": "2026-11-16T09:00:00.000Z",
-      "duration": "8935",
-      "image": "https://megaphone.imgix.net/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Paul Stamets is widely regarded as the father of modern applied mycology for his work on fungi and their applications in human health. We discuss how mushrooms and other fungi affect, and can improve, our immune system; how certain non-psychedelic mushrooms can enhance cognition and brain plasticity; and the use of psilocybin for depression, anxiety, and other mental health conditions, as well as ",
       "guestTags": []
     },
     {
@@ -285,15 +289,16 @@
     }
   ],
   "guestIndex": {
+    "Jensen Huang": [
+      "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "aHR0cHM6Ly9wZHN0LmZtL2Uv",
+      "aHR0cHM6Ly9qb2hua2lyaWFr"
+    ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
     ],
     "Julian Dorey": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly9wZHN0LmZtL2Uv",
-      "aHR0cHM6Ly9qb2hua2lyaWFr"
     ]
   }
 }
