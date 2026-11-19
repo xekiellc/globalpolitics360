@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-11-18T21:45:10.538Z",
+  "lastUpdated": "2026-11-19T03:01:28.034Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bloomberg’s James Seyffart: Wall Street Bought $4.2 BILLION BTC in Q3",
+      "url": "https://bitcoinmagazine.com/videos/bloombergs-james-seyffart-wall-street-bought-4-2-billion-btc-in-q3",
+      "date": "2026-11-19T00:30:11.000Z",
+      "image": "https://img.youtube.com/vi/XAtlh-ynMOY/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin: It’s So Over",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-its-so-over",
+      "date": "2026-11-18T23:20:31.000Z",
+      "image": "https://img.youtube.com/vi/sFN2dXEVQW0/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Ep 170: Roger Zakheim on What Historians Get Wrong About Reagan & How His Military Buildup Won the Cold War",
+      "url": "https://blog.joelonsdale.com/p/ep-170-roger-zakheim-on-what-historians",
+      "date": "2026-11-18T22:04:37.000Z",
+      "image": "",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Saifedean Ammous: AI Could Be “Massively Overvalued” as Bitcoin Starts “Its Own Run”",
       "url": "https://bitcoinmagazine.com/videos/saifedean-ammous-ai-could-be-massively-overvalued-as-bitcoin-starts-its-own-run",
@@ -93,33 +120,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Bitcoin Price Trades Near $64,000 as Fed&#8217;s Waller Floats Half-Point Hike",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-near-64000-waller",
-      "date": "2026-11-18T14:09:47.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "South Korea Set to Let 3,500 Companies Buy Bitcoin, Report Says",
-      "url": "https://bitcoinmagazine.com/news/south-korea-companies-buy-bitcoin",
-      "date": "2026-11-18T14:05:41.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/South-Korea-Corporate-Bitcoin-Investing-3500-Companies.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "AI Didn’t Make You Irrelevant",
-      "url": "https://metatrends.substack.com/p/ai-didnt-make-you-irrelevant",
-      "date": "2026-11-17T18:06:12.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!aS2E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d72dce0-c477-4e76-8bec-b320654def3a_1732x908.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "The Boring Company & the Future Underground",
       "url": "https://www.a16z.news/p/the-boring-company-and-the-future",
       "date": "2026-11-17T15:30:54.000Z",
@@ -156,15 +156,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "Three Lessons I Learned From the XPRIZE Board",
-      "url": "https://metatrends.substack.com/p/three-lessons-i-learned-from-the",
-      "date": "2026-11-14T16:17:59.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!wg6j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F317e4ecf-8017-42a2-988e-578d7a2af2ee_1080x643.jpeg",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "Big Pharma Can Rival Big Software",
       "url": "https://www.a16z.news/p/big-pharma-can-rival-big-software",
       "date": "2026-11-13T15:03:24.000Z",
@@ -190,15 +181,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Continuous Blood Markers: The Future of AI-Driven Healthcare",
-      "url": "https://metatrends.substack.com/p/can-a-patch-do-for-hormones-what",
-      "date": "2026-11-12T16:36:11.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!RPNe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2783f28a-f26d-4b97-9835-8b8784eb8708_1731x908.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     },
     {
       "title": "Gaming’s Next Origin Stories",
@@ -235,15 +217,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Civil Unrest, Tech Disruption: We’ve Seen This Before... Many Times",
-      "url": "https://metatrends.substack.com/p/weve-seen-this-before-many-times",
-      "date": "2026-11-09T16:05:30.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!74lA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b44fe33-60a2-45c3-9888-565c47a2a18a_1548x874.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     },
     {
       "title": "America Can Build Again. Here’s How",
@@ -291,15 +264,6 @@
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     },
     {
-      "title": "The 2026 Holiday Gift Guide",
-      "url": "https://metatrends.substack.com/p/the-2026-holiday-gift-guide",
-      "date": "2026-11-05T20:37:20.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!dEc6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb55f57a5-319e-4fc1-9a5f-12a6cbc55f48_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "The Exploit Was the Bottleneck",
       "url": "https://www.a16z.news/p/the-exploit-was-the-bottleneck",
       "date": "2026-11-05T15:01:00.000Z",
@@ -345,15 +309,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "You’re Going to Own a Piece of AI",
-      "url": "https://metatrends.substack.com/p/youre-going-to-own-a-piece-of-ai",
-      "date": "2026-11-02T16:31:11.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!gPEO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c718719-b3cc-4a69-81e0-6764be94f4b3_1672x941.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "Investing in Tutor Intelligence",
       "url": "https://www.a16z.news/p/investing-in-tutor-intelligence",
       "date": "2026-11-02T16:05:44.000Z",
@@ -361,6 +316,51 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "How AI Applications Earn Their Premium",
+      "url": "https://www.a16z.news/p/how-ai-applications-earn-their-premium",
+      "date": "2026-11-02T15:03:05.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/bab5f10e-8b35-4ef2-82b7-499bc59e18d3_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Weekly Dose of Optimism #217",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
+      "date": "2026-10-30T12:58:11.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!ackd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafeeeae9-e9c1-4b14-ba90-28b1570876d6_960x540.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Ep 167: The Company That Evaluates the AI Labs — Vals AI CEO Rayan Krishnan on Measuring Frontier Models & the Race to Recursive Self-Improvement",
+      "url": "https://blog.joelonsdale.com/p/ep-167-the-company-that-evaluates",
+      "date": "2026-10-26T16:03:17.000Z",
+      "image": "",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
+    {
+      "title": "Weekly Dose of Optimism #216",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-216",
+      "date": "2026-10-23T12:34:23.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!Bn1Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09da3252-73fa-4da5-b9b0-104134b78d9e_960x540.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Weekly Dose of Optimism #215",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-215",
+      "date": "2026-10-16T12:47:12.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!njVS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f6561ff-5efb-4924-99b3-3f4545f8e85c_960x540.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
