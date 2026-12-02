@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-02T17:25:37.932Z",
+  "lastUpdated": "2026-12-02T18:16:34.238Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2212,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2590 - Helen Andrews",
+      "audioUrl": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+      "date": "2026-12-02T18:00:00.000Z",
+      "duration": "9598",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/4ffc02ac-ede2-11f1-a0c8-17ecffe13d64/image/f6784279c0b89b023d3f9f2eb9c72c9d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Helen Andrews is a writer and political commentator. She is a former senior editor at \"The American Conservative\" and former managing editor of the \"Washington Examiner.\" She is the author of \"Boomers: The Men and Women Who Promised Freedom and Delivered Disaster.\"www.penguinrandomhouse.com/books/617494/boomers-by-helen-andrews/&amp;nbsp;&amp;nbsp;www.herandrews.com\n\n\n\nPerplexity: Download the app",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
       "show": "Breaking Points",
@@ -55,18 +67,6 @@
       "duration": "3:48:01",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTr",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2589 - Bobby Lee",
-      "audioUrl": "https://traffic.megaphone.fm/GLT5209042220.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT5209042220.mp3",
-      "date": "2026-12-01T18:00:00.000Z",
-      "duration": "6567",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Bobby Lee is a comedian and actor who hosts \"Bad Friends\" with Andrew Santino and \"TigerBelly\" with Khalyla Kuhn. His new special, \"Finally,\" is streaming on Hulu.www.hulu.com/movie/bobby-lee-finally&amp;nbsp;&amp;nbsp;www.youtube.com/@BadFriends&amp;nbsp;&amp;nbsp;www.youtube.com/tigerbelly&amp;nbsp;&amp;nbsp;www.thetigerbelly.com&amp;nbsp;&amp;nbsp;www.bobbylee.live\n\n\n\nPerplexity: Download the a",
       "guestTags": []
     },
     {
@@ -136,6 +136,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2590 - Helen Andrews",
+      "audioUrl": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+      "date": "2026-12-02T18:00:00.000Z",
+      "duration": "9598",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/4ffc02ac-ede2-11f1-a0c8-17ecffe13d64/image/f6784279c0b89b023d3f9f2eb9c72c9d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Helen Andrews is a writer and political commentator. She is a former senior editor at \"The American Conservative\" and former managing editor of the \"Washington Examiner.\" She is the author of \"Boomers: The Men and Women Who Promised Freedom and Delivered Disaster.\"www.penguinrandomhouse.com/books/617494/boomers-by-helen-andrews/&amp;nbsp;&amp;nbsp;www.herandrews.com\n\n\n\nPerplexity: Download the app",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
       "show": "Breaking Points",
       "title": "12/2/26: Trump Praises Schumer, Trump Doubles Down On Jensen, JFK Expert On Breakthrough Report",
@@ -185,18 +197,6 @@
       "duration": "3:48:01",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTr",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2589 - Bobby Lee",
-      "audioUrl": "https://traffic.megaphone.fm/GLT5209042220.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT5209042220.mp3",
-      "date": "2026-12-01T18:00:00.000Z",
-      "duration": "6567",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Bobby Lee is a comedian and actor who hosts \"Bad Friends\" with Andrew Santino and \"TigerBelly\" with Khalyla Kuhn. His new special, \"Finally,\" is streaming on Hulu.www.hulu.com/movie/bobby-lee-finally&amp;nbsp;&amp;nbsp;www.youtube.com/@BadFriends&amp;nbsp;&amp;nbsp;www.youtube.com/tigerbelly&amp;nbsp;&amp;nbsp;www.thetigerbelly.com&amp;nbsp;&amp;nbsp;www.bobbylee.live\n\n\n\nPerplexity: Download the a",
       "guestTags": []
     },
     {
