@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-02T18:16:34.238Z",
+  "lastUpdated": "2026-12-02T20:16:49.201Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2212,
+  "taggedCount": 2213,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "TRIGGERnometry",
+      "title": "Hunter Biden: \"I Was Stupid and Greedy, Not Corrupt!\"",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT5427280906.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT5427280906.mp3",
+      "date": "2026-12-02T19:00:00.000Z",
+      "duration": "7259",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/d7af2670-ee4b-11f1-8509-d733c849d64d/image/b8e425dbc04b8d02cd9149fbf3250330.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Triggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- Shopify! Sign up for a $1 per month trial at https://www.shopify.co.uk/trigger/\n\n\n- Detect early signs of 1,000+ conditions. Click https://superpower.com \n\n- Take 10 minutes to get life insurance cover today, through Ethos. Get your free quote at https://ethos.com/trigger \n\n- Venice gives you the best ",
+      "guestTags": [
+        "Konstantin Kisin"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
@@ -47,8 +61,8 @@
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "Democracy In Action",
-      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIhdtb20tY29udGVudC1lbmdpbmUGOgZFVA%3D%3D--f9245815727873dd9792e996c7ac5280a2bd0088",
-      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIhdtb20tY29udGVudC1lbmdpbmUGOgZFVA%3D%3D--f9245815727873dd9792e996c7ac5280a2bd0088",
+      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
       "date": "2026-12-02T01:00:00.000Z",
       "duration": "01:04:05",
       "image": "https://content.production.cdn.art19.com/images/58/c6/4c/d7/58c64cd7-06b6-4551-96b7-78bce707edb3/68c6c2996c8c3d2e5e32164994cdb0e171a5fb3578b1d891271ba6909be584bdaff64b885bf17a22d144592171903b8289cf0319a99cea2447af6896a547584a.jpeg",
@@ -80,20 +94,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "TRIGGERnometry",
-      "title": "Andy Burnham Is Taking Britain Back Into Europe - Konstantin Kisin",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT2471677535.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT2471677535.mp3",
-      "date": "2026-12-01T13:00:00.000Z",
-      "duration": "790",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/8ddc113c-ed6c-11f1-8b88-4facff42a7b2/image/ddfc8557b32ee953c6947a037f2c0490.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Andy Burnham Is Taking Britain Back Into Europe - Konstantin Kisin\n\n\nTriggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- We use Ground News to escape the echo chamber and stay fully informed. Go to https://ground.news/triggernometry to save 40% on the Ground News unlimited access Vantage plan.\n\n- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\n\nK",
-      "guestTags": [
-        "Konstantin Kisin"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
@@ -136,6 +136,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "TRIGGERnometry",
+      "title": "Hunter Biden: \"I Was Stupid and Greedy, Not Corrupt!\"",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT5427280906.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT5427280906.mp3",
+      "date": "2026-12-02T19:00:00.000Z",
+      "duration": "7259",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/d7af2670-ee4b-11f1-8509-d733c849d64d/image/b8e425dbc04b8d02cd9149fbf3250330.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Triggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- Shopify! Sign up for a $1 per month trial at https://www.shopify.co.uk/trigger/\n\n\n- Detect early signs of 1,000+ conditions. Click https://superpower.com \n\n- Take 10 minutes to get life insurance cover today, through Ethos. Get your free quote at https://ethos.com/trigger \n\n- Venice gives you the best ",
+      "guestTags": [
+        "Konstantin Kisin"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
       "title": "#2590 - Helen Andrews",
@@ -177,8 +191,8 @@
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "Democracy In Action",
-      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIhdtb20tY29udGVudC1lbmdpbmUGOgZFVA%3D%3D--f9245815727873dd9792e996c7ac5280a2bd0088",
-      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIhdtb20tY29udGVudC1lbmdpbmUGOgZFVA%3D%3D--f9245815727873dd9792e996c7ac5280a2bd0088",
+      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/8243c162-d293-4f4a-88fc-f0599a846f76.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
       "date": "2026-12-02T01:00:00.000Z",
       "duration": "01:04:05",
       "image": "https://content.production.cdn.art19.com/images/58/c6/4c/d7/58c64cd7-06b6-4551-96b7-78bce707edb3/68c6c2996c8c3d2e5e32164994cdb0e171a5fb3578b1d891271ba6909be584bdaff64b885bf17a22d144592171903b8289cf0319a99cea2447af6896a547584a.jpeg",
@@ -210,20 +224,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "TRIGGERnometry",
-      "title": "Andy Burnham Is Taking Britain Back Into Europe - Konstantin Kisin",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT2471677535.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT2471677535.mp3",
-      "date": "2026-12-01T13:00:00.000Z",
-      "duration": "790",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/8ddc113c-ed6c-11f1-8b88-4facff42a7b2/image/ddfc8557b32ee953c6947a037f2c0490.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Andy Burnham Is Taking Britain Back Into Europe - Konstantin Kisin\n\n\nTriggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- We use Ground News to escape the echo chamber and stay fully informed. Go to https://ground.news/triggernometry to save 40% on the Ground News unlimited access Vantage plan.\n\n- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\n\nK",
-      "guestTags": [
-        "Konstantin Kisin"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
@@ -301,14 +301,14 @@
     }
   ],
   "guestIndex": {
+    "Konstantin Kisin": [
+      "aHR0cHM6Ly93d3cucG9kdHJh"
+    ],
     "Jensen Huang": [
       "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ],
     "Dave Smith": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
-    ],
-    "Konstantin Kisin": [
-      "aHR0cHM6Ly93d3cucG9kdHJh"
     ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
