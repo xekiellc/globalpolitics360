@@ -1,7 +1,70 @@
 {
-  "lastUpdated": "2026-12-03T18:16:54.306Z",
+  "lastUpdated": "2026-12-03T20:16:45.449Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
+      "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
+      "date": "2026-12-03T20:15:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Holds-19864-BTC-With-No-New-Purchases-Last-Week-Balance-Sheet-Hits-141.7M-Cash-.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
+      "url": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
+      "date": "2026-12-03T20:05:42.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
+      "url": "https://bitcoinmagazine.com/videos/brandon-green-bitcoin-faces-a-final-boss-moment-in-ai-breaking-cryptography",
+      "date": "2026-12-03T20:00:30.000Z",
+      "image": "https://img.youtube.com/vi/TPhUB-c7XF0/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff",
+      "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff",
+      "date": "2026-12-03T20:00:01.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Coinbase CEO Brian Armstrong Declares &#8216;Code Red&#8217; on Post-Quantum Protections",
+      "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
+      "date": "2026-12-03T19:09:51.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/02/Coinbase-CEO-Brian-Armstrong-Addresses-Paper-Bitcoin-Claims-Claims-Bitcoin-ETFs-Are-Fully-Backed.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact",
+      "url": "https://bitcoinmagazine.com/videos/hedgeye-cio-john-mcnamara-bitcoin-market-bracing-for-quantum-impact",
+      "date": "2026-12-03T19:00:13.000Z",
+      "image": "https://img.youtube.com/vi/EjAqgEjF5Xk/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Infinite Hands: Healthcare’s Robotics Moment",
+      "url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+      "date": "2026-12-03T18:30:55.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/8623302d-9b59-44ae-b4db-2f511734e311_1456x728.webp",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
     {
       "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
       "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
@@ -43,60 +106,6 @@
       "url": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
       "date": "2026-12-03T14:45:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/GoMining-Buys-First-Company-Owned-Bitcoin-Mine-in-Texas-for-7-Million.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
-      "url": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
-      "date": "2026-12-03T14:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Wallets-Dormant-Since-2009-Move-800-BTC-Amid-Quantum-Fears.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Sinks Below Average Holder&#8217;s Cost Basis, First Time Since 2023",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-realized-price",
-      "date": "2026-12-03T13:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Sinks-Below-Average-Holders-Cost-Basis-First-Time-Since-2023.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears",
-      "url": "https://bitcoinmagazine.com/markets/cybersecurity-stocks-jump-bitcoin-sinks-quantum",
-      "date": "2026-12-03T13:30:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Cybersecurity-Stocks-Jump-as-Bitcoin-Sinks-on-Quantum-Encryption-Fears.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Miners Squeezed as Hashprice Sinks Nearly 30% as Bitcoin Crashes and Difficulty Cut Nears",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-miners-hashprice-difficulty-cut",
-      "date": "2026-12-03T13:25:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Miners-Squeezed-as-Hashprice-Sinks-Nearly-30-as-Bitcoin-Crashes-and-Difficulty-Cut-Nears.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Coinbase, Binance and Elon Musk Push Back on Bitcoin Quantum Panic",
-      "url": "https://bitcoinmagazine.com/news/coinbase-binance-musk-push-back",
-      "date": "2026-12-03T13:10:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Binance-and-Elon-Musk-Push-Back-on-Bitcoin-Quantum-Panic.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
-      "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
-      "date": "2026-12-03T12:55:28.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/01/Michael-Saylors-Strategy-MSTR-Spends-2.13-Billion-to-Buy-22305-Bitcoin.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Continuous Blood Markers: The Future of AI-Driven Healthcare",
-      "url": "https://metatrends.substack.com/p/can-a-patch-do-for-hormones-what",
-      "date": "2026-11-12T16:36:11.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!RPNe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2783f28a-f26d-4b97-9835-8b8784eb8708_1731x908.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     }
   ]
 }
