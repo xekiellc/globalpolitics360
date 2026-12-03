@@ -1,10 +1,36 @@
 {
-  "lastUpdated": "2026-12-03T16:16:41.020Z",
+  "lastUpdated": "2026-12-03T18:16:54.306Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2215,
+  "taggedCount": 2217,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2591 - Derek, More Plates More Dates",
+      "audioUrl": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+      "date": "2026-12-03T18:00:00.000Z",
+      "duration": "9110",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health.www.youtube.com/@marekhealth&amp;nbsp;&amp;nbsp;www.youtube.com/@MorePlatesMoreDates&amp;nbsp;&amp;nbsp;www.marekhealth.com&amp;nbsp;&amp;nbsp;www.moreplatesmoredates.com\n\n\n\n\nLearn more about your ad",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/3/26: Thomas Massie Reveals Hidden Epstein Files, Jensen Thrown Under The Bus, Mearsheimer On Trump Panicking On Iran",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/fa991f5e-6df8-4385-a1bb-b515010fc32c/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-3-26-thomas-massie-reveals-hidden-epstein-files-jensen-thrown-under-the-bus-mearsheimer-on-trump-panicking-on-iran",
+      "date": "2026-12-03T16:39:13.000Z",
+      "duration": "4076",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Saagar discuss Thomas Massie reveals hidden Epstein files, Jensen's #2 throws him under the bus, Mearsheimer on Iran's escalation as Trump panics. &nbsp; Thomas Massie: https://x.com/RepThomasMassieJohn Mearsheimer: https://www.youtube.com/@JohnMearsheimer &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.brea",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
@@ -16,20 +42,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Chase Rice is a chart-topping country singer-songwriter whose unconventional journey has taken him from playing football at the University of North Carolina to playing music around the world, all while navigating grief, addiction and discovering who he truly is as a man. A co-writer of the Diamond-certified Florida Georgia Line hit “Cruise,” Rice has earned two No. 1 country radio singles as a rec",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "Libya’s Security Playbook: Terrorism, Hostage Negotiations & Regional Power Struggles | Osama Alshhoumi",
-      "audioUrl": "https://traffic.megaphone.fm/APO4997971962.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Libyas-Security-Playbook-Terrorism--Hostage-Negotiations--Regional-Power-Struggles--Osama-Alshhoumi-e3tf2hv",
-      "date": "2026-12-03T11:00:00.000Z",
-      "duration": "01:04:42",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796270010957-847f186c32db68.jpg",
-      "desc": "What is really happening inside Libya, and how much of the country’s instability is being driven by forces beyond its borders?On this episode of The Watch Floor, I sit down with my dear friend Osama Alshhoumi, a Libyan engineer by trade, citizen journalist, and founder of the Hesperides Center for Security and Strategic Studies, a London-based open-source research initiative focused on regional se",
-      "guestTags": [
-        "Sarah Adams"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -57,20 +69,6 @@
       "desc": "Emily Jashinsky breaks down the newly released USAID files and what they reveal about government efforts to combat so-called disinformation, and reviews the new film “Wild Horse Nine,” exploring its fascinating connections to the JFK assassination records. Then, Emily is joined by digital creator Brittany Xavier to discuss a major development in the MAHA movement, the growing generational divide o",
       "guestTags": [
         "Emily Jashinsky"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/2/26: Trump Praises Schumer, Trump Doubles Down On Jensen, JFK Expert On Breakthrough Report",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/2ec7f344-46bc-4954-9d7f-b5140112ac1a/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-2-26-trump-praises-schumer-trump-doubles-down-on-jensen-jfk-expert-on-breakthrough-report",
-      "date": "2026-12-02T16:49:33.000Z",
-      "duration": "4062",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Ryan and Emily discuss Trump praises Schumer for winning Dem leadership, Trump doubles down on support for Jensen return, JFK expert on major breakthrough in new report. &nbsp; Jefferson Morley: https://jfkfacts.substack.com/ &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: ht",
-      "guestTags": [
-        "Jensen Huang"
       ]
     },
     {
@@ -136,6 +134,32 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2591 - Derek, More Plates More Dates",
+      "audioUrl": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+      "date": "2026-12-03T18:00:00.000Z",
+      "duration": "9110",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health.www.youtube.com/@marekhealth&amp;nbsp;&amp;nbsp;www.youtube.com/@MorePlatesMoreDates&amp;nbsp;&amp;nbsp;www.marekhealth.com&amp;nbsp;&amp;nbsp;www.moreplatesmoredates.com\n\n\n\n\nLearn more about your ad",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/3/26: Thomas Massie Reveals Hidden Epstein Files, Jensen Thrown Under The Bus, Mearsheimer On Trump Panicking On Iran",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/fa991f5e-6df8-4385-a1bb-b515010fc32c/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-3-26-thomas-massie-reveals-hidden-epstein-files-jensen-thrown-under-the-bus-mearsheimer-on-trump-panicking-on-iran",
+      "date": "2026-12-03T16:39:13.000Z",
+      "duration": "4076",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Saagar discuss Thomas Massie reveals hidden Epstein files, Jensen's #2 throws him under the bus, Mearsheimer on Iran's escalation as Trump panics. &nbsp; Thomas Massie: https://x.com/RepThomasMassieJohn Mearsheimer: https://www.youtube.com/@JohnMearsheimer &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.brea",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
       "title": "#362 Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years",
@@ -146,20 +170,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Chase Rice is a chart-topping country singer-songwriter whose unconventional journey has taken him from playing football at the University of North Carolina to playing music around the world, all while navigating grief, addiction and discovering who he truly is as a man. A co-writer of the Diamond-certified Florida Georgia Line hit “Cruise,” Rice has earned two No. 1 country radio singles as a rec",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "Libya’s Security Playbook: Terrorism, Hostage Negotiations & Regional Power Struggles | Osama Alshhoumi",
-      "audioUrl": "https://traffic.megaphone.fm/APO4997971962.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Libyas-Security-Playbook-Terrorism--Hostage-Negotiations--Regional-Power-Struggles--Osama-Alshhoumi-e3tf2hv",
-      "date": "2026-12-03T11:00:00.000Z",
-      "duration": "01:04:42",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796270010957-847f186c32db68.jpg",
-      "desc": "What is really happening inside Libya, and how much of the country’s instability is being driven by forces beyond its borders?On this episode of The Watch Floor, I sit down with my dear friend Osama Alshhoumi, a Libyan engineer by trade, citizen journalist, and founder of the Hesperides Center for Security and Strategic Studies, a London-based open-source research initiative focused on regional se",
-      "guestTags": [
-        "Sarah Adams"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -187,20 +197,6 @@
       "desc": "Emily Jashinsky breaks down the newly released USAID files and what they reveal about government efforts to combat so-called disinformation, and reviews the new film “Wild Horse Nine,” exploring its fascinating connections to the JFK assassination records. Then, Emily is joined by digital creator Brittany Xavier to discuss a major development in the MAHA movement, the growing generational divide o",
       "guestTags": [
         "Emily Jashinsky"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/2/26: Trump Praises Schumer, Trump Doubles Down On Jensen, JFK Expert On Breakthrough Report",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/2ec7f344-46bc-4954-9d7f-b5140112ac1a/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-2-26-trump-praises-schumer-trump-doubles-down-on-jensen-jfk-expert-on-breakthrough-report",
-      "date": "2026-12-02T16:49:33.000Z",
-      "duration": "4062",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Ryan and Emily discuss Trump praises Schumer for winning Dem leadership, Trump doubles down on support for Jensen return, JFK expert on major breakthrough in new report. &nbsp; Jefferson Morley: https://jfkfacts.substack.com/ &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: ht",
-      "guestTags": [
-        "Jensen Huang"
       ]
     },
     {
@@ -301,17 +297,14 @@
     }
   ],
   "guestIndex": {
-    "Sarah Adams": [
-      "aHR0cHM6Ly90cmFmZmljLm1l"
+    "Jensen Huang": [
+      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ],
     "Dave Smith": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ]
   }
 }
