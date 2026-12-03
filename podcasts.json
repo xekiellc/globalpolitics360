@@ -1,33 +1,35 @@
 {
-  "lastUpdated": "2026-12-03T10:16:43.200Z",
+  "lastUpdated": "2026-12-03T12:16:48.151Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2214,
+  "taggedCount": 2215,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Theo Von - This Past Weekend",
-      "title": "#698 - It's Not Over",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER4271476161.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER4271476161.mp3",
-      "date": "2026-12-03T10:08:00.000Z",
-      "duration": "4718",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/1777be5a-eef8-11f1-bc7d-fbf4b9e5d7b3/image/63a266a4f6398bb76c669abcf0ad96a1.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Theo is back with a solo episode to talk about holiday-themed peptides, a questionable encounter at the massage parlor, and his thoughts on the viral “it’s over” memes. He also responds to some of your voicemails, and gets an update from a caller 6 years later.&amp;nbsp;\n\n-------------------------------------------------\n\nTour Dates! https://theovon.com/tour\n\nNew Merch: https://www.theovonstore.co",
+      "show": "Shawn Ryan Show",
+      "title": "#362 Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8602131972.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8602131972.mp3",
+      "date": "2026-12-03T11:00:00.000Z",
+      "duration": "12247",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Chase Rice is a chart-topping country singer-songwriter whose unconventional journey has taken him from playing football at the University of North Carolina to playing music around the world, all while navigating grief, addiction and discovering who he truly is as a man. A co-writer of the Diamond-certified Florida Georgia Line hit “Cruise,” Rice has earned two No. 1 country radio singles as a rec",
       "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "Huberman Lab",
-      "title": "Essentials: How to Build Physical Fitness &amp; Endurance | Dr. Andy Galpin",
-      "audioUrl": "https://traffic.megaphone.fm/SCIM4573943508.mp3",
-      "listenUrl": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
-      "date": "2026-12-03T09:00:00.000Z",
-      "duration": "2251",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/d29eb22c-eed2-11f1-9667-ffd468a1d16b/image/c939ff80ce31857dd7c3855498b342f4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss the science of endurance training and practical strategies to improve cardiovascular fitness and metabolic flexibility. We explain how to select exercises and incorp",
-      "guestTags": []
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Libya’s Security Playbook: Terrorism, Hostage Negotiations & Regional Power Struggles | Osama Alshhoumi",
+      "audioUrl": "https://traffic.megaphone.fm/APO4997971962.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Libyas-Security-Playbook-Terrorism--Hostage-Negotiations--Regional-Power-Struggles--Osama-Alshhoumi-e3tf2hv",
+      "date": "2026-12-03T11:00:00.000Z",
+      "duration": "01:04:42",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796270010957-847f186c32db68.jpg",
+      "desc": "What is really happening inside Libya, and how much of the country’s instability is being driven by forces beyond its borders?On this episode of The Watch Floor, I sit down with my dear friend Osama Alshhoumi, a Libyan engineer by trade, citizen journalist, and founder of the Hesperides Center for Security and Strategic Studies, a London-based open-source research initiative focused on regional se",
+      "guestTags": [
+        "Sarah Adams"
+      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -135,27 +137,29 @@
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Theo Von - This Past Weekend",
-      "title": "#698 - It's Not Over",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER4271476161.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER4271476161.mp3",
-      "date": "2026-12-03T10:08:00.000Z",
-      "duration": "4718",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/1777be5a-eef8-11f1-bc7d-fbf4b9e5d7b3/image/63a266a4f6398bb76c669abcf0ad96a1.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Theo is back with a solo episode to talk about holiday-themed peptides, a questionable encounter at the massage parlor, and his thoughts on the viral “it’s over” memes. He also responds to some of your voicemails, and gets an update from a caller 6 years later.&amp;nbsp;\n\n-------------------------------------------------\n\nTour Dates! https://theovon.com/tour\n\nNew Merch: https://www.theovonstore.co",
+      "show": "Shawn Ryan Show",
+      "title": "#362 Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8602131972.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8602131972.mp3",
+      "date": "2026-12-03T11:00:00.000Z",
+      "duration": "12247",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Chase Rice is a chart-topping country singer-songwriter whose unconventional journey has taken him from playing football at the University of North Carolina to playing music around the world, all while navigating grief, addiction and discovering who he truly is as a man. A co-writer of the Diamond-certified Florida Georgia Line hit “Cruise,” Rice has earned two No. 1 country radio singles as a rec",
       "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "Huberman Lab",
-      "title": "Essentials: How to Build Physical Fitness &amp; Endurance | Dr. Andy Galpin",
-      "audioUrl": "https://traffic.megaphone.fm/SCIM4573943508.mp3",
-      "listenUrl": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
-      "date": "2026-12-03T09:00:00.000Z",
-      "duration": "2251",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/d29eb22c-eed2-11f1-9667-ffd468a1d16b/image/c939ff80ce31857dd7c3855498b342f4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss the science of endurance training and practical strategies to improve cardiovascular fitness and metabolic flexibility. We explain how to select exercises and incorp",
-      "guestTags": []
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Libya’s Security Playbook: Terrorism, Hostage Negotiations & Regional Power Struggles | Osama Alshhoumi",
+      "audioUrl": "https://traffic.megaphone.fm/APO4997971962.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Libyas-Security-Playbook-Terrorism--Hostage-Negotiations--Regional-Power-Struggles--Osama-Alshhoumi-e3tf2hv",
+      "date": "2026-12-03T11:00:00.000Z",
+      "duration": "01:04:42",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796270010957-847f186c32db68.jpg",
+      "desc": "What is really happening inside Libya, and how much of the country’s instability is being driven by forces beyond its borders?On this episode of The Watch Floor, I sit down with my dear friend Osama Alshhoumi, a Libyan engineer by trade, citizen journalist, and founder of the Hesperides Center for Security and Strategic Studies, a London-based open-source research initiative focused on regional se",
+      "guestTags": [
+        "Sarah Adams"
+      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -297,6 +301,9 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly90cmFmZmljLm1l"
+    ],
     "Dave Smith": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
