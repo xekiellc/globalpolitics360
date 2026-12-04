@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-04T16:16:18.229Z",
+  "lastUpdated": "2026-12-04T18:16:47.234Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+      "date": "2026-12-04T18:13:21.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+      "url": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+      "date": "2026-12-04T17:30:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Gridless-Block-and-Btrust-Launch-Open-Source-Bitcoin-Mining-Lab-in-Nairobi.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+      "url": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
+      "date": "2026-12-04T17:18:36.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Strategys-Michael-Saylor-Met-With-Middle-East-Sovereign-Wealth-Funds-to-Pitch-Bitcoin-Backed-Credit.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Ep 172: The Economist Who Inspired Javier Milei: Axel Kaiser on Fighting Marxists & Why We're Too Soft on Communism",
+      "url": "https://blog.joelonsdale.com/p/ep-172-the-economist-who-inspired",
+      "date": "2026-12-04T16:34:44.000Z",
+      "image": "",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
       "url": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
@@ -79,33 +115,6 @@
       "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
       "date": "2026-12-04T08:20:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/829631D9-AFAA-4EB9-92BB-06603FF2D625-scaled.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
-      "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
-      "date": "2026-12-04T03:25:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-      "date": "2026-12-04T02:39:51.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Elon Musk Says &#8216;Bitcoin&#8217;s Long-Term Future Is Good&#8217; Despite Crash",
-      "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-      "date": "2026-12-03T23:10:11.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Elon-Musk-Calls-Bitcoin-a-‘Fundamental-And-‘Physics-Based-Currency.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "Big Pharma Can Rival Big Software",
-      "url": "https://www.a16z.news/p/big-pharma-can-rival-big-software",
-      "date": "2026-11-13T15:03:24.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ac227376-9be8-47d7-9626-232d84c8f6ac_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
