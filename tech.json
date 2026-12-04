@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-04T02:16:48.962Z",
+  "lastUpdated": "2026-12-04T04:17:04.120Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
+      "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+      "date": "2026-12-04T03:25:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+      "date": "2026-12-04T02:39:51.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Wells-Fargo-More-Than-Doubles-Its-Bitcoin-ETF-Stake-to-2.35-Billion.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Elon Musk Says &#8216;Bitcoin&#8217;s Long-Term Future Is Good&#8217; Despite Crash",
       "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
@@ -75,15 +93,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact",
-      "url": "https://bitcoinmagazine.com/videos/hedgeye-cio-john-mcnamara-bitcoin-market-bracing-for-quantum-impact",
-      "date": "2026-12-03T19:00:13.000Z",
-      "image": "https://img.youtube.com/vi/EjAqgEjF5Xk/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Infinite Hands: Healthcare’s Robotics Moment",
       "url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
       "date": "2026-12-03T18:30:55.000Z",
@@ -91,15 +100,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
-      "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
-      "date": "2026-12-03T16:50:49.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Wallets-Dormant-Since-2009-Move-800-BTC-Amid-Quantum-Fears.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Investing in Pangram",
