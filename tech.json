@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T08:16:55.946Z",
+  "lastUpdated": "2026-12-04T10:16:35.779Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
+      "date": "2026-12-04T08:20:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/829631D9-AFAA-4EB9-92BB-06603FF2D625-scaled.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
       "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
@@ -79,15 +88,6 @@
       "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff",
       "date": "2026-12-03T20:00:01.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Declares &#8216;Code Red&#8217; on Post-Quantum Protections",
-      "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
-      "date": "2026-12-03T19:09:51.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/02/Coinbase-CEO-Brian-Armstrong-Addresses-Paper-Bitcoin-Claims-Claims-Bitcoin-ETFs-Are-Fully-Backed.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
