@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-04T12:16:39.824Z",
+  "lastUpdated": "2026-12-04T14:16:38.203Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Weekly Dose of Optimism #222",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+      "date": "2026-12-04T13:59:21.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!319Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ad5e992-a93e-4076-8489-70056b068a76_960x540.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
+      "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
+      "date": "2026-12-04T13:45:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Wallets-Dormant-Since-2009-Move-800-BTC-Amid-Quantum-Fears.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin&#8217;s Curve",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
+      "date": "2026-12-04T13:30:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Binance-and-Elon-Musk-Push-Back-on-Bitcoin-Quantum-Panic.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
+      "date": "2026-12-04T13:26:57.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
+      "url": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
+      "date": "2026-12-04T13:02:01.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Metaplanet-Acquires-Siiibo-Securities-in-Push-to-Build-Bitcoin-Financial-Ecosystem.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
       "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
@@ -52,42 +97,6 @@
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
       "date": "2026-12-03T20:58:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Slips-Near-52000-as-Quantum-Fears-Sink-Crypto-Stocks.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears",
-      "url": "https://bitcoinmagazine.com/markets/strive-asst-stock-crypto-stocks-crash",
-      "date": "2026-12-03T20:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strive-ASST-Holds-19864-BTC-With-No-New-Purchases-Last-Week-Balance-Sheet-Hits-141.7M-Cash-.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
-      "url": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
-      "date": "2026-12-03T20:05:42.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
-      "url": "https://bitcoinmagazine.com/videos/brandon-green-bitcoin-faces-a-final-boss-moment-in-ai-breaking-cryptography",
-      "date": "2026-12-03T20:00:30.000Z",
-      "image": "https://img.youtube.com/vi/TPhUB-c7XF0/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Twenty One Capital (XXI) Buys $5 Million of Bitcoin Into Selloff",
-      "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-buys-bitcoin-selloff",
-      "date": "2026-12-03T20:00:01.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Twenty-One-Capital-XXI-Buys-154-Bitcoin-Its-First-Purchase-of-2026.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Super Intelligence-Era Critical Infrastructure Cyber Defense Plan",
-      "url": "https://www.a16z.news/p/super-intelligence-era-critical-infrastructure",
-      "date": "2026-11-12T21:21:15.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/1d7700a8-b73f-487e-a667-7d3635a00ee8_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
