@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-04T10:16:35.779Z",
+  "lastUpdated": "2026-12-04T12:16:39.824Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2217,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "That's the Way It Wasn't (w/ Tony Dokoupil) #586",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227620603/079b1304c2e18f27aa88e98b11b77b86.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/thats-the-way-it-wasnt-w-tony-dokoupil",
+      "date": "2026-12-04T12:02:09.000Z",
+      "duration": "5807",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/227620603/ac568be375dbcff5ab60a79f6fc1ecce.jpg",
+      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeHis father was a major marijuana trafficker, Moynihan may or may not have launched his television career, and now Tony Dokoupil has the unenviable task of telling America what happened every day.-Tony just wanted to play baseball-How to pronounce Dokoupi",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
@@ -70,18 +82,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "Greeted as Liberators, Told to Get the Fuck Out (w/ Elliot Ackerman) MO #356",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227442899/cde5309eb07e3f2e7467586c9d0e8715.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/greeted-as-liberators-told-to-get",
-      "date": "2026-12-02T12:02:17.000Z",
-      "duration": "829",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/227442899/ab53959ad9e22f87560d9b4c188b2c9e.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comMoynihan sits down with Ackerman to discuss his decision to join the Marines, his experience in Fallujah, the wars America would rather forget, and why men choose to fight.-Fat Yank and good preparation for getting knocked around-From skateboarding to the Marine Corps-Whatever happened to the notion of duty?-Why fight ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
@@ -134,6 +134,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "That's the Way It Wasn't (w/ Tony Dokoupil) #586",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227620603/079b1304c2e18f27aa88e98b11b77b86.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/thats-the-way-it-wasnt-w-tony-dokoupil",
+      "date": "2026-12-04T12:02:09.000Z",
+      "duration": "5807",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/227620603/ac568be375dbcff5ab60a79f6fc1ecce.jpg",
+      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeHis father was a major marijuana trafficker, Moynihan may or may not have launched his television career, and now Tony Dokoupil has the unenviable task of telling America what happened every day.-Tony just wanted to play baseball-How to pronounce Dokoupi",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
       "title": "#2591 - Derek, More Plates More Dates",
@@ -198,18 +210,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "Greeted as Liberators, Told to Get the Fuck Out (w/ Elliot Ackerman) MO #356",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227442899/cde5309eb07e3f2e7467586c9d0e8715.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/greeted-as-liberators-told-to-get",
-      "date": "2026-12-02T12:02:17.000Z",
-      "duration": "829",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/227442899/ab53959ad9e22f87560d9b4c188b2c9e.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comMoynihan sits down with Ackerman to discuss his decision to join the Marines, his experience in Fallujah, the wars America would rather forget, and why men choose to fight.-Fat Yank and good preparation for getting knocked around-From skateboarding to the Marine Corps-Whatever happened to the notion of duty?-Why fight ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
