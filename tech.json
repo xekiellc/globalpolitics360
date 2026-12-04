@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-04T14:16:38.203Z",
+  "lastUpdated": "2026-12-04T16:16:18.229Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
+      "url": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
+      "date": "2026-12-04T16:05:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Espresso-Systems-Says-Bitcoin-Can-Go-Quantum-Safe-Today-No-Upgrade-Needed-1.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
+      "url": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
+      "date": "2026-12-04T15:35:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Trump-Signs-Law-Making-Bitcoin-Miners-Pay-Their-Own-Grid-Costs.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Charts of the Week: Situation Monitoring Is So Back",
+      "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+      "date": "2026-12-04T15:02:00.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
     {
       "title": "Weekly Dose of Optimism #222",
       "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
@@ -79,24 +106,6 @@
       "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
       "date": "2026-12-03T23:10:11.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Elon-Musk-Calls-Bitcoin-a-‘Fundamental-And-‘Physics-Based-Currency.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
-      "url": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
-      "date": "2026-12-03T21:00:14.000Z",
-      "image": "https://img.youtube.com/vi/d8YxctCdI6s/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
-      "date": "2026-12-03T20:58:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Slips-Near-52000-as-Quantum-Fears-Sink-Crypto-Stocks.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Weekly Dose of Optimism #219",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-219",
-      "date": "2026-11-13T13:59:44.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!M2K5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d2278fe-9106-4bed-86de-a48b21cdff2a_960x536.gif",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
