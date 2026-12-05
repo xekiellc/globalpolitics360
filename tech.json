@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-05T18:16:44.241Z",
+  "lastUpdated": "2026-12-05T20:16:43.309Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "date": "2026-12-05T19:48:22.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-OpenAI-Say-AI-Found-Encryption-Flaws-Pose-No-Immediate-Threat.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
       "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
@@ -79,15 +88,6 @@
       "url": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
       "date": "2026-12-04T18:22:08.000Z",
       "image": "https://img.youtube.com/vi/jFI8tHG60nM/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-      "date": "2026-12-04T18:13:21.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -174,15 +174,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "Alignment, Containment, and Fear",
-      "url": "https://metatrends.substack.com/p/alignment-containment-and-fear",
-      "date": "2026-11-30T20:30:42.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!vdPl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F993ee5fd-782b-4d48-b05c-3e8b887216a1_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "Ep 171: Texas Speaker of the House Dustin Burrows on the “Death Star” Bill, Soros-Backed DAs & the Most Important Battles Facing Texas",
       "url": "https://blog.joelonsdale.com/p/ep-171-texas-speaker-of-the-house",
       "date": "2026-11-27T20:53:31.000Z",
@@ -201,24 +192,6 @@
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     },
     {
-      "title": "Wisdom from Steve Jurvetson (VC & SpaceX Board Member)",
-      "url": "https://metatrends.substack.com/p/wisdom-from-steve-jurvetson-vc-and",
-      "date": "2026-11-25T18:16:27.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!J2Gw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62e57632-f96e-445b-98de-8371cefa91fe_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "We're Getting the Biggest Security Upgrade of Our Lifetime",
-      "url": "https://metatrends.substack.com/p/were-getting-the-biggest-security",
-      "date": "2026-11-23T19:55:17.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!UsKW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2733443a-1826-4d18-b9d5-4932881ec7ff_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "Investing in Embo",
       "url": "https://www.a16z.news/p/investing-in-embo",
       "date": "2026-11-23T17:02:28.000Z",
@@ -235,15 +208,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Anthropic Is Public. What Does That Mean for You?",
-      "url": "https://metatrends.substack.com/p/anthropic-is-public-what-does-that",
-      "date": "2026-11-20T17:32:23.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!ms-7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904e3f95-6ef5-4db9-8a4f-ce1d382f1a46_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     },
     {
       "title": "Charts of the Week: There is No Gen Z",
@@ -309,15 +273,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "AI Didn’t Make You Irrelevant",
-      "url": "https://metatrends.substack.com/p/ai-didnt-make-you-irrelevant",
-      "date": "2026-11-17T18:06:12.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!aS2E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d72dce0-c477-4e76-8bec-b320654def3a_1732x908.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "The Boring Company & the Future Underground",
       "url": "https://www.a16z.news/p/the-boring-company-and-the-future",
       "date": "2026-11-17T15:30:54.000Z",
@@ -354,13 +309,58 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "Three Lessons I Learned From the XPRIZE Board",
-      "url": "https://metatrends.substack.com/p/three-lessons-i-learned-from-the",
-      "date": "2026-11-14T16:17:59.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!wg6j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F317e4ecf-8017-42a2-988e-578d7a2af2ee_1080x643.jpeg",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI is now deployed on both sides of cybersecurity, creating an arms race with no human referees.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
+      "title": "Big Pharma Can Rival Big Software",
+      "url": "https://www.a16z.news/p/big-pharma-can-rival-big-software",
+      "date": "2026-11-13T15:03:24.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ac227376-9be8-47d7-9626-232d84c8f6ac_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Weekly Dose of Optimism #219",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-219",
+      "date": "2026-11-13T13:59:44.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!M2K5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d2278fe-9106-4bed-86de-a48b21cdff2a_960x536.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Super Intelligence-Era Critical Infrastructure Cyber Defense Plan",
+      "url": "https://www.a16z.news/p/super-intelligence-era-critical-infrastructure",
+      "date": "2026-11-12T21:21:15.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/1d7700a8-b73f-487e-a667-7d3635a00ee8_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Gaming’s Next Origin Stories",
+      "url": "https://www.a16z.news/p/gamings-next-origin-stories",
+      "date": "2026-11-12T15:03:24.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/a31f2191-e409-4bd7-aca1-d42abdbb3fa4_2842x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Welcome to the B2A Economy",
+      "url": "https://www.a16z.news/p/welcome-to-the-b2a-economy",
+      "date": "2026-11-11T15:02:38.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/1b5ef6fc-6b08-4592-8b8f-5cdbcb5bc3ea_2842x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Of Miracles and Moats",
+      "url": "https://www.notboring.co/p/of-miracles-and-moats",
+      "date": "2026-11-11T13:53:22.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!nAtL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50d110d6-742b-4134-93cc-94e1ce47e558_960x540.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
