@@ -1,12 +1,21 @@
 {
-  "lastUpdated": "2026-12-04T22:16:40.796Z",
+  "lastUpdated": "2026-12-05T00:16:44.265Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+      "url": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+      "date": "2026-12-04T22:00:06.000Z",
+      "image": "https://img.youtube.com/vi/w2hy5r3M1HE/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
       "url": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
       "date": "2026-12-04T20:50:33.000Z",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+      "image": "https://img.youtube.com/vi/hFUlC93zlMo/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -109,15 +118,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
-      "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
-      "date": "2026-12-04T13:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Wallets-Dormant-Since-2009-Move-800-BTC-Amid-Quantum-Fears.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Infinite Hands: Healthcare’s Robotics Moment",
