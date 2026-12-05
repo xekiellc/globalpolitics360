@@ -1,22 +1,24 @@
 {
-  "lastUpdated": "2026-12-05T00:16:44.265Z",
+  "lastUpdated": "2026-12-05T02:16:28.233Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2221,
+  "taggedCount": 2222,
   "latest": [
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "“Happy Hour”: The Feminization of Male Spaces, the Right’s Podcast Civil War &amp; the Debate Over Trump Accounts: Emily Answers YOUR Questions",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/8df43236-6435-4fba-b711-434001830299/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=8df43236-6435-4fba-b711-434001830299&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-04T21:30:00.000Z",
-      "duration": "01:40:51",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "On this week’s edition of “Happy Hour,” Emily Jashinsky examines what Republicans and Democrats can learn from the 2026 midterm results, the challenges facing JD Vance heading into 2028, and what American politics might look like after Donald Trump. She weighs in on the feminization of traditionally male spaces, the controversy surrounding “Grand Theft Auto VI,” and why “The Rocky Horror Picture S",
+      "show": "All-In Podcast",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+      "date": "2026-12-05T00:24:00.000Z",
+      "duration": "01:26:40",
+      "image": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png",
+      "desc": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/",
       "guestTags": [
-        "Emily Jashinsky"
+        "Chamath",
+        "David Sacks",
+        "Jensen Huang"
       ]
     },
     {
@@ -137,16 +139,18 @@
   "archive": [
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "“Happy Hour”: The Feminization of Male Spaces, the Right’s Podcast Civil War &amp; the Debate Over Trump Accounts: Emily Answers YOUR Questions",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/8df43236-6435-4fba-b711-434001830299/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=8df43236-6435-4fba-b711-434001830299&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-04T21:30:00.000Z",
-      "duration": "01:40:51",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "On this week’s edition of “Happy Hour,” Emily Jashinsky examines what Republicans and Democrats can learn from the 2026 midterm results, the challenges facing JD Vance heading into 2028, and what American politics might look like after Donald Trump. She weighs in on the feminization of traditionally male spaces, the controversy surrounding “Grand Theft Auto VI,” and why “The Rocky Horror Picture S",
+      "show": "All-In Podcast",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+      "date": "2026-12-05T00:24:00.000Z",
+      "duration": "01:26:40",
+      "image": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png",
+      "desc": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/",
       "guestTags": [
-        "Emily Jashinsky"
+        "Chamath",
+        "David Sacks",
+        "Jensen Huang"
       ]
     },
     {
@@ -301,14 +305,18 @@
     }
   ],
   "guestIndex": {
-    "Emily Jashinsky": [
+    "Chamath": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
+    "David Sacks": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
+    "Jensen Huang": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ],
     "Edward Snowden": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
