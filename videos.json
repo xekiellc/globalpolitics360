@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:16:30.464Z",
+  "lastUpdated": "2026-12-05T16:16:46.876Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,28 +7,41 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "cOulf_VvffI",
-      "show": "Kill Tony",
-      "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
-      "url": "https://www.youtube.com/watch?v=cOulf_VvffI",
-      "date": "2026-12-05T02:00:07.000Z",
-      "image": "https://i4.ytimg.com/vi/cOulf_VvffI/hqdefault.jpg",
-      "desc": "An exclusive, behind-the-scenes look from KT Episode 796 KT guest Kelly (Adam Ray) + Mike Feeney + Tim Butterly\n\nAdam Ray, Mike Feeney, Tim Butterly, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Mon",
-      "guestTags": []
+      "videoId": "i7vcSC_fz1s",
+      "show": "All-In Podcast",
+      "title": "David Friedberg: Politicians Want to Seize AI Because It Threatens the Power of “The State”",
+      "url": "https://www.youtube.com/watch?v=i7vcSC_fz1s",
+      "date": "2026-12-05T16:00:15.000Z",
+      "image": "https://i2.ytimg.com/vi/i7vcSC_fz1s/hqdefault.jpg",
+      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+      "guestTags": [
+        "Chamath",
+        "David Sacks"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "cOulf_VvffI",
-      "show": "Kill Tony",
-      "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
-      "url": "https://www.youtube.com/watch?v=cOulf_VvffI",
-      "date": "2026-12-05T02:00:07.000Z",
-      "image": "https://i4.ytimg.com/vi/cOulf_VvffI/hqdefault.jpg",
-      "desc": "An exclusive, behind-the-scenes look from KT Episode 796 KT guest Kelly (Adam Ray) + Mike Feeney + Tim Butterly\n\nAdam Ray, Mike Feeney, Tim Butterly, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Mon",
-      "guestTags": []
+      "videoId": "i7vcSC_fz1s",
+      "show": "All-In Podcast",
+      "title": "David Friedberg: Politicians Want to Seize AI Because It Threatens the Power of “The State”",
+      "url": "https://www.youtube.com/watch?v=i7vcSC_fz1s",
+      "date": "2026-12-05T16:00:15.000Z",
+      "image": "https://i2.ytimg.com/vi/i7vcSC_fz1s/hqdefault.jpg",
+      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+      "guestTags": [
+        "Chamath",
+        "David Sacks"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Chamath": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ],
+    "David Sacks": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
