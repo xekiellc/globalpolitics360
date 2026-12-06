@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-06T20:16:51.261Z",
+  "lastUpdated": "2026-12-06T22:16:44.386Z",
   "showCount": 22,
-  "episodeCount": 9,
+  "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2221,
+  "taggedCount": 2224,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -96,6 +96,18 @@
       "duration": "3:48:01",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTr",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
+      "show": "John Kiriakou",
+      "title": "The Math That Protects Your Money Is Starting to Crack",
+      "audioUrl": "",
+      "listenUrl": "https://johnkiriakou.substack.com/p/the-math-that-protects-your-money",
+      "date": "2026-12-01T15:02:42.000Z",
+      "duration": "",
+      "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
+      "desc": "Paid Sponsorship",
       "guestTags": []
     },
     {
