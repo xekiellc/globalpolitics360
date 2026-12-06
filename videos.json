@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:16:43.137Z",
+  "lastUpdated": "2026-12-06T20:16:51.261Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,46 +7,28 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "kikUN3UGO20",
-      "show": "All-In Podcast",
-      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
-      "url": "https://www.youtube.com/watch?v=kikUN3UGO20",
-      "date": "2026-12-06T16:30:39.000Z",
-      "image": "https://i4.ytimg.com/vi/kikUN3UGO20/hqdefault.jpg",
-      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-      "guestTags": [
-        "Chamath",
-        "David Sacks",
-        "Jensen Huang"
-      ]
+      "videoId": "ZdNEHv5yFbU",
+      "show": "Danny Jones Podcast",
+      "title": "How One Acid Trip Broke His Brain.",
+      "url": "https://www.youtube.com/watch?v=ZdNEHv5yFbU",
+      "date": "2026-12-06T20:00:37.000Z",
+      "image": "https://i3.ytimg.com/vi/ZdNEHv5yFbU/hqdefault.jpg",
+      "desc": "Full episode:\nhttps://youtu.be/rcX4zLNY2J4?si=Y_XoJt4tWPNTLixX",
+      "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "kikUN3UGO20",
-      "show": "All-In Podcast",
-      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
-      "url": "https://www.youtube.com/watch?v=kikUN3UGO20",
-      "date": "2026-12-06T16:30:39.000Z",
-      "image": "https://i4.ytimg.com/vi/kikUN3UGO20/hqdefault.jpg",
-      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-      "guestTags": [
-        "Chamath",
-        "David Sacks",
-        "Jensen Huang"
-      ]
+      "videoId": "ZdNEHv5yFbU",
+      "show": "Danny Jones Podcast",
+      "title": "How One Acid Trip Broke His Brain.",
+      "url": "https://www.youtube.com/watch?v=ZdNEHv5yFbU",
+      "date": "2026-12-06T20:00:37.000Z",
+      "image": "https://i3.ytimg.com/vi/ZdNEHv5yFbU/hqdefault.jpg",
+      "desc": "Full episode:\nhttps://youtu.be/rcX4zLNY2J4?si=Y_XoJt4tWPNTLixX",
+      "guestTags": []
     }
   ],
-  "guestIndex": {
-    "Chamath": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ],
-    "David Sacks": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ]
-  }
+  "guestIndex": {}
 }
