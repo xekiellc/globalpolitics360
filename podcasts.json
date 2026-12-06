@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-06T06:16:44.301Z",
+  "lastUpdated": "2026-12-06T08:16:49.923Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2224,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Theo Von - This Past Weekend",
+      "title": "#699 - Independent Journalist Kayla Schrader",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
+      "date": "2026-12-06T08:00:00.000Z",
+      "duration": "6721",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e4a341e0-f116-11f1-a397-676201acec1a/image/cc9f76f935f0eaf59cd5e31afecc5dc6.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Kayla Schrader is an independent journalist and content creator.&amp;nbsp;\n\nKayla joins Theo to talk about how she got hooked on uncovering declassified documents, what she’s learned about the CIA’s most notorious programs, and why the people we elect might not be the ones calling the shots.\n\n-------------------------------------------------\n\nTour Dates! https://theovon.com/tour\n\nNew Merch: https:",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
@@ -18,20 +30,6 @@
       "guestTags": [
         "Julian Dorey",
         "Jensen Huang"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "TRIGGERnometry",
-      "title": "\"Politics Has Become the New Religion. And Religions Fight Wars\" - Historian Paul Rahe",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT9483672610.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT9483672610.mp3",
-      "date": "2026-12-05T19:00:00.000Z",
-      "duration": "5010",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/0bd73d44-effe-11f1-93a9-635a70230b6c/image/7b615576403a4c7b988890610d6ef92e.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Triggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\n\nHistorian Paul Rahe joins Triggernometry to explain why societies go to war, from ancient Rome and Athens to today, and why the Spartans were less warlike than the Athenians. He covers how commerce and science changed the way nations get rich, why",
-      "guestTags": [
-        "Konstantin Kisin"
       ]
     },
     {
@@ -139,6 +137,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Theo Von - This Past Weekend",
+      "title": "#699 - Independent Journalist Kayla Schrader",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
+      "date": "2026-12-06T08:00:00.000Z",
+      "duration": "6721",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e4a341e0-f116-11f1-a397-676201acec1a/image/cc9f76f935f0eaf59cd5e31afecc5dc6.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Kayla Schrader is an independent journalist and content creator.&amp;nbsp;\n\nKayla joins Theo to talk about how she got hooked on uncovering declassified documents, what she’s learned about the CIA’s most notorious programs, and why the people we elect might not be the ones calling the shots.\n\n-------------------------------------------------\n\nTour Dates! https://theovon.com/tour\n\nNew Merch: https:",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
       "title": "Epstein Files 2.0, Jensen Cooked, Havana Syndrome &amp; Kim Kardashian | Julian Dorey",
@@ -151,20 +161,6 @@
       "guestTags": [
         "Julian Dorey",
         "Jensen Huang"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "TRIGGERnometry",
-      "title": "\"Politics Has Become the New Religion. And Religions Fight Wars\" - Historian Paul Rahe",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT9483672610.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT9483672610.mp3",
-      "date": "2026-12-05T19:00:00.000Z",
-      "duration": "5010",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/0bd73d44-effe-11f1-93a9-635a70230b6c/image/7b615576403a4c7b988890610d6ef92e.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Triggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\n\nHistorian Paul Rahe joins Triggernometry to explain why societies go to war, from ancient Rome and Athens to today, and why the Spartans were less warlike than the Athenians. He covers how commerce and science changed the way nations get rich, why",
-      "guestTags": [
-        "Konstantin Kisin"
       ]
     },
     {
@@ -314,9 +310,6 @@
       "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "aHR0cHM6Ly9kdHMucG9kdHJh",
       "aHR0cHM6Ly9wb2R0cmFjLmNv"
-    ],
-    "Konstantin Kisin": [
-      "aHR0cHM6Ly93d3cucG9kdHJh"
     ],
     "Chamath": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
