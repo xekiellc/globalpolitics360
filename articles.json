@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T02:16:19.621Z",
+  "lastUpdated": "2026-12-06T04:16:27.926Z",
   "articleCount": 60,
   "articles": [
     {
@@ -244,6 +244,15 @@
       "source": "Alex Berenson / Unreported Truths",
       "teaser": "",
       "id": "aHR0cHM6Ly9hbGV4YmVyZW5z"
+    },
+    {
+      "title": "Every Claim Needs a Way to Lose",
+      "url": "https://eternallyradicalidea.com/p/every-claim-needs-a-way-to-lose",
+      "date": "2026-12-03T19:22:37.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/05624374-7a33-4ddb-8e26-85abc4e8d609_821x821.webp",
+      "source": "Greg Lukianoff / FIRE",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9ldGVybmFsbHly"
     },
     {
       "title": "Beyond Elections: Palestinian Popular Sovereignty",
@@ -532,15 +541,6 @@
       "source": "Michael Tracey",
       "teaser": "Michael Tracey criticizes The Young Turks' commentary and understanding of Epstein case details.",
       "id": "aHR0cHM6Ly93d3cubXRyYWNl"
-    },
-    {
-      "title": "Judge Denies Zizian Trans Death Cult Leader’s Release",
-      "url": "https://www.ngocomment.com/p/judge-denies-zizian-trans-death-cult",
-      "date": "2026-11-28T14:02:52.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!G9Ot!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6f36538-8b1b-4318-bb89-4e2f29dd8f40_1999x1000.jpeg",
-      "source": "Andy Ngo / Ngo Comment",
-      "teaser": "First video footage emerges of members from secretive transgender death cult group.",
-      "id": "aHR0cHM6Ly93d3cubmdvY29t"
     }
   ]
 }
