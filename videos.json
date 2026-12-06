@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:17:07.550Z",
+  "lastUpdated": "2026-12-06T18:16:43.137Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,28 +7,46 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "nXj41d8tJlE",
-      "show": "The Free Press",
-      "title": "Independent Journalist Kayla Schrader | This Past Weekend w/ Theo Von #699",
-      "url": "https://www.youtube.com/watch?v=nXj41d8tJlE",
-      "date": "2026-12-06T12:00:00.000Z",
-      "image": "https://i3.ytimg.com/vi/nXj41d8tJlE/hqdefault.jpg",
-      "desc": "Kayla Schrader is an independent journalist and content creator. \n\nKayla joins Theo to talk about how she got hooked on uncovering declassified documents, what she’s learned about the CIA’s most notorious programs, and why the people we elect might not be the ones calling the shots.\n\n---------------",
-      "guestTags": []
+      "videoId": "kikUN3UGO20",
+      "show": "All-In Podcast",
+      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
+      "url": "https://www.youtube.com/watch?v=kikUN3UGO20",
+      "date": "2026-12-06T16:30:39.000Z",
+      "image": "https://i4.ytimg.com/vi/kikUN3UGO20/hqdefault.jpg",
+      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+      "guestTags": [
+        "Chamath",
+        "David Sacks",
+        "Jensen Huang"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "nXj41d8tJlE",
-      "show": "The Free Press",
-      "title": "Independent Journalist Kayla Schrader | This Past Weekend w/ Theo Von #699",
-      "url": "https://www.youtube.com/watch?v=nXj41d8tJlE",
-      "date": "2026-12-06T12:00:00.000Z",
-      "image": "https://i3.ytimg.com/vi/nXj41d8tJlE/hqdefault.jpg",
-      "desc": "Kayla Schrader is an independent journalist and content creator. \n\nKayla joins Theo to talk about how she got hooked on uncovering declassified documents, what she’s learned about the CIA’s most notorious programs, and why the people we elect might not be the ones calling the shots.\n\n---------------",
-      "guestTags": []
+      "videoId": "kikUN3UGO20",
+      "show": "All-In Podcast",
+      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
+      "url": "https://www.youtube.com/watch?v=kikUN3UGO20",
+      "date": "2026-12-06T16:30:39.000Z",
+      "image": "https://i4.ytimg.com/vi/kikUN3UGO20/hqdefault.jpg",
+      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+      "guestTags": [
+        "Chamath",
+        "David Sacks",
+        "Jensen Huang"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Chamath": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ],
+    "David Sacks": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ],
+    "Jensen Huang": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
