@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-07T04:16:45.071Z",
+  "lastUpdated": "2026-12-07T06:16:39.458Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2224,
+  "taggedCount": 2225,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "The Week Ahead: Global Threats, American Interests | December 6, 2026",
+      "audioUrl": "https://traffic.megaphone.fm/APO2358761801.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Week-Ahead-Global-Threats--American-Interests--December-6--2026-e3tn16n",
+      "date": "2026-12-07T02:59:33.000Z",
+      "duration": "00:29:14",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796611798524-237e84c12fd9a.jpg",
+      "desc": "Welcome to the inaugural Sunday Edition of The Watch Floor with former CIA targeting officer Sarah Adams. Each Sunday, we&#39;ll examine significant developments around the world, including stories that aren&#39;t receiving the attention they deserve, why they matter to Americans, and what to watch in the week ahead.This week&#39;s episode covers the terrorist attack on Pakistan&#39;s Reko Diq min",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Theo Von - This Past Weekend",
@@ -61,18 +75,6 @@
       "guestTags": [
         "Jensen Huang"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2592 - Taylor McMahon",
-      "audioUrl": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-      "date": "2026-12-04T18:00:00.000Z",
-      "duration": "10308",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm&amp;nbsp;&amp;nbsp;www.tayjmcm.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -137,6 +139,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "The Week Ahead: Global Threats, American Interests | December 6, 2026",
+      "audioUrl": "https://traffic.megaphone.fm/APO2358761801.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Week-Ahead-Global-Threats--American-Interests--December-6--2026-e3tn16n",
+      "date": "2026-12-07T02:59:33.000Z",
+      "duration": "00:29:14",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796611798524-237e84c12fd9a.jpg",
+      "desc": "Welcome to the inaugural Sunday Edition of The Watch Floor with former CIA targeting officer Sarah Adams. Each Sunday, we&#39;ll examine significant developments around the world, including stories that aren&#39;t receiving the attention they deserve, why they matter to Americans, and what to watch in the week ahead.This week&#39;s episode covers the terrorist attack on Pakistan&#39;s Reko Diq min",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Theo Von - This Past Weekend",
       "title": "#699 - Independent Journalist Kayla Schrader",
@@ -192,18 +208,6 @@
       "guestTags": [
         "Jensen Huang"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2592 - Taylor McMahon",
-      "audioUrl": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-      "date": "2026-12-04T18:00:00.000Z",
-      "duration": "10308",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm&amp;nbsp;&amp;nbsp;www.tayjmcm.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -303,6 +307,9 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly90cmFmZmljLm1l"
+    ],
     "Julian Dorey": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
