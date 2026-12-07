@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-07T20:16:50.442Z",
+  "lastUpdated": "2026-12-07T22:16:42.795Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2227,
+  "taggedCount": 2228,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "After Party with Emily Jashinsky",
+      "title": "NYC Subway HORROR, DOJ Fights Release of J6 ‘Confession’ Video &amp; GTA&apos;s Lucia Is the New Jolene",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/e8f2274c-efb5-49c5-b7a1-cde0d076f035/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=e8f2274c-efb5-49c5-b7a1-cde0d076f035&amp;feed=SBwa8H9v",
+      "listenUrl": "https://www.siriusxm.com",
+      "date": "2026-12-07T21:30:00.000Z",
+      "duration": "01:14:49",
+      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
+      "desc": "Emily Jashinsky is joined by “Breaking Points” Executive Producer Griffin Davis to examine the disturbing details of a deadly New York City subway attack, the troubling rise in subway assaults, and poet Amanda Gorman's controversial argument about the role of “white supremacy.” They also weigh in on Chuck Schumer's retirement announcement, and Griffin explains why he and others on the left aren't ",
+      "guestTags": [
+        "Emily Jashinsky"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
@@ -54,22 +68,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "All-In Podcast",
-      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
-      "listenUrl": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
-      "date": "2026-12-05T00:24:00.000Z",
-      "duration": "01:26:40",
-      "image": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png",
-      "desc": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/",
-      "guestTags": [
-        "Chamath",
-        "David Sacks",
-        "Jensen Huang"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -134,6 +132,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "After Party with Emily Jashinsky",
+      "title": "NYC Subway HORROR, DOJ Fights Release of J6 ‘Confession’ Video &amp; GTA&apos;s Lucia Is the New Jolene",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/e8f2274c-efb5-49c5-b7a1-cde0d076f035/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=e8f2274c-efb5-49c5-b7a1-cde0d076f035&amp;feed=SBwa8H9v",
+      "listenUrl": "https://www.siriusxm.com",
+      "date": "2026-12-07T21:30:00.000Z",
+      "duration": "01:14:49",
+      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
+      "desc": "Emily Jashinsky is joined by “Breaking Points” Executive Producer Griffin Davis to examine the disturbing details of a deadly New York City subway attack, the troubling rise in subway assaults, and poet Amanda Gorman's controversial argument about the role of “white supremacy.” They also weigh in on Chuck Schumer's retirement announcement, and Griffin explains why he and others on the left aren't ",
+      "guestTags": [
+        "Emily Jashinsky"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
       "title": "Illuminati VANISHING, Jesus Bloodline Theory, the Da Vinci Code &amp; Enoch GIANTS | Mark Gagnon",
@@ -182,22 +194,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "All-In Podcast",
-      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300",
-      "listenUrl": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
-      "date": "2026-12-05T00:24:00.000Z",
-      "duration": "01:26:40",
-      "image": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png",
-      "desc": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography? Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/",
-      "guestTags": [
-        "Chamath",
-        "David Sacks",
-        "Jensen Huang"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -297,15 +293,11 @@
     }
   ],
   "guestIndex": {
+    "Emily Jashinsky": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
     "Jensen Huang": [
-      "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Chamath": [
-      "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "David Sacks": [
-      "aHR0cHM6Ly9kdHMucG9kdHJh"
+      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ]
   }
 }
