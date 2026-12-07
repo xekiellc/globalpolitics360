@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-07T10:16:40.304Z",
+  "lastUpdated": "2026-12-07T12:16:39.614Z",
   "showCount": 22,
-  "episodeCount": 10,
+  "episodeCount": 9,
   "archiveCount": 13,
-  "taggedCount": 2224,
+  "taggedCount": 2222,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Shawn Ryan Show",
+      "title": "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
+      "date": "2026-12-07T11:00:00.000Z",
+      "duration": "13487",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Johnny Chang is a Christian pastor, ex-gang member, and leads his online ministry, Core of the Heart. Drawing on his experiences with gang life, incarceration, and his conversion to Christianity, he shares his story to help others understand the Bible and apply it to their own personal lives. Through his online community, Core of the Heart, and his prison ministry, Chang discusses forgiveness, ide",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "Huberman Lab",
@@ -15,18 +27,6 @@
       "duration": "8056",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Theo Von - This Past Weekend",
-      "title": "#699 - Independent Journalist Kayla Schrader",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
-      "date": "2026-12-06T08:00:00.000Z",
-      "duration": "6721",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/e4a341e0-f116-11f1-a397-676201acec1a/image/cc9f76f935f0eaf59cd5e31afecc5dc6.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Kayla Schrader is an independent journalist and content creator.&amp;nbsp;\n\nKayla joins Theo to talk about how she got hooked on uncovering declassified documents, what she’s learned about the CIA’s most notorious programs, and why the people we elect might not be the ones calling the shots.\n\n-------------------------------------------------\n\nTour Dates! https://theovon.com/tour\n\nNew Merch: https:",
       "guestTags": []
     },
     {
@@ -99,18 +99,6 @@
       "guestTags": []
     },
     {
-      "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
-      "show": "John Kiriakou",
-      "title": "The Math That Protects Your Money Is Starting to Crack",
-      "audioUrl": "",
-      "listenUrl": "https://johnkiriakou.substack.com/p/the-math-that-protects-your-money",
-      "date": "2026-12-01T15:02:42.000Z",
-      "duration": "",
-      "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
-      "desc": "Paid Sponsorship",
-      "guestTags": []
-    },
-    {
       "id": "aHR0cHM6Ly9tYXJ0aW5zaGty",
       "show": "Martin Shkreli",
       "title": "SF Trip: March 2026 - Part 2: Peptides",
@@ -137,6 +125,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Shawn Ryan Show",
+      "title": "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
+      "date": "2026-12-07T11:00:00.000Z",
+      "duration": "13487",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Johnny Chang is a Christian pastor, ex-gang member, and leads his online ministry, Core of the Heart. Drawing on his experiences with gang life, incarceration, and his conversion to Christianity, he shares his story to help others understand the Bible and apply it to their own personal lives. Through his online community, Core of the Heart, and his prison ministry, Chang discusses forgiveness, ide",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "Huberman Lab",
       "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
@@ -146,18 +146,6 @@
       "duration": "8056",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Theo Von - This Past Weekend",
-      "title": "#699 - Independent Journalist Kayla Schrader",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER6077101681.mp3",
-      "date": "2026-12-06T08:00:00.000Z",
-      "duration": "6721",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/e4a341e0-f116-11f1-a397-676201acec1a/image/cc9f76f935f0eaf59cd5e31afecc5dc6.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Kayla Schrader is an independent journalist and content creator.&amp;nbsp;\n\nKayla joins Theo to talk about how she got hooked on uncovering declassified documents, what she’s learned about the CIA’s most notorious programs, and why the people we elect might not be the ones calling the shots.\n\n-------------------------------------------------\n\nTour Dates! https://theovon.com/tour\n\nNew Merch: https:",
       "guestTags": []
     },
     {
