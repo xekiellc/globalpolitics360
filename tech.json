@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-07T16:16:32.500Z",
+  "lastUpdated": "2026-12-07T18:16:44.122Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
+      "url": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
+      "date": "2026-12-07T17:50:19.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.40.22-AM.png",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
       "url": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
@@ -88,15 +97,6 @@
       "url": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
       "date": "2026-12-06T15:00:11.000Z",
       "image": "https://img.youtube.com/vi/7svh5crgoIQ/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-      "date": "2026-12-05T19:48:22.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-OpenAI-Say-AI-Found-Encryption-Flaws-Pose-No-Immediate-Threat.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
