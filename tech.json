@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-07T18:16:44.122Z",
+  "lastUpdated": "2026-12-07T20:16:50.442Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
+      "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
+      "date": "2026-12-07T18:37:32.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Binance-Moves-15-Billion-in-Bitcoin-to-Quantum-Safe-Addresses-as-CZ-Says-He-Kept-Buying.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Living Through the Singularity",
+      "url": "https://metatrends.substack.com/p/living-through-the-singularity",
+      "date": "2026-12-07T18:29:24.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!u9cD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95e77986-fd3c-479e-8263-e156997c057e_1731x909.png",
+      "source": "Peter Diamandis / Metatrends",
+      "teaser": "AI is now the primary weapon for both hackers and defenders, fundamentally reshaping the cybersecurity landscape.",
+      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
+    },
     {
       "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
       "url": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
@@ -88,15 +106,6 @@
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
       "date": "2026-12-06T16:09:43.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Rebounds-Above-47000-a-Day-After-Flirting-With-40000.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
-      "url": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
-      "date": "2026-12-06T15:00:11.000Z",
-      "image": "https://img.youtube.com/vi/7svh5crgoIQ/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "The Dream of the 1990s Is Alive Again in Cybersecurity",
-      "url": "https://www.a16z.news/p/the-dream-of-the-1990s-is-alive-again",
-      "date": "2026-11-16T15:02:26.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/9cd6eef8-bca2-4597-8f0f-9804eea358d6_2842x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
