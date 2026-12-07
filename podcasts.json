@@ -1,23 +1,21 @@
 {
-  "lastUpdated": "2026-12-07T08:16:47.754Z",
+  "lastUpdated": "2026-12-07T10:16:40.304Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2225,
+  "taggedCount": 2224,
   "latest": [
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Week Ahead: Global Threats, American Interests | December 6, 2026",
-      "audioUrl": "https://traffic.megaphone.fm/APO2358761801.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Week-Ahead-Global-Threats--American-Interests--December-6--2026-e3tn16n",
-      "date": "2026-12-07T02:59:33.000Z",
-      "duration": "00:29:14",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796611798524-237e84c12fd9a.jpg",
-      "desc": "Welcome to the inaugural Sunday Edition of The Watch Floor with former CIA targeting officer Sarah Adams. Each Sunday, we&#39;ll examine significant developments around the world, including stories that aren&#39;t receiving the attention they deserve, why they matter to Americans, and what to watch in the week ahead.This week&#39;s episode covers the terrorist attack on Pakistan&#39;s Reko Diq min",
-      "guestTags": [
-        "Sarah Adams"
-      ]
+      "show": "Huberman Lab",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM2502212506.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+      "date": "2026-12-07T09:00:00.000Z",
+      "duration": "8056",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
+      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -140,17 +138,15 @@
   "archive": [
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Week Ahead: Global Threats, American Interests | December 6, 2026",
-      "audioUrl": "https://traffic.megaphone.fm/APO2358761801.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Week-Ahead-Global-Threats--American-Interests--December-6--2026-e3tn16n",
-      "date": "2026-12-07T02:59:33.000Z",
-      "duration": "00:29:14",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796611798524-237e84c12fd9a.jpg",
-      "desc": "Welcome to the inaugural Sunday Edition of The Watch Floor with former CIA targeting officer Sarah Adams. Each Sunday, we&#39;ll examine significant developments around the world, including stories that aren&#39;t receiving the attention they deserve, why they matter to Americans, and what to watch in the week ahead.This week&#39;s episode covers the terrorist attack on Pakistan&#39;s Reko Diq min",
-      "guestTags": [
-        "Sarah Adams"
-      ]
+      "show": "Huberman Lab",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM2502212506.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+      "date": "2026-12-07T09:00:00.000Z",
+      "duration": "8056",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
+      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -307,9 +303,6 @@
     }
   ],
   "guestIndex": {
-    "Sarah Adams": [
-      "aHR0cHM6Ly90cmFmZmljLm1l"
-    ],
     "Julian Dorey": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],

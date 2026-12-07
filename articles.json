@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-07T08:16:47.754Z",
+  "lastUpdated": "2026-12-07T10:16:40.304Z",
   "articleCount": 60,
   "articles": [
+    {
+      "title": "Ross Douthat on His Trump Interview, Nvidia, and God",
+      "url": "https://www.thefp.com/p/ross-douthat-on-his-trump-interview",
+      "date": "2026-12-07T10:02:33.000Z",
+      "image": "https://substack-video.s3.amazonaws.com/video_upload/post/227898371/160ccaf8-e493-4fdf-98cf-36b8eff55d43/transcoded-1796422888.png",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
     {
       "title": "Miranda Devine: The ‘naive’ — like Jensen Huang — think we’re all fools",
       "url": "https://nypost.com/2026/12/06/opinion/miranda-devine-the-naive-like-jensen-huang-think-were-all-fools/",
@@ -73,15 +82,6 @@
       "source": "Ayaan Hirsi Ali / Restoration",
       "teaser": "",
       "id": "aHR0cHM6Ly93d3cucmVzdG9y"
-    },
-    {
-      "title": "White House Pushes Congressional Republicans to Exit with a Bang, Not Their Usual Whimper",
-      "url": "https://www.declassified.live/p/white-house-pushes-congressional",
-      "date": "2026-12-06T16:28:14.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!byFb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc475f93e-59a6-4ae2-b5c9-1133d6083000_1536x1024.png",
-      "source": "Julie Kelly / J6",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cuZGVjbGFz"
     },
     {
       "title": "Snitch-on-your-neighbor hotline in Concord, Mass! Michelangelo’s David is sensitive about his junk! No, you cannot make me call it “Superintelligence”! & more!",
@@ -453,15 +453,6 @@
       "id": "aHR0cHM6Ly9ueXBvc3QuY29t"
     },
     {
-      "title": "How Warren Buffett Changed My Life",
-      "url": "https://www.thefp.com/p/how-warren-buffett-changed-my-life",
-      "date": "2026-12-03T03:32:27.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/054bc803-ac99-487e-beec-1c584f4dfcd8_1024x683.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
       "title": "Yes, the “USAID Files” Matter",
       "url": "https://www.racket.news/p/yes-the-usaid-files-matter",
       "date": "2026-12-02T20:26:51.000Z",
@@ -541,6 +532,15 @@
       "source": "Consortium News",
       "teaser": "Analysis questions whether United States or Israel holds dominant position in bilateral relationship.",
       "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
+    },
+    {
+      "title": "Court Documents Reveal Horrific Infant Sexual Abuse Videos Allegedly Found on Trans Activist’s Computer",
+      "url": "https://www.ngocomment.com/p/court-documents-reveal-horrific-infant",
+      "date": "2026-12-02T02:03:03.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!T8Y0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb557912-6cd4-4427-99a9-4fce3350d817_1988x1118.jpeg",
+      "source": "Andy Ngo / Ngo Comment",
+      "teaser": "First video footage emerges of members from secretive transgender death cult group.",
+      "id": "aHR0cHM6Ly93d3cubmdvY29t"
     }
   ]
 }
