@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-08T20:16:49.205Z",
+  "lastUpdated": "2026-12-08T22:16:46.930Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
+      "url": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
+      "date": "2026-12-08T21:30:19.000Z",
+      "image": "https://img.youtube.com/vi/gnhGFMVpYWo/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
+      "url": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
+      "date": "2026-12-08T21:15:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/DOJ-Targets-800-Defendants-in-Largest-Ever-Scam-Crackdown-Including-Crypto-Fraud.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Jordi Visser: Bitcoin Isn&#8217;t Going to Zero, but Quantum Fear Will Hit Banks",
+      "url": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
+      "date": "2026-12-08T20:46:31.000Z",
+      "image": "https://www.youtube.com/embed/gCtGDeL7Wek",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
+      "url": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
+      "date": "2026-12-08T20:30:06.000Z",
+      "image": "https://img.youtube.com/vi/LP8oUY47nIY/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements",
       "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
@@ -91,42 +127,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "TD Cowen: Quantum Scare Makes &#8216;Cryptographic Agility&#8217; the Next Bitcoin Infrastructure Layer",
-      "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
-      "date": "2026-12-08T13:55:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Researchers-Publish-Security-Analysis-of-Bitcoins-Post-Quantum-SHRINCS-Proposal.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
-      "url": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai",
-      "date": "2026-12-08T13:32:21.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Microsoft-Calls-for-Legal-Limits-on-AI-That-Can-Break-Encryption-Urges-Congress-to-Act-by-Mid-2027.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
-      "url": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
-      "date": "2026-12-07T23:30:08.000Z",
-      "image": "https://img.youtube.com/vi/jnNEFqoOw84/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Satoshi’s Fortune &#038; Bitcoin’s Post-Quantum Debate",
-      "url": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
-      "date": "2026-12-07T22:30:35.000Z",
-      "image": "https://img.youtube.com/vi/TTMhTDakkDY/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Living Through the Singularity",
