@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-08T10:16:47.346Z",
+  "lastUpdated": "2026-12-08T12:16:41.038Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2228,
+  "taggedCount": 2229,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "TRIGGERnometry",
+      "title": "How I Learned to Stop Worrying and Love AI - Konstantin Kisin",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT1560705604.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT1560705604.mp3",
+      "date": "2026-12-08T10:15:00.000Z",
+      "duration": "635",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/5e25bdec-f2f0-11f1-a006-e7df907097fb/image/90cad30be1c5611c64993ceb5e3a73b2.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Triggernometry is proudly independent. Thanks to Ground News for making that possible: We use Ground News to escape the echo chamber and stay fully informed. Go to https://ground.news/triggernometry to save 40% on the Ground News unlimited access Vantage plan.\n\n- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\nKonstantin X / Twitter - https://x.com/KonstantinKisin\n\nKonstantin Substack - htt",
+      "guestTags": [
+        "Konstantin Kisin"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -47,18 +61,6 @@
       "guestTags": [
         "Jensen Huang"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Shawn Ryan Show",
-      "title": "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
-      "date": "2026-12-07T11:00:00.000Z",
-      "duration": "13487",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Johnny Chang is a Christian pastor, ex-gang member, and leads his online ministry, Core of the Heart. Drawing on his experiences with gang life, incarceration, and his conversion to Christianity, he shares his story to help others understand the Bible and apply it to their own personal lives. Through his online community, Core of the Heart, and his prison ministry, Chang discusses forgiveness, ide",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
@@ -135,6 +137,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "TRIGGERnometry",
+      "title": "How I Learned to Stop Worrying and Love AI - Konstantin Kisin",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT1560705604.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/prfx.byspotify.com/e/pscrb.fm/rss/p/s.gum.fm/s-65a84022ad283b3c6fda9305/mgln.ai/e/p63400/clrtpod.com/m/pscrb.fm/rss/p/traffic.megaphone.fm/AALT1560705604.mp3",
+      "date": "2026-12-08T10:15:00.000Z",
+      "duration": "635",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/5e25bdec-f2f0-11f1-a006-e7df907097fb/image/90cad30be1c5611c64993ceb5e3a73b2.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Triggernometry is proudly independent. Thanks to Ground News for making that possible: We use Ground News to escape the echo chamber and stay fully informed. Go to https://ground.news/triggernometry to save 40% on the Ground News unlimited access Vantage plan.\n\n- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\nKonstantin X / Twitter - https://x.com/KonstantinKisin\n\nKonstantin Substack - htt",
+      "guestTags": [
+        "Konstantin Kisin"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "Tax The Rich",
@@ -176,18 +192,6 @@
       "guestTags": [
         "Jensen Huang"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Shawn Ryan Show",
-      "title": "#363 Johnny Chang - Wah Ching Gang Member on 13 Years in Prison and Preaching on Death Row",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2083642956.mp3",
-      "date": "2026-12-07T11:00:00.000Z",
-      "duration": "13487",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Johnny Chang is a Christian pastor, ex-gang member, and leads his online ministry, Core of the Heart. Drawing on his experiences with gang life, incarceration, and his conversion to Christianity, he shares his story to help others understand the Bible and apply it to their own personal lives. Through his online community, Core of the Heart, and his prison ministry, Chang discusses forgiveness, ide",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
@@ -299,6 +303,9 @@
     }
   ],
   "guestIndex": {
+    "Konstantin Kisin": [
+      "aHR0cHM6Ly93d3cucG9kdHJh"
+    ],
     "Dave Smith": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
