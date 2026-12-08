@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-08T18:16:42.208Z",
+  "lastUpdated": "2026-12-08T20:16:49.205Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements",
+      "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+      "date": "2026-12-08T19:25:16.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Jordi Visser: Bitcoin &#038; Crypto Are the Quantum High Ground",
+      "url": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
+      "date": "2026-12-08T19:18:13.000Z",
+      "image": "https://img.youtube.com/vi/gCtGDeL7Wek/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "The a16z Growth Engineer Fellowship is back",
       "url": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
@@ -106,24 +124,6 @@
       "url": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
       "date": "2026-12-07T22:30:35.000Z",
       "image": "https://img.youtube.com/vi/TTMhTDakkDY/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff",
-      "url": "https://bitcoinmagazine.com/videos/peter-tchir-strategys-strc-showing-stress-after-quantum-selloff",
-      "date": "2026-12-07T21:30:23.000Z",
-      "image": "https://img.youtube.com/vi/C-56CqKySNE/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
-      "url": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-      "date": "2026-12-07T21:10:16.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
