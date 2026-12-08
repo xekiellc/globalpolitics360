@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-08T14:16:37.150Z",
+  "lastUpdated": "2026-12-08T16:16:30.533Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+      "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
+      "date": "2026-12-08T15:47:50.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Proposes-Rules-Letting-Broker-Dealers-Custody-Bitcoin-Alongside-Stocks.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
+      "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
+      "date": "2026-12-08T15:35:47.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Labor-Department-Finalizes-401k-Rule-Clearing-Path-for-Bitcoin-Crypto-and-Private-Assets.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+      "url": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
+      "date": "2026-12-08T15:22:27.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Empery-Digital-EMPD-Sells-Its-Last-Bitcoin-to-Fund-AI-Data-Center-Ending-17-Month-Treasury-Run.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Block&#8217;s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
       "url": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
@@ -75,24 +102,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
-      "url": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
-      "date": "2026-12-07T20:15:01.000Z",
-      "image": "https://img.youtube.com/vi/8RkxJvGk7t8/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
-      "url": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
-      "date": "2026-12-07T18:37:32.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Binance-Moves-15-Billion-in-Bitcoin-to-Quantum-Safe-Addresses-as-CZ-Says-He-Kept-Buying.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Living Through the Singularity",
       "url": "https://metatrends.substack.com/p/living-through-the-singularity",
       "date": "2026-12-07T18:29:24.000Z",
@@ -100,15 +109,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "AI is now the primary weapon for both hackers and defenders, fundamentally reshaping the cybersecurity landscape.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
-      "url": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
-      "date": "2026-12-07T17:50:19.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.40.22-AM.png",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "The Innovator’s DiLLMa",
