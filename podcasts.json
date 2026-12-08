@@ -1,10 +1,36 @@
 {
-  "lastUpdated": "2026-12-08T16:16:30.533Z",
+  "lastUpdated": "2026-12-08T18:16:42.208Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2229,
+  "taggedCount": 2231,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2593 - Dave Stewart",
+      "audioUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "date": "2026-12-08T18:00:00.000Z",
+      "duration": "10101",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock &amp; Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Award winner, Stewart has sold more than 100 million albums worldwide and co-wrote and produced the iconic hit \"Sweet Dreams (Are Made of This).\" His new album, \"The Way It Was Back Then,\" is availa",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/8/26: U.S. General Admits Iran Humiliation, NSA Warning On AI Encryption, Ben McKenzie On Prediction Markets",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/6c3e531c-46ad-4852-8e87-b51a01137574/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-8-26-u-s-general-admits-iran-humiliation-nsa-warning-on-ai-encryption-ben-mckenzie-on-prediction-markets",
+      "date": "2026-12-08T16:49:16.000Z",
+      "duration": "3220",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Ryan and Saagar discuss top U.S. general admits Iran humiliation, NSA warning on AI encryption cracking, Ben McKenzie on prediction markets negative impact on society. &nbsp; Ben McKenzie: https://www.goodreads.com/en/book/show/61783837-easy-moneyBart Butler: https://proton.me/blog/author/bart-butler &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and ",
+      "guestTags": [
+        "Edward Snowden"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "TRIGGERnometry",
@@ -47,32 +73,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/7/26: Schumer Announces 2028 Retirement, Nvidia Sinks As Key Report Delayed, U.S. Aircraft Shot Down Near Iran",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/eb14ddd3-ff19-41b0-8ea6-b519010d7b4f/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-7-26-schumer-announces-2028-retirement-nvidia-sinks-as-key-report-delayed-u-s-aircraft-shot-down-near-iran",
-      "date": "2026-12-07T16:53:04.000Z",
-      "duration": "4552",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Saagar discuss Schumer says he wont run in 2028, Nvidia stocks sink as key report delayed, U.S. aircraft shot down near Iran. &nbsp; Max Tegmark: https://www.amazon.com/dp/1101946598?lv=shuf&amp;channelId=500&amp;plpRedirect=mhFallback &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; ",
-      "guestTags": [
-        "Jensen Huang"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "Huberman Lab",
-      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
-      "audioUrl": "https://traffic.megaphone.fm/SCIM2502212506.mp3",
-      "listenUrl": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
-      "date": "2026-12-07T09:00:00.000Z",
-      "duration": "8056",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -137,6 +137,32 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2593 - Dave Stewart",
+      "audioUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "date": "2026-12-08T18:00:00.000Z",
+      "duration": "10101",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock &amp; Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Award winner, Stewart has sold more than 100 million albums worldwide and co-wrote and produced the iconic hit \"Sweet Dreams (Are Made of This).\" His new album, \"The Way It Was Back Then,\" is availa",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/8/26: U.S. General Admits Iran Humiliation, NSA Warning On AI Encryption, Ben McKenzie On Prediction Markets",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/6c3e531c-46ad-4852-8e87-b51a01137574/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-8-26-u-s-general-admits-iran-humiliation-nsa-warning-on-ai-encryption-ben-mckenzie-on-prediction-markets",
+      "date": "2026-12-08T16:49:16.000Z",
+      "duration": "3220",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Ryan and Saagar discuss top U.S. general admits Iran humiliation, NSA warning on AI encryption cracking, Ben McKenzie on prediction markets negative impact on society. &nbsp; Ben McKenzie: https://www.goodreads.com/en/book/show/61783837-easy-moneyBart Butler: https://proton.me/blog/author/bart-butler &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and ",
+      "guestTags": [
+        "Edward Snowden"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "TRIGGERnometry",
       "title": "How I Learned to Stop Worrying and Love AI - Konstantin Kisin",
@@ -178,32 +204,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/7/26: Schumer Announces 2028 Retirement, Nvidia Sinks As Key Report Delayed, U.S. Aircraft Shot Down Near Iran",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/eb14ddd3-ff19-41b0-8ea6-b519010d7b4f/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-7-26-schumer-announces-2028-retirement-nvidia-sinks-as-key-report-delayed-u-s-aircraft-shot-down-near-iran",
-      "date": "2026-12-07T16:53:04.000Z",
-      "duration": "4552",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Saagar discuss Schumer says he wont run in 2028, Nvidia stocks sink as key report delayed, U.S. aircraft shot down near Iran. &nbsp; Max Tegmark: https://www.amazon.com/dp/1101946598?lv=shuf&amp;channelId=500&amp;plpRedirect=mhFallback &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; ",
-      "guestTags": [
-        "Jensen Huang"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "Huberman Lab",
-      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
-      "audioUrl": "https://traffic.megaphone.fm/SCIM2502212506.mp3",
-      "listenUrl": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
-      "date": "2026-12-07T09:00:00.000Z",
-      "duration": "8056",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/62259dfe-f124-11f1-827a-1750d56db074/image/4eea0a9d3407d27eb0779c5343422e9a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Dr. Vinod Menon, PhD, Professor of Psychiatry and Behavioral Sciences at Stanford University, is an expert on brain networks for attention, learning and creativity. We discuss what underlies difficulty focusing and science-based tools for managing distraction. We also discuss autism, meditation, stimulants such as nicotine and caffeine, and lesser-known actionable tools to improve focus, learning,",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -303,6 +303,9 @@
     }
   ],
   "guestIndex": {
+    "Edward Snowden": [
+      "aHR0cHM6Ly9wb2R0cmFjLmNv"
+    ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
     ],
@@ -314,9 +317,6 @@
     ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ]
   }
 }
