@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-09T12:17:06.681Z",
+  "lastUpdated": "2026-12-09T14:16:26.731Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
+      "date": "2026-12-09T13:55:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Slips-to-60000-as-November-ETF-Outflows-Hit-Record.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don&#8217;t Exist Yet",
+      "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+      "date": "2026-12-09T13:06:59.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
       "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
@@ -100,24 +118,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
-      "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
-      "date": "2026-12-08T15:47:50.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Proposes-Rules-Letting-Broker-Dealers-Custody-Bitcoin-Alongside-Stocks.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
-      "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
-      "date": "2026-12-08T15:35:47.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Labor-Department-Finalizes-401k-Rule-Clearing-Path-for-Bitcoin-Crypto-and-Private-Assets.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "The Shape of Cars to Come",
