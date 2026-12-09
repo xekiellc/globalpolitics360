@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-09T10:16:41.623Z",
+  "lastUpdated": "2026-12-09T12:17:06.681Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2231,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "Mailbag: No Guests, No Standards (Members Only #357)",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228487487/1a8e7faed18ef0168dec59b108c35ab2.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/mailbag-no-guests-no-standards-members",
+      "date": "2026-12-09T12:02:27.000Z",
+      "duration": "738",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/228487487/f77c5a3dd854d6c984f81898ed7f2d7b.jpg",
+      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.com-Michael’s face is fucked up-The subway murder in New York City-Is anti-Asian violence structural? A response to Viet Thanh Nguyen-Did we actually get past 2020?-The Poo Problem in Our Republic-NYC’s “excellent” city services-Now, let’s get into the mail…-We’re back on potash-The gays don’t want Trump-Who are worse dru",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Theo Von - This Past Weekend",
@@ -71,18 +83,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "That's the Way It Wasn't (w/ Tony Dokoupil) #586",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227620603/079b1304c2e18f27aa88e98b11b77b86.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/thats-the-way-it-wasnt-w-tony-dokoupil",
-      "date": "2026-12-04T12:02:09.000Z",
-      "duration": "5807",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/227620603/ac568be375dbcff5ab60a79f6fc1ecce.jpg",
-      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeHis father was a major marijuana trafficker, Moynihan may or may not have launched his television career, and now Tony Dokoupil has the unenviable task of telling America what happened every day.-Tony just wanted to play baseball-How to pronounce Dokoupi",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
@@ -135,6 +135,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "Mailbag: No Guests, No Standards (Members Only #357)",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228487487/1a8e7faed18ef0168dec59b108c35ab2.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/mailbag-no-guests-no-standards-members",
+      "date": "2026-12-09T12:02:27.000Z",
+      "duration": "738",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/228487487/f77c5a3dd854d6c984f81898ed7f2d7b.jpg",
+      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.com-Michael’s face is fucked up-The subway murder in New York City-Is anti-Asian violence structural? A response to Viet Thanh Nguyen-Did we actually get past 2020?-The Poo Problem in Our Republic-NYC’s “excellent” city services-Now, let’s get into the mail…-We’re back on potash-The gays don’t want Trump-Who are worse dru",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Theo Von - This Past Weekend",
       "title": "#700 - Father Mike Schmitz",
@@ -200,18 +212,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "That's the Way It Wasn't (w/ Tony Dokoupil) #586",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/227620603/079b1304c2e18f27aa88e98b11b77b86.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/thats-the-way-it-wasnt-w-tony-dokoupil",
-      "date": "2026-12-04T12:02:09.000Z",
-      "duration": "5807",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/227620603/ac568be375dbcff5ab60a79f6fc1ecce.jpg",
-      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeHis father was a major marijuana trafficker, Moynihan may or may not have launched his television career, and now Tony Dokoupil has the unenviable task of telling America what happened every day.-Tony just wanted to play baseball-How to pronounce Dokoupi",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
