@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-09T16:17:03.610Z",
+  "lastUpdated": "2026-12-09T18:16:41.573Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
+      "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+      "date": "2026-12-09T17:35:51.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/5b479d94-5634-425c-875e-9e30f37b19ce_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "This Great Adventure",
+      "url": "https://blog.joelonsdale.com/p/this-great-adventure",
+      "date": "2026-12-09T17:02:06.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!TaFw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64653712-d809-4038-84b9-aedd3ef31af9_1200x630.png",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Investing in Valkai",
       "url": "https://www.a16z.news/p/investing-in-valkai",
@@ -343,24 +361,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "The a16z FDE Fellowship is back",
-      "url": "https://www.a16z.news/p/the-a16z-fde-fellowship-is-back",
-      "date": "2026-11-19T17:26:00.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/80108049-6562-4eeb-8594-2796eed5b763_1200x630.jpeg",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Ep 170: Roger Zakheim on What Historians Get Wrong About Reagan & How His Military Buildup Won the Cold War",
-      "url": "https://blog.joelonsdale.com/p/ep-170-roger-zakheim-on-what-historians",
-      "date": "2026-11-18T22:04:37.000Z",
-      "image": "",
-      "source": "Joe Lonsdale / 8VC",
-      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
-      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
     }
   ]
 }

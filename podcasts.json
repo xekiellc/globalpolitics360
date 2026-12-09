@@ -1,10 +1,36 @@
 {
-  "lastUpdated": "2026-12-09T16:17:03.610Z",
+  "lastUpdated": "2026-12-09T18:16:41.573Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
-  "taggedCount": 2231,
+  "taggedCount": 2232,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2594 - Luke Reagan",
+      "audioUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "date": "2026-12-09T18:00:00.000Z",
+      "duration": "10359",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel.\n\nhttp://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fourthwall.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-u",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/9/26: Cramer Meltdown Over Jensen, Abdul Surges For 2028, Vance Plummets Against Rubio",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/dbcb4cf0-8b88-4f15-9f99-b51b010ef08c/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-9-26-cramer-meltdown-over-jensen-abdul-surges-for-2028-vance-plummets-against-rubio",
+      "date": "2026-12-09T16:43:53.000Z",
+      "duration": "4047",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Emily Jim Cramer meltdown over Jensen Huang, Abdul surges as Dems beg him to run in 2028, JD Vance plummets against Rubio. &nbsp; Nestor Guillen: https://www.ndguillen.com/about.html &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
       "show": "The Fifth Column",
@@ -28,32 +54,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/c2cb2c9a-f391-11f1-ab74-2b9859f55a67/image/3a71caf44bab54eeb710e044017f629a.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Father Mike Schmitz is a Catholic priest, author, and campus chaplain at the University of Minnesota Duluth. He hosts the popular series “The Bible in a Year”.&amp;nbsp;\n\nFather Mike joins Theo to talk about choosing priesthood over marriage, what the Bible teaches about breaking destructive habits, and why it can feel uncomfortable to let yourself be loved.&amp;nbsp;\n\nFather Mike Schmitz: https:/",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2593 - Dave Stewart",
-      "audioUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
-      "date": "2026-12-08T18:00:00.000Z",
-      "duration": "10341",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock &amp; Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Award winner, Stewart has sold more than 100 million albums worldwide and co-wrote and produced the iconic hit \"Sweet Dreams (Are Made of This).\" His new album, \"The Way It Was Back Then,\" is availa",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/8/26: U.S. General Admits Iran Humiliation, NSA Warning On AI Encryption, Ben McKenzie On Prediction Markets",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/6c3e531c-46ad-4852-8e87-b51a01137574/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-8-26-u-s-general-admits-iran-humiliation-nsa-warning-on-ai-encryption-ben-mckenzie-on-prediction-markets",
-      "date": "2026-12-08T16:49:16.000Z",
-      "duration": "3220",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Ryan and Saagar discuss top U.S. general admits Iran humiliation, NSA warning on AI encryption cracking, Ben McKenzie on prediction markets negative impact on society. &nbsp; Ben McKenzie: https://www.goodreads.com/en/book/show/61783837-easy-moneyBart Butler: https://proton.me/blog/author/bart-butler &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and ",
-      "guestTags": [
-        "Edward Snowden"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -135,6 +135,32 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2594 - Luke Reagan",
+      "audioUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "date": "2026-12-09T18:00:00.000Z",
+      "duration": "10359",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel.\n\nhttp://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fourthwall.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-u",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/9/26: Cramer Meltdown Over Jensen, Abdul Surges For 2028, Vance Plummets Against Rubio",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/dbcb4cf0-8b88-4f15-9f99-b51b010ef08c/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-9-26-cramer-meltdown-over-jensen-abdul-surges-for-2028-vance-plummets-against-rubio",
+      "date": "2026-12-09T16:43:53.000Z",
+      "duration": "4047",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Emily Jim Cramer meltdown over Jensen Huang, Abdul surges as Dems beg him to run in 2028, JD Vance plummets against Rubio. &nbsp; Nestor Guillen: https://www.ndguillen.com/about.html &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
       "show": "The Fifth Column",
       "title": "Mailbag: No Guests, No Standards (Members Only #357)",
@@ -157,32 +183,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/c2cb2c9a-f391-11f1-ab74-2b9859f55a67/image/3a71caf44bab54eeb710e044017f629a.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Father Mike Schmitz is a Catholic priest, author, and campus chaplain at the University of Minnesota Duluth. He hosts the popular series “The Bible in a Year”.&amp;nbsp;\n\nFather Mike joins Theo to talk about choosing priesthood over marriage, what the Bible teaches about breaking destructive habits, and why it can feel uncomfortable to let yourself be loved.&amp;nbsp;\n\nFather Mike Schmitz: https:/",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2593 - Dave Stewart",
-      "audioUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT7834883458.mp3",
-      "date": "2026-12-08T18:00:00.000Z",
-      "duration": "10341",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock &amp; Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Award winner, Stewart has sold more than 100 million albums worldwide and co-wrote and produced the iconic hit \"Sweet Dreams (Are Made of This).\" His new album, \"The Way It Was Back Then,\" is availa",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/8/26: U.S. General Admits Iran Humiliation, NSA Warning On AI Encryption, Ben McKenzie On Prediction Markets",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/6c3e531c-46ad-4852-8e87-b51a01137574/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-8-26-u-s-general-admits-iran-humiliation-nsa-warning-on-ai-encryption-ben-mckenzie-on-prediction-markets",
-      "date": "2026-12-08T16:49:16.000Z",
-      "duration": "3220",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Ryan and Saagar discuss top U.S. general admits Iran humiliation, NSA warning on AI encryption cracking, Ben McKenzie on prediction markets negative impact on society. &nbsp; Ben McKenzie: https://www.goodreads.com/en/book/show/61783837-easy-moneyBart Butler: https://proton.me/blog/author/bart-butler &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and ",
-      "guestTags": [
-        "Edward Snowden"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -299,7 +299,7 @@
     }
   ],
   "guestIndex": {
-    "Edward Snowden": [
+    "Jensen Huang": [
       "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ],
     "Dave Smith": [
