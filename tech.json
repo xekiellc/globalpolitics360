@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-09T20:16:41.450Z",
+  "lastUpdated": "2026-12-09T22:17:10.881Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+      "date": "2026-12-09T21:55:13.000Z",
+      "image": "https://img.youtube.com/vi/VxSULLHBcks/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "A Historic Victory for American Reindustrialization",
+      "url": "https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat",
+      "date": "2026-12-09T21:46:42.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/2334ee1f-165b-4f7d-ba11-8e5626b0ebd1_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
+      "url": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
+      "date": "2026-12-09T21:27:17.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Blockchain-Association-Leads-83-Crypto-Organizations-in-Joint-Commitment-to-Post-Quantum-Security.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
+      "url": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
+      "date": "2026-12-09T20:36:03.000Z",
+      "image": "https://img.youtube.com/vi/hhaPEz6D9Gk/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
       "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
@@ -106,33 +142,6 @@
       "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
       "date": "2026-12-09T13:06:59.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-      "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-      "date": "2026-12-08T23:23:58.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/06/GameStop-Raising-450-Million-From-Convertible-Senior-Notes-To-Make-Investments.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin: The Whales Have Arrived",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
-      "date": "2026-12-08T23:15:18.000Z",
-      "image": "https://img.youtube.com/vi/7_ATIppKUjg/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
-      "url": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
-      "date": "2026-12-08T21:30:19.000Z",
-      "image": "https://img.youtube.com/vi/gnhGFMVpYWo/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/charts-of-the-week-there-is-no-gen",
       "date": "2026-11-20T15:08:14.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/55fd431d-e866-4cc7-b35f-65c3d56dd1cb_5688x3200.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Welcome Edgard Kagan",
-      "url": "https://www.a16z.news/p/welcome-edgard-kagan",
-      "date": "2026-11-20T15:03:00.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/2e637f6e-5d93-4c19-a9ac-2d3fab8d04d9_2844x1495.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
