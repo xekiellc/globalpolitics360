@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-09T04:16:47.506Z",
+  "lastUpdated": "2026-12-09T06:16:25.127Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 27,
+  "taggedCount": 8,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "ZqrPE0IkQks",
-      "show": "Shawn Ryan Show",
-      "title": "The One Rule You Can't Break in a California Prison 😳",
-      "url": "https://www.youtube.com/watch?v=ZqrPE0IkQks",
-      "date": "2026-12-09T02:00:38.000Z",
-      "image": "https://i3.ytimg.com/vi/ZqrPE0IkQks/hqdefault.jpg",
-      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
+      "videoId": "Y90vhs_35ZI",
+      "show": "All-In Podcast",
+      "title": "Databricks CEO: Companies Are Afraid to Unleash AI",
+      "url": "https://www.youtube.com/watch?v=Y90vhs_35ZI",
+      "date": "2026-12-08T00:30:08.000Z",
+      "image": "https://i2.ytimg.com/vi/Y90vhs_35ZI/hqdefault.jpg",
+      "desc": "Thanks to our partner for making this possible:\n\nAirwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments, treasury, and spend management to embedded finance. Learn more at https://airwallex.",
       "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "ZqrPE0IkQks",
-      "show": "Shawn Ryan Show",
-      "title": "The One Rule You Can't Break in a California Prison 😳",
-      "url": "https://www.youtube.com/watch?v=ZqrPE0IkQks",
-      "date": "2026-12-09T02:00:38.000Z",
-      "image": "https://i3.ytimg.com/vi/ZqrPE0IkQks/hqdefault.jpg",
-      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
+      "videoId": "Y90vhs_35ZI",
+      "show": "All-In Podcast",
+      "title": "Databricks CEO: Companies Are Afraid to Unleash AI",
+      "url": "https://www.youtube.com/watch?v=Y90vhs_35ZI",
+      "date": "2026-12-08T00:30:08.000Z",
+      "image": "https://i2.ytimg.com/vi/Y90vhs_35ZI/hqdefault.jpg",
+      "desc": "Thanks to our partner for making this possible:\n\nAirwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments, treasury, and spend management to embedded finance. Learn more at https://airwallex.",
       "guestTags": []
     }
   ],
