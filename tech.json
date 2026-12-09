@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-09T14:16:26.731Z",
+  "lastUpdated": "2026-12-09T16:17:03.610Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Investing in Valkai",
+      "url": "https://www.a16z.news/p/investing-in-valkai",
+      "date": "2026-12-09T15:02:30.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/9c575b9d-fe00-40dd-98ab-82ed66a46e9b_1800x945.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Investing in Kaon",
+      "url": "https://www.a16z.news/p/investing-in-kaon",
+      "date": "2026-12-09T15:02:29.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!roTZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F585e499c-43f3-4df1-adc9-5e68879180c3_1800x945.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
+      "date": "2026-12-09T15:00:34.000Z",
+      "image": "https://img.youtube.com/vi/Dj2Ec7773VQ/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Nears $50,000 for the First Time Since Friday&#8217;s Break Below",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
+      "date": "2026-12-09T14:19:31.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
       "url": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
@@ -70,24 +106,6 @@
       "url": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
       "date": "2026-12-08T20:30:06.000Z",
       "image": "https://img.youtube.com/vi/LP8oUY47nIY/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin&#8217;s Post-Quantum Replacements",
-      "url": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
-      "date": "2026-12-08T19:25:16.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Jordi Visser: Bitcoin &#038; Crypto Are the Quantum High Ground",
-      "url": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
-      "date": "2026-12-08T19:18:13.000Z",
-      "image": "https://img.youtube.com/vi/gCtGDeL7Wek/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -343,24 +361,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Investing in Linq",
-      "url": "https://www.a16z.news/p/investing-in-linq",
-      "date": "2026-11-18T17:05:33.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d5b2d5f1-b1df-43af-abfb-cc4c476904d8_1800x945.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Investing in Boltz",
-      "url": "https://www.a16z.news/p/investing-in-boltz",
-      "date": "2026-11-18T15:00:48.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/83664a2c-ccdb-4d37-b191-3c2a7dbce9a1_1200x630.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
