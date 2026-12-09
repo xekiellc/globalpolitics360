@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-09T18:16:41.573Z",
+  "lastUpdated": "2026-12-09T20:16:41.450Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+      "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+      "date": "2026-12-09T19:36:01.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Fed-Raises-Rates-by-25-Basis-Points-Most-Officials-Project-Two-or-Three-More-Hikes-in-2027.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Why Satoshi’s Coins Should NEVER Be Frozen &#124; David Bailey",
+      "url": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
+      "date": "2026-12-09T19:05:29.000Z",
+      "image": "https://img.youtube.com/vi/Po0shhx_yo4/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
+      "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
+      "date": "2026-12-09T18:30:45.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/French-Lawmakers-Propose-5-Year-Prison-Terms-for-Privacy-Coin-and-Mixer-Use.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Investing in World Mechanics",
+      "url": "https://www.a16z.news/p/investing-in-world-mechanics",
+      "date": "2026-12-09T18:15:39.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!5kFs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e5d0fac-a091-40cd-a323-0c7d37a60779_1800x945.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
     {
       "title": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
       "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
@@ -97,33 +133,6 @@
       "url": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
       "date": "2026-12-08T21:30:19.000Z",
       "image": "https://img.youtube.com/vi/gnhGFMVpYWo/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
-      "url": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
-      "date": "2026-12-08T21:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/DOJ-Targets-800-Defendants-in-Largest-Ever-Scam-Crackdown-Including-Crypto-Fraud.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Jordi Visser: Bitcoin Isn&#8217;t Going to Zero, but Quantum Fear Will Hit Banks",
-      "url": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
-      "date": "2026-12-08T20:46:31.000Z",
-      "image": "https://www.youtube.com/embed/gCtGDeL7Wek",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
-      "url": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
-      "date": "2026-12-08T20:30:06.000Z",
-      "image": "https://img.youtube.com/vi/LP8oUY47nIY/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Weekly Dose of Optimism #220",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-220",
-      "date": "2026-11-20T13:52:45.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!PPUN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27d68c14-5cc8-42fd-afe9-cbd625d8687a_960x540.gif",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
