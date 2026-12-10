@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-10T18:16:07.404Z",
+  "lastUpdated": "2026-12-10T21:15:49.350Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+      "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+      "date": "2026-12-10T21:03:11.000Z",
+      "image": "https://www.youtube.com/embed/XNuDoZWVr_w",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic",
+      "url": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
+      "date": "2026-12-10T21:00:38.000Z",
+      "image": "https://img.youtube.com/vi/TO6Th5bZCSk/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
+      "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+      "date": "2026-12-10T19:45:29.000Z",
+      "image": "https://img.youtube.com/vi/Moep_6TQAPU/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals",
+      "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
+      "date": "2026-12-10T18:55:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Maxine-Waters-Wins-House-Financial-Services-Gavel-153-107-as-Democrats-Target-Trump-Crypto-Deals.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
+      "url": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+      "date": "2026-12-10T18:51:25.000Z",
+      "image": "https://img.youtube.com/vi/XNuDoZWVr_w/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
       "url": "https://bitcoinmagazine.com/news/bitwise-cio-matt-hougan-says-crypto",
@@ -66,15 +111,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
-      "url": "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all",
-      "date": "2026-12-10T14:24:51.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Targets-Jan.-19-to-Make-All-Its-Stored-Bitcoin-Quantum-Resistant-as-Exchanges-Move-Wallets.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Investing in Tacit Labs",
       "url": "https://www.a16z.news/p/investing-in-tacit-labs",
       "date": "2026-12-10T14:02:35.000Z",
@@ -82,42 +118,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-      "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
-      "date": "2026-12-10T00:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/05/President-Trump-Supports-Strategic-Bitcoin-Reserve-Bill-Senator-Lummis-Says.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
-      "url": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
-      "date": "2026-12-09T23:48:43.000Z",
-      "image": "https://img.youtube.com/vi/fvuvNJi42Gw/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
-      "url": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
-      "date": "2026-12-09T23:45:00.000Z",
-      "image": "https://www.youtube.com/embed/hhaPEz6D9Gk",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
-      "date": "2026-12-09T21:55:13.000Z",
-      "image": "https://img.youtube.com/vi/VxSULLHBcks/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "A Historic Victory for American Reindustrialization",
