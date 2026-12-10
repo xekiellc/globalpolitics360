@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-10T08:16:37.206Z",
+  "lastUpdated": "2026-12-10T10:16:34.031Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2234,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Essentials: How Meditation Works &amp; Science-Based Effective Meditations",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM3207440159.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+      "date": "2026-12-10T09:00:00.000Z",
+      "duration": "2117",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/330becfa-f447-11f1-a877-df5acbbdb1f1/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode of Huberman Lab Essentials, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to increase alertness or promote relaxation. I also share practical tools for developing a short, consistent ",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -46,18 +58,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2594 - Luke Reagan",
-      "audioUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
-      "date": "2026-12-09T18:00:00.000Z",
-      "duration": "10599",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel.\n\nhttp://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fourthwall.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-u",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -136,6 +136,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Essentials: How Meditation Works &amp; Science-Based Effective Meditations",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM3207440159.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+      "date": "2026-12-10T09:00:00.000Z",
+      "duration": "2117",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/330becfa-f447-11f1-a877-df5acbbdb1f1/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode of Huberman Lab Essentials, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to increase alertness or promote relaxation. I also share practical tools for developing a short, consistent ",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "The Unbelievable Hypocrisy",
@@ -176,18 +188,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2594 - Luke Reagan",
-      "audioUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT6385747512.mp3",
-      "date": "2026-12-09T18:00:00.000Z",
-      "duration": "10599",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel.\n\nhttp://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fourthwall.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-u",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
