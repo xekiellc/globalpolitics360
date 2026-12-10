@@ -1,10 +1,34 @@
 {
-  "lastUpdated": "2026-12-10T14:16:51.078Z",
+  "lastUpdated": "2026-12-10T18:16:07.404Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2236,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2595 - Jessica Jackson &amp; Josh Dubin",
+      "audioUrl": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "date": "2026-12-10T18:00:00.000Z",
+      "duration": "9151",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/1a473d38-f432-11f1-90cc-cba489ba2db9/image/85ecb3f6e00cad9a5c3c0bcf2654a226.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing America's incarceration rate. She was the youngest mayor of the city of Mill Valley.&amp;nbsp;\n\nhttps://reformalliance.com/\n\n\n\nJosh Dubin is the executive director of the Perlmutter Center for Legal Ju",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/10/26: Obama Says Kill The Filibuster, Bank Collapse As Debt Bubble Looms, Bibi Officially Out ft Arab Barghouti",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/c6fa4f89-d8f3-46de-bd79-b51c011d022f/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-10-26-obama-says-kill-the-filibuster-bank-collapse-as-debt-bubble-looms-bibi-officially-out-ft-arab-barghouti",
+      "date": "2026-12-10T17:24:35.000Z",
+      "duration": "2846",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Saagar discuss Obama tells Dems to kill the filibuster, bank collapses as debt bubble looms, Bibi officially out as Eisenkot takes power. &nbsp; Julian Andreone: https://x.com/JulianAndreoneArab Barghouti: https://www.instagram.com/aarabbarghouthi/?hl=en &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breaki",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
@@ -17,20 +41,6 @@
       "desc": "Alex White is a former National Security Agency engineer, co-founder of the Glacier App, and Chief Technology Officer of Glacier Security. The Glacier App is a mobile security app for individuals, and Glacier Security builds secure communications tools for enterprises and government. Drawing on his intelligence background, Alex helps people and organizations understand how their phones, location d",
       "guestTags": [
         "Edward Snowden"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "Carry That Message: Terrorism, Hostage Recovery & Drone Warfare with Dan O’Shea",
-      "audioUrl": "https://traffic.megaphone.fm/APO4122621403.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Carry-That-Message-Terrorism--Hostage-Recovery--Drone-Warfare-with-Dan-OShea-e3tu974",
-      "date": "2026-12-10T11:00:00.000Z",
-      "duration": "01:14:48",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796884633263-b7c452ef9e7ef.jpg",
-      "desc": "Every generation has its Pearl Harbor or its 9/11 moment. Are we doing enough to prepare the next generation for theirs?On this episode of The Watch Floor, I sit down with retired U.S. Navy SEAL Commander, hostage recovery specialist, author, and University of Tampa adjunct professor Dan O’Shea to discuss the importance of sharing our knowledge and operational experience forward.With roughly a qua",
-      "guestTags": [
-        "Sarah Adams"
       ]
     },
     {
@@ -59,20 +69,6 @@
       "desc": "Emily Jashinsky reacts to the conservative backlash over JD Vance's comments about wealth inequality and affordability, including criticism from Ben Shapiro and Michael Knowles. Then Emily is joined by master sculptor Sabin Howard and his wife, author and filmmaker Traci Slatton Howard, to discuss their upcoming documentary, “HEROIC: SABIN HOWARD SCULPTS THE NATIONAL WWI MEMORIAL,” President Trump",
       "guestTags": [
         "Emily Jashinsky"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/9/26: Cramer Meltdown Over Jensen, Abdul Surges For 2028, Vance Plummets Against Rubio",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/dbcb4cf0-8b88-4f15-9f99-b51b010ef08c/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-9-26-cramer-meltdown-over-jensen-abdul-surges-for-2028-vance-plummets-against-rubio",
-      "date": "2026-12-09T16:43:53.000Z",
-      "duration": "4047",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Emily Jim Cramer meltdown over Jensen Huang, Abdul surges as Dems beg him to run in 2028, JD Vance plummets against Rubio. &nbsp; Nestor Guillen: https://www.ndguillen.com/about.html &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&",
-      "guestTags": [
-        "Jensen Huang"
       ]
     },
     {
@@ -139,17 +135,27 @@
   "archive": [
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "Carry That Message: Terrorism, Hostage Recovery & Drone Warfare with Dan O’Shea",
-      "audioUrl": "https://traffic.megaphone.fm/APO4122621403.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Carry-That-Message-Terrorism--Hostage-Recovery--Drone-Warfare-with-Dan-OShea-e3tu974",
-      "date": "2026-12-10T11:00:00.000Z",
-      "duration": "01:14:48",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1796884633263-b7c452ef9e7ef.jpg",
-      "desc": "Every generation has its Pearl Harbor or its 9/11 moment. Are we doing enough to prepare the next generation for theirs?On this episode of The Watch Floor, I sit down with retired U.S. Navy SEAL Commander, hostage recovery specialist, author, and University of Tampa adjunct professor Dan O’Shea to discuss the importance of sharing our knowledge and operational experience forward.With roughly a qua",
-      "guestTags": [
-        "Sarah Adams"
-      ]
+      "show": "The Joe Rogan Experience",
+      "title": "#2595 - Jessica Jackson &amp; Josh Dubin",
+      "audioUrl": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "date": "2026-12-10T18:00:00.000Z",
+      "duration": "9151",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/1a473d38-f432-11f1-90cc-cba489ba2db9/image/85ecb3f6e00cad9a5c3c0bcf2654a226.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing America's incarceration rate. She was the youngest mayor of the city of Mill Valley.&amp;nbsp;\n\nhttps://reformalliance.com/\n\n\n\nJosh Dubin is the executive director of the Perlmutter Center for Legal Ju",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/10/26: Obama Says Kill The Filibuster, Bank Collapse As Debt Bubble Looms, Bibi Officially Out ft Arab Barghouti",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/c6fa4f89-d8f3-46de-bd79-b51c011d022f/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-10-26-obama-says-kill-the-filibuster-bank-collapse-as-debt-bubble-looms-bibi-officially-out-ft-arab-barghouti",
+      "date": "2026-12-10T17:24:35.000Z",
+      "duration": "2846",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal and Saagar discuss Obama tells Dems to kill the filibuster, bank collapses as debt bubble looms, Bibi officially out as Eisenkot takes power. &nbsp; Julian Andreone: https://x.com/JulianAndreoneArab Barghouti: https://www.instagram.com/aarabbarghouthi/?hl=en &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breaki",
+      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -191,20 +197,6 @@
       "desc": "Emily Jashinsky reacts to the conservative backlash over JD Vance's comments about wealth inequality and affordability, including criticism from Ben Shapiro and Michael Knowles. Then Emily is joined by master sculptor Sabin Howard and his wife, author and filmmaker Traci Slatton Howard, to discuss their upcoming documentary, “HEROIC: SABIN HOWARD SCULPTS THE NATIONAL WWI MEMORIAL,” President Trump",
       "guestTags": [
         "Emily Jashinsky"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/9/26: Cramer Meltdown Over Jensen, Abdul Surges For 2028, Vance Plummets Against Rubio",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/dbcb4cf0-8b88-4f15-9f99-b51b010ef08c/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-9-26-cramer-meltdown-over-jensen-abdul-surges-for-2028-vance-plummets-against-rubio",
-      "date": "2026-12-09T16:43:53.000Z",
-      "duration": "4047",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Emily Jim Cramer meltdown over Jensen Huang, Abdul surges as Dems beg him to run in 2028, JD Vance plummets against Rubio. &nbsp; Nestor Guillen: https://www.ndguillen.com/about.html &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&",
-      "guestTags": [
-        "Jensen Huang"
       ]
     },
     {
@@ -305,9 +297,6 @@
     }
   ],
   "guestIndex": {
-    "Sarah Adams": [
-      "aHR0cHM6Ly90cmFmZmljLm1l"
-    ],
     "Edward Snowden": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
     ],
@@ -316,9 +305,6 @@
     ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly9wb2R0cmFjLmNv"
     ]
   }
 }

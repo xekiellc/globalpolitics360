@@ -1,7 +1,79 @@
 {
-  "lastUpdated": "2026-12-10T14:16:51.078Z",
+  "lastUpdated": "2026-12-10T18:16:07.404Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
+      "url": "https://bitcoinmagazine.com/news/bitwise-cio-matt-hougan-says-crypto",
+      "date": "2026-12-10T18:13:18.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitwise-CIO-Matt-Hougan-Says-Crypto-Can-Return-to-All-Time-Highs-if-Blockchains-Finish-Quantum-Upgrades.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "AJ Scaramucci: Bitcoin &#038; the Singularity Supercycle",
+      "url": "https://bitcoinmagazine.com/videos/aj-scaramucci-bitcoin-the-singularity-supercycle",
+      "date": "2026-12-10T17:00:07.000Z",
+      "image": "https://img.youtube.com/vi/r4F5gXhD89E/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027",
+      "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
+      "date": "2026-12-10T16:25:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nasdaq-NDAQ-Plans-Latitude-ATS-a-Trading-Venue-for-Tokenized-Equities-Set-for-Q2-2027.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Remixpoint Approves Up to ¥500 Million More Bitcoin, Funded With Surplus Cash",
+      "url": "https://bitcoinmagazine.com/news/remixpoint-approves-million-more-bitcoin",
+      "date": "2026-12-10T16:03:59.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Remixpoint-Approves-Up-to-¥500-Million-More-Bitcoin-Funded-With-Surplus-Cash.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Uncovering Hidden Giants in the Industrial Stack",
+      "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "date": "2026-12-10T15:33:06.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/c9d3fa54-2760-4013-a79f-9382c67d88a0_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Daisy Wolf",
+      "url": "https://www.a16z.news/p/daisy-wolf",
+      "date": "2026-12-10T15:02:11.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!JNX3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f37999c-e5e5-439e-ac03-fd07dd1c34d2_2400x1260.jpeg",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
+      "date": "2026-12-10T14:31:16.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Sinks-Below-Average-Holders-Cost-Basis-First-Time-Since-2023.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets",
+      "url": "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all",
+      "date": "2026-12-10T14:24:51.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Targets-Jan.-19-to-Make-All-Its-Stored-Bitcoin-Quantum-Resistant-as-Exchanges-Move-Wallets.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Investing in Tacit Labs",
       "url": "https://www.a16z.news/p/investing-in-tacit-labs",
@@ -57,51 +129,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
-      "url": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
-      "date": "2026-12-09T21:27:17.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Blockchain-Association-Leads-83-Crypto-Organizations-in-Joint-Commitment-to-Post-Quantum-Security.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
-      "url": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
-      "date": "2026-12-09T20:36:03.000Z",
-      "image": "https://img.youtube.com/vi/hhaPEz6D9Gk/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
-      "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
-      "date": "2026-12-09T19:36:01.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Fed-Raises-Rates-by-25-Basis-Points-Most-Officials-Project-Two-or-Three-More-Hikes-in-2027.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Why Satoshi’s Coins Should NEVER Be Frozen &#124; David Bailey",
-      "url": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
-      "date": "2026-12-09T19:05:29.000Z",
-      "image": "https://img.youtube.com/vi/Po0shhx_yo4/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
-      "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
-      "date": "2026-12-09T18:30:45.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/French-Lawmakers-Propose-5-Year-Prison-Terms-for-Privacy-Coin-and-Mixer-Use.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Investing in World Mechanics",
       "url": "https://www.a16z.news/p/investing-in-world-mechanics",
       "date": "2026-12-09T18:15:39.000Z",
@@ -145,15 +172,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
-      "date": "2026-12-09T15:00:34.000Z",
-      "image": "https://img.youtube.com/vi/Dj2Ec7773VQ/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "The a16z Growth Engineer Fellowship is back",
@@ -343,24 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "How to Win Bots and Influence Purchases",
-      "url": "https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents",
-      "date": "2026-11-23T15:04:27.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/487b686d-8bf9-4d86-a7ef-bdbbad7bcb65_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Anthropic Is Public. What Does That Mean for You?",
-      "url": "https://metatrends.substack.com/p/anthropic-is-public-what-does-that",
-      "date": "2026-11-20T17:32:23.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!ms-7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904e3f95-6ef5-4db9-8a4f-ce1d382f1a46_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     }
   ]
 }
