@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-10T12:16:23.819Z",
+  "lastUpdated": "2026-12-10T14:16:51.078Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Investing in Tacit Labs",
+      "url": "https://www.a16z.news/p/investing-in-tacit-labs",
+      "date": "2026-12-10T14:02:35.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/988eb68c-f5f5-403a-b48a-c3a8162083d9_1800x945.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
     {
       "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
       "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
@@ -352,15 +361,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "Charts of the Week: There is No Gen Z",
-      "url": "https://www.a16z.news/p/charts-of-the-week-there-is-no-gen",
-      "date": "2026-11-20T15:08:14.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/55fd431d-e866-4cc7-b35f-65c3d56dd1cb_5688x3200.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
