@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-11T12:16:00.548Z",
+  "lastUpdated": "2026-12-11T15:15:52.282Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Charts of the Week: Agents Pay In Cache",
+      "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "date": "2026-12-11T15:08:04.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/adaed4e4-e6f6-498b-8c40-2ecca79af6b0_5688x2990.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
+      "url": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
+      "date": "2026-12-11T14:55:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Maxi-Jack-Dorsey-Unveils-Chat-App.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+      "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+      "date": "2026-12-11T14:26:59.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
+      "date": "2026-12-11T14:01:22.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Craters-Over-13-in-a-Week-to-65500-as-Weekend-Selling-Breaks-Fridays-Low.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Weekly Dose of Optimism #223",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
+      "date": "2026-12-11T13:21:41.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!hpiL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5235af5-e21c-46b6-843b-31af810a9b31_1200x600.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
     {
       "title": "To Supercharge American Industry, Supercharge American Energy",
       "url": "https://blog.joelonsdale.com/p/to-supercharge-american-industry",
@@ -75,24 +120,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027",
-      "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
-      "date": "2026-12-10T16:25:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nasdaq-NDAQ-Plans-Latitude-ATS-a-Trading-Venue-for-Tokenized-Equities-Set-for-Q2-2027.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Remixpoint Approves Up to ¥500 Million More Bitcoin, Funded With Surplus Cash",
-      "url": "https://bitcoinmagazine.com/news/remixpoint-approves-million-more-bitcoin",
-      "date": "2026-12-10T16:03:59.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Remixpoint-Approves-Up-to-¥500-Million-More-Bitcoin-Funded-With-Surplus-Cash.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Uncovering Hidden Giants in the Industrial Stack",
       "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
       "date": "2026-12-10T15:33:06.000Z",
@@ -109,15 +136,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
-      "date": "2026-12-10T14:31:16.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Sinks-Below-Average-Holders-Cost-Basis-First-Time-Since-2023.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Investing in Tacit Labs",
@@ -343,24 +361,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Wisdom from Steve Jurvetson (VC & SpaceX Board Member)",
-      "url": "https://metatrends.substack.com/p/wisdom-from-steve-jurvetson-vc-and",
-      "date": "2026-11-25T18:16:27.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!J2Gw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62e57632-f96e-445b-98de-8371cefa91fe_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "We're Getting the Biggest Security Upgrade of Our Lifetime",
-      "url": "https://metatrends.substack.com/p/were-getting-the-biggest-security",
-      "date": "2026-11-23T19:55:17.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!UsKW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2733443a-1826-4d18-b9d5-4932881ec7ff_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     }
   ]
 }
