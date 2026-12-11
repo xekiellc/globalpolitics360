@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-11T09:16:07.154Z",
+  "lastUpdated": "2026-12-11T12:16:00.548Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 13,
   "taggedCount": 2236,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "Libertarian Inflections and Infections w/ Liz Wolfe (# 587)",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228642507/68d60b88605d32baa6dbb3c9f90737bf.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/libertarian-inflections-and-infections",
+      "date": "2026-12-11T12:02:29.000Z",
+      "duration": "5658",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/228642507/8f9c77fce3559eec4c607ce46128c091.jpg",
+      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribe-Welcome back, Liz Wolfe! Wait, what?-It’s time for Matt and Michael to transition-A spiritually 16-year-old boy is having a little girl-The neuroses of affluent American parents-Free-range children, endless liability waivers-Do the kid bridge, Moynihan-",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
       "show": "Breaking Points",
@@ -70,18 +82,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "Mailbag: No Guests, No Standards (Members Only #357)",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228487487/eaff9011637169e10c1da2f78b0cf11b.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/mailbag-no-guests-no-standards-members",
-      "date": "2026-12-09T12:02:27.000Z",
-      "duration": "695",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/228487487/2996bca71b4699eaad6b303eb02f968f.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.com-Michael’s face is fucked up-The subway murder in New York City-Is anti-Asian violence structural? A response to Viet Thanh Nguyen-Did we actually get past 2020?-The Poo Problem in Our Republic-NYC’s “excellent” city services-Now, let’s get into the mail…-We’re back on potash-The gays don’t want Trump-Who are worse dru",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
@@ -134,6 +134,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "Libertarian Inflections and Infections w/ Liz Wolfe (# 587)",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228642507/68d60b88605d32baa6dbb3c9f90737bf.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/libertarian-inflections-and-infections",
+      "date": "2026-12-11T12:02:29.000Z",
+      "duration": "5658",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/228642507/8f9c77fce3559eec4c607ce46128c091.jpg",
+      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribe-Welcome back, Liz Wolfe! Wait, what?-It’s time for Matt and Michael to transition-A spiritually 16-year-old boy is having a little girl-The neuroses of affluent American parents-Free-range children, endless liability waivers-Do the kid bridge, Moynihan-",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
       "show": "Breaking Points",
       "title": "Zohran Exclusive: AOC, 2028, Tax The Rich, Jacky Liang",
@@ -198,18 +210,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "Mailbag: No Guests, No Standards (Members Only #357)",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228487487/eaff9011637169e10c1da2f78b0cf11b.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/mailbag-no-guests-no-standards-members",
-      "date": "2026-12-09T12:02:27.000Z",
-      "duration": "695",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/228487487/2996bca71b4699eaad6b303eb02f968f.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.com-Michael’s face is fucked up-The subway murder in New York City-Is anti-Asian violence structural? A response to Viet Thanh Nguyen-Did we actually get past 2020?-The Poo Problem in Our Republic-NYC’s “excellent” city services-Now, let’s get into the mail…-We’re back on potash-The gays don’t want Trump-Who are worse dru",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",

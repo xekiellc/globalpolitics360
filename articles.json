@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-11T09:16:07.154Z",
+  "lastUpdated": "2026-12-11T12:16:00.548Z",
   "articleCount": 60,
   "articles": [
+    {
+      "title": "It Is Time to Recall AI Toys",
+      "url": "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
+      "date": "2026-12-11T12:02:33.000Z",
+      "image": "https://images.unsplash.com/photo-1537131849968-5ecde59f3577?fm=jpg&amp;q=60&amp;w=3000&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D",
+      "source": "Jonathan Haidt / After Babel",
+      "teaser": "",
+      "id": "aHR0cHM6Ly93d3cuYWZ0ZXJi"
+    },
+    {
+      "title": "The Prey Class",
+      "url": "https://wesleyyang.substack.com/p/the-prey-class",
+      "date": "2026-12-11T11:08:56.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!lsFa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f09aae7-becc-4a29-9ce3-e8a55ef2e1f4_3840x2560.jpeg",
+      "source": "Wesley Yang / Year Zero",
+      "teaser": "",
+      "id": "aHR0cHM6Ly93ZXNsZXl5YW5n"
+    },
+    {
+      "title": "TGIF: Nice Feet",
+      "url": "https://www.thefp.com/p/tgif-nice-feet",
+      "date": "2026-12-11T11:01:17.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!WKwq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Febd8c26d-2b0f-48d3-8167-d29820cb428a_1024x683.jpeg",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
+    {
+      "title": "The Novel Stalin Couldn’t Kill",
+      "url": "https://www.thefp.com/p/the-novel-stalin-couldnt-kill",
+      "date": "2026-12-11T10:02:11.000Z",
+      "image": "",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
+    {
+      "title": "How to Save Your Holiday Dinner, with Ben Soffer",
+      "url": "https://www.thefp.com/p/how-to-save-your-holiday-dinner-with-ben-soffer-the-toast-claudia-oshry-spritz-society",
+      "date": "2026-12-11T10:00:55.000Z",
+      "image": "https://substack-video.s3.amazonaws.com/video_upload/post/228776933/749c33ad-7b27-4302-a5be-95f47a6d2a65/transcoded-1796942796.png",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
     {
       "title": "PATRICK LAWRENCE: Praise for the &#8216;Terrorists&#8217;",
       "url": "https://consortiumnews.com/2026/12/11/patrick-lawrence-praise-for-the-terrorists/",
@@ -435,33 +480,6 @@
       "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
     },
     {
-      "title": "Douglas Murray: Welcome to Qatar. Leave Your Principles at the Door.",
-      "url": "https://www.thefp.com/p/douglas-murray-welcome-to-qatar-leave",
-      "date": "2026-12-08T03:42:48.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!8dK0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b161672-e770-487f-92d4-622e105e31d4_1024x683.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
-      "title": "Here Come the Millennial Presidential Candidates",
-      "url": "https://www.thefp.com/p/millennial-president-2028-vance-aoc-ossoff-buttigieg",
-      "date": "2026-12-08T02:52:28.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!3p7-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F99040bde-07e5-4763-85ce-3b99b4bd0fa2_2200x1237.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
-      "title": "The Killing of Jacky Liang—and the Indifference of New York’s Leaders",
-      "url": "https://www.thefp.com/p/jacky-liang-mamdani-nypd-subway",
-      "date": "2026-12-07T22:52:08.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ee0d8f0a-c3d1-493a-b4af-273c6a986a92_1024x683.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
       "title": "Listen to This Article: Second Batch of “USAID Files” Drops, With Emphasis on Automation",
       "url": "https://www.racket.news/p/listen-to-this-article-second-batch",
       "date": "2026-12-07T20:53:00.000Z",
@@ -523,24 +541,6 @@
       "source": "Wesley Yang / Year Zero",
       "teaser": "",
       "id": "aHR0cHM6Ly93ZXNsZXl5YW5n"
-    },
-    {
-      "title": "Listen to This Article: Yes, the “USAID Files” Matter",
-      "url": "https://www.racket.news/p/listen-to-this-article-yes-the-usaid",
-      "date": "2026-12-06T19:49:31.000Z",
-      "image": "",
-      "source": "Matt Taibbi / Racket News",
-      "teaser": "Live news discussion and analysis covering the day's top political and cultural developments.",
-      "id": "aHR0cHM6Ly93d3cucmFja2V0"
-    },
-    {
-      "title": "Restoring the West’s 40 Under 40: Class of 2026",
-      "url": "https://www.restoringthewest.com/p/restoring-the-wests-40-under-40-class",
-      "date": "2026-12-06T19:14:52.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!D_DV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8efb90c2-92ff-412d-9102-3ab3838ddc38_1456x1048.jpeg",
-      "source": "Ayaan Hirsi Ali / Restoration",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cucmVzdG9y"
     }
   ]
 }

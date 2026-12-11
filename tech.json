@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T09:16:07.154Z",
+  "lastUpdated": "2026-12-11T12:16:00.548Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "To Supercharge American Industry, Supercharge American Energy",
+      "url": "https://blog.joelonsdale.com/p/to-supercharge-american-industry",
+      "date": "2026-12-11T12:01:08.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!nsOH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee623a0-a772-4db1-a75c-f854cbefbaaa_983x576.webp",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
       "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
@@ -352,15 +361,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "Investing in Embo",
-      "url": "https://www.a16z.news/p/investing-in-embo",
-      "date": "2026-11-23T17:02:28.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/1d7b0859-62a0-483e-9c4f-df45baa75b03_1200x630.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }

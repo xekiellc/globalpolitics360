@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-11T09:16:07.154Z",
+  "lastUpdated": "2026-12-11T12:16:00.548Z",
   "articleCount": 21,
   "articles": [
+    {
+      "title": "Inside Jensen Huang’s Closed-Door Testimony",
+      "url": "https://www.thefp.com/p/jensen-huang-nvidia-john-moolenaar-china-ai",
+      "date": "2026-12-08T10:02:00.000Z",
+      "image": "",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
     {
       "title": "Why Israel Is Humiliating Syria",
       "url": "https://consortiumnews.com/2026/12/08/why-israel-is-humiliating-syria/",
@@ -10,15 +19,6 @@
       "source": "Consortium News",
       "teaser": "Analysis questions whether United States or Israel holds dominant position in bilateral relationship.",
       "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
-    },
-    {
-      "title": "The Killing of Jacky Liang—and the Indifference of New York’s Leaders",
-      "url": "https://www.thefp.com/p/jacky-liang-mamdani-nypd-subway",
-      "date": "2026-12-07T22:52:08.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ee0d8f0a-c3d1-493a-b4af-273c6a986a92_1024x683.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
     },
     {
       "title": "The Entertainment Industry’s Moral Crisis Runs Deeper Than Institutional Failure",
@@ -138,10 +138,10 @@
       "id": "aHR0cHM6Ly93d3cucmVhbGl0"
     },
     {
-      "title": "The State of Childhood in the U.S.",
-      "url": "https://www.afterbabel.com/p/state-of-childhood-ifs-2026",
-      "date": "2026-05-14T11:02:51.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!ivKs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4684645c-30c6-4d2d-b8a7-0abeeac61476_1600x900.png",
+      "title": "Treasure Your Attention",
+      "url": "https://www.afterbabel.com/p/haidt-nyu-commencement-address",
+      "date": "2026-05-20T17:15:49.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!-O8b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fef4546e0-30e9-479e-b6e4-4506fddbc4aa_1400x788.png",
       "source": "Jonathan Haidt / After Babel",
       "teaser": "",
       "id": "aHR0cHM6Ly93d3cuYWZ0ZXJi"
@@ -174,10 +174,10 @@
       "id": "aHR0cHM6Ly93d3cuc2lsZW50"
     },
     {
-      "title": "What is Chris Thinking?",
-      "url": "https://wesleyyang.substack.com/p/what-is-chris-thinking",
-      "date": "2023-08-03T20:39:24.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!vFjf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a864d9b-8ce8-49d0-878d-0743850a87c8_600x845.jpeg",
+      "title": "On the Road With Billboard Chris",
+      "url": "https://wesleyyang.substack.com/p/on-the-road-with-billboard-chris-c37",
+      "date": "2023-08-10T03:52:59.000Z",
+      "image": "https://substack-video.s3.amazonaws.com/video_upload/post/135883009/d27770aa-cff3-47c5-9aad-4f7027281953/transcoded-00001.png",
       "source": "Wesley Yang / Year Zero",
       "teaser": "",
       "id": "aHR0cHM6Ly93ZXNsZXl5YW5n"
