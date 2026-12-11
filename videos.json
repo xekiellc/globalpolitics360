@@ -1,34 +1,42 @@
 {
-  "lastUpdated": "2026-12-10T21:15:49.350Z",
+  "lastUpdated": "2026-12-11T00:16:28.001Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 30,
+  "taggedCount": 31,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "rcGKzRgwaQ4",
+      "videoId": "NArlwJnxp_A",
       "show": "Shawn Ryan Show",
-      "title": "Hacker Gadget That Can Knock Out Security Cameras 🤯",
-      "url": "https://www.youtube.com/watch?v=rcGKzRgwaQ4",
-      "date": "2026-12-10T21:00:08.000Z",
-      "image": "https://i3.ytimg.com/vi/rcGKzRgwaQ4/hqdefault.jpg",
+      "title": "NSA Engineer Reveals How Easy It Is to Track You 😳",
+      "url": "https://www.youtube.com/watch?v=NArlwJnxp_A",
+      "date": "2026-12-10T23:00:33.000Z",
+      "image": "https://i3.ytimg.com/vi/NArlwJnxp_A/hqdefault.jpg",
       "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
-      "guestTags": []
+      "guestTags": [
+        "Edward Snowden"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "rcGKzRgwaQ4",
+      "videoId": "NArlwJnxp_A",
       "show": "Shawn Ryan Show",
-      "title": "Hacker Gadget That Can Knock Out Security Cameras 🤯",
-      "url": "https://www.youtube.com/watch?v=rcGKzRgwaQ4",
-      "date": "2026-12-10T21:00:08.000Z",
-      "image": "https://i3.ytimg.com/vi/rcGKzRgwaQ4/hqdefault.jpg",
+      "title": "NSA Engineer Reveals How Easy It Is to Track You 😳",
+      "url": "https://www.youtube.com/watch?v=NArlwJnxp_A",
+      "date": "2026-12-10T23:00:33.000Z",
+      "image": "https://i3.ytimg.com/vi/NArlwJnxp_A/hqdefault.jpg",
       "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
-      "guestTags": []
+      "guestTags": [
+        "Edward Snowden"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Edward Snowden": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
