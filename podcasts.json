@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-12T12:15:58.458Z",
+  "lastUpdated": "2026-12-12T15:15:58.226Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2241,
+  "taggedCount": 2242,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "The Global Cyber Threat: From the Pentagon to Your Passport",
+      "audioUrl": "https://traffic.megaphone.fm/APO1637692240.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Global-Cyber-Threat-From-the-Pentagon-to-Your-Passport-e3u2m9q",
+      "date": "2026-12-12T03:13:41.000Z",
+      "duration": "00:30:11",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797045200445-c05b1d0de82d9.jpg",
+      "desc": "In this Watch Floor Brief: Beyond the Headlines, former CIA targeting officer Sarah Adams examines recent cybersecurity incidents and their implications for national security, counterintelligence, border security and personal preparedness.Sarah discusses the reported breach of U.S. Cyber Command networks, the discovery of Chinese-developed code associated with Alibaba, Tencent, Huawei and Baidu wi",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "All-In Podcast",
@@ -32,18 +46,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "JRE MMA Show #190 with Arman Tsarukyan",
-      "audioUrl": "https://traffic.megaphone.fm/GLT9590839885.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT9590839885.mp3",
-      "date": "2026-12-11T18:00:00.000Z",
-      "duration": "8163",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e/image/ac99970bf1b14af3d1f7c56fc664a937.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joe sits down with Arman Tsarukyan, a professional mixed martial artist currently competing in the UFC's lightweight division.\n\nwww.youtube.com/@ArmanTsarukyanOfficialwww.ufc.com/athlete/arman-tsarukyanwww.armanufc.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -136,6 +138,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "The Global Cyber Threat: From the Pentagon to Your Passport",
+      "audioUrl": "https://traffic.megaphone.fm/APO1637692240.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Global-Cyber-Threat-From-the-Pentagon-to-Your-Passport-e3u2m9q",
+      "date": "2026-12-12T03:13:41.000Z",
+      "duration": "00:30:11",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797045200445-c05b1d0de82d9.jpg",
+      "desc": "In this Watch Floor Brief: Beyond the Headlines, former CIA targeting officer Sarah Adams examines recent cybersecurity incidents and their implications for national security, counterintelligence, border security and personal preparedness.Sarah discusses the reported breach of U.S. Cyber Command networks, the discovery of Chinese-developed code associated with Alibaba, Tencent, Huawei and Baidu wi",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "All-In Podcast",
       "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
@@ -162,18 +178,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "JRE MMA Show #190 with Arman Tsarukyan",
-      "audioUrl": "https://traffic.megaphone.fm/GLT9590839885.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT9590839885.mp3",
-      "date": "2026-12-11T18:00:00.000Z",
-      "duration": "8163",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e/image/ac99970bf1b14af3d1f7c56fc664a937.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joe sits down with Arman Tsarukyan, a professional mixed martial artist currently competing in the UFC's lightweight division.\n\nwww.youtube.com/@ArmanTsarukyanOfficialwww.ufc.com/athlete/arman-tsarukyanwww.armanufc.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all the action this week at DraftKings! Download the DraftKings app today! ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -313,6 +317,9 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly90cmFmZmljLm1l"
+    ],
     "Jensen Huang": [
       "aHR0cHM6Ly9kdHMucG9kdHJh",
       "aHR0cHM6Ly9wb2R0cmFjLmNv",

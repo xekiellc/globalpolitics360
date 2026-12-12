@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-12T12:15:58.458Z",
+  "lastUpdated": "2026-12-12T15:15:58.226Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+      "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+      "date": "2026-12-12T15:00:16.000Z",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f399.png",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Introducing the Journal of Machine Led Discovery",
+      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
+      "source": "Techno-Optimist (Owen Lewis)",
+      "teaser": "Owen Lewis surveys prehistoric developments and their implications for modern technology and society.",
+      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
+    },
     {
       "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
       "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
@@ -109,15 +127,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
-      "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
-      "date": "2026-12-10T21:03:11.000Z",
-      "image": "https://www.youtube.com/embed/XNuDoZWVr_w",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Uncovering Hidden Giants in the Industrial Stack",
@@ -352,15 +361,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Weekly Dose of Optimism #221",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
-      "date": "2026-11-27T13:37:26.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!jJo5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3385dd39-9adc-4402-976d-e0bd79442d90_960x540.gif",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
