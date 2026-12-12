@@ -1,22 +1,21 @@
 {
-  "lastUpdated": "2026-12-12T00:16:25.865Z",
+  "lastUpdated": "2026-12-12T03:16:03.947Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2240,
+  "taggedCount": 2241,
   "latest": [
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "“Happy Hour”: Emily Addresses Her Breaking Points Critics, Why the Nvidia Scandal Makes NO Sense &amp; America’s Lost Fear of Nuclear War: Emily Answers YOUR Questions",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/2307dcef-0d35-4c5f-a14e-56e0d594c149/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=2307dcef-0d35-4c5f-a14e-56e0d594c149&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-11T21:30:00.000Z",
-      "duration": "01:35:40",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "On this week’s edition of “Happy Hour,” Emily Jashinsky examines Thomas Massie’s skepticism of AI doomerism, the potential dangers of mass automation, and why the Nvidia scandal continues to raise more questions than answers. She revisits the debate over having children in an increasingly uncertain world, the possibility of salvation after death, and the ideological efforts to sever Western civili",
+      "show": "All-In Podcast",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+      "date": "2026-12-12T01:49:00.000Z",
+      "duration": "01:24:28",
+      "image": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png",
+      "desc": "(0:00) Episode 300 and Dario wins TIME Person of the Year! (4:07) Open source surging vs closed model token usage and spend (16:45) Anthropic's power grab, the end of open source? (44:13) Massive negative impact of potential open source restrictions (55:11) Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy (1:05:31) Recession",
       "guestTags": [
-        "Emily Jashinsky",
         "Jensen Huang"
       ]
     },
@@ -138,16 +137,15 @@
   "archive": [
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "“Happy Hour”: Emily Addresses Her Breaking Points Critics, Why the Nvidia Scandal Makes NO Sense &amp; America’s Lost Fear of Nuclear War: Emily Answers YOUR Questions",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/2307dcef-0d35-4c5f-a14e-56e0d594c149/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=2307dcef-0d35-4c5f-a14e-56e0d594c149&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-11T21:30:00.000Z",
-      "duration": "01:35:40",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "On this week’s edition of “Happy Hour,” Emily Jashinsky examines Thomas Massie’s skepticism of AI doomerism, the potential dangers of mass automation, and why the Nvidia scandal continues to raise more questions than answers. She revisits the debate over having children in an increasingly uncertain world, the possibility of salvation after death, and the ideological efforts to sever Western civili",
+      "show": "All-In Podcast",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+      "date": "2026-12-12T01:49:00.000Z",
+      "duration": "01:24:28",
+      "image": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png",
+      "desc": "(0:00) Episode 300 and Dario wins TIME Person of the Year! (4:07) Open source surging vs closed model token usage and spend (16:45) Anthropic's power grab, the end of open source? (44:13) Massive negative impact of potential open source restrictions (55:11) Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy (1:05:31) Recession",
       "guestTags": [
-        "Emily Jashinsky",
         "Jensen Huang"
       ]
     },
@@ -315,9 +313,6 @@
     }
   ],
   "guestIndex": {
-    "Emily Jashinsky": [
-      "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
     "Jensen Huang": [
       "aHR0cHM6Ly9kdHMucG9kdHJh",
       "aHR0cHM6Ly9wb2R0cmFjLmNv",
