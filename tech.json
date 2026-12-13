@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-13T12:16:12.459Z",
+  "lastUpdated": "2026-12-13T15:16:13.545Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Ridicule is a Feature",
+      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "date": "2026-12-13T14:03:18.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!33FG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33cfc85c-4c12-4ba5-9106-6ff7f9a0f588_1774x887.png",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
     {
       "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
       "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
@@ -352,15 +361,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "Ep 171: Texas Speaker of the House Dustin Burrows on the “Death Star” Bill, Soros-Backed DAs & the Most Important Battles Facing Texas",
-      "url": "https://blog.joelonsdale.com/p/ep-171-texas-speaker-of-the-house",
-      "date": "2026-11-27T20:53:31.000Z",
-      "image": "",
-      "source": "Joe Lonsdale / 8VC",
-      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
-      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
     }
   ]
 }
