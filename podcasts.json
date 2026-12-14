@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-14T00:15:59.648Z",
+  "lastUpdated": "2026-12-14T03:16:08.582Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2244,
+  "taggedCount": 2245,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Sunday Edition | G20 Summit, China’s Next Move & America’s Food Security",
+      "audioUrl": "https://traffic.megaphone.fm/APO5021336166.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Sunday-Edition--G20-Summit--Chinas-Next-Move--Americas-Food-Security-e3u6gt2",
+      "date": "2026-12-14T02:33:25.000Z",
+      "duration": "00:26:05",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797215038720-716503cd689608.jpg",
+      "desc": "On this Sunday Edition of The Watch Floor, Sarah Adams examines the national security and geopolitical developments to watch in the week ahead. Following the successful effort to avert a government shutdown, Sarah breaks down the farm bill and its overlooked provisions addressing foreign ownership of American farmland, fertilizer supply chains, rural water cybersecurity, and international food ass",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
@@ -32,20 +46,6 @@
       "guestTags": [
         "Elon Musk",
         "Konstantin Kisin"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Global Cyber Threat: From the Pentagon to Your Passport",
-      "audioUrl": "https://traffic.megaphone.fm/APO1637692240.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Global-Cyber-Threat-From-the-Pentagon-to-Your-Passport-e3u2m9q",
-      "date": "2026-12-12T03:13:41.000Z",
-      "duration": "00:30:11",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797045200445-c05b1d0de82d9.jpg",
-      "desc": "In this Watch Floor Brief: Beyond the Headlines, former CIA targeting officer Sarah Adams examines recent cybersecurity incidents and their implications for national security, counterintelligence, border security and personal preparedness.Sarah discusses the reported breach of U.S. Cyber Command networks, the discovery of Chinese-developed code associated with Alibaba, Tencent, Huawei and Baidu wi",
-      "guestTags": [
-        "Sarah Adams"
       ]
     },
     {
@@ -139,6 +139,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Sunday Edition | G20 Summit, China’s Next Move & America’s Food Security",
+      "audioUrl": "https://traffic.megaphone.fm/APO5021336166.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Sunday-Edition--G20-Summit--Chinas-Next-Move--Americas-Food-Security-e3u6gt2",
+      "date": "2026-12-14T02:33:25.000Z",
+      "duration": "00:26:05",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797215038720-716503cd689608.jpg",
+      "desc": "On this Sunday Edition of The Watch Floor, Sarah Adams examines the national security and geopolitical developments to watch in the week ahead. Following the successful effort to avert a government shutdown, Sarah breaks down the farm bill and its overlooked provisions addressing foreign ownership of American farmland, fertilizer supply chains, rural water cybersecurity, and international food ass",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
       "title": "“Let Them Eat Cake!” - Julian ERUPTS on Hilton-Rothschild Scandal, Zorro Ranch &amp; Tate | Julian Dorey",
@@ -165,20 +179,6 @@
       "guestTags": [
         "Elon Musk",
         "Konstantin Kisin"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Global Cyber Threat: From the Pentagon to Your Passport",
-      "audioUrl": "https://traffic.megaphone.fm/APO1637692240.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Global-Cyber-Threat-From-the-Pentagon-to-Your-Passport-e3u2m9q",
-      "date": "2026-12-12T03:13:41.000Z",
-      "duration": "00:30:11",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797045200445-c05b1d0de82d9.jpg",
-      "desc": "In this Watch Floor Brief: Beyond the Headlines, former CIA targeting officer Sarah Adams examines recent cybersecurity incidents and their implications for national security, counterintelligence, border security and personal preparedness.Sarah discusses the reported breach of U.S. Cyber Command networks, the discovery of Chinese-developed code associated with Alibaba, Tencent, Huawei and Baidu wi",
-      "guestTags": [
-        "Sarah Adams"
       ]
     },
     {
@@ -319,6 +319,9 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly90cmFmZmljLm1l"
+    ],
     "Julian Dorey": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
@@ -327,9 +330,6 @@
     ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
-    ],
-    "Sarah Adams": [
-      "aHR0cHM6Ly90cmFmZmljLm1l"
     ],
     "Jensen Huang": [
       "aHR0cHM6Ly9kdHMucG9kdHJh",
