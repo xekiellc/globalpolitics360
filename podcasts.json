@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-14T06:16:10.757Z",
+  "lastUpdated": "2026-12-14T09:15:50.809Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2244,
+  "taggedCount": 2245,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM1139986728.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+      "date": "2026-12-14T09:00:00.000Z",
+      "duration": "8845",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/02593cb8-f76a-11f1-b930-2bca7ae66e26/image/23211d35b4e54d4ab8680c2f61e0ff2f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments. He also sha",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
@@ -32,20 +44,6 @@
       "guestTags": [
         "Elon Musk",
         "Konstantin Kisin"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Global Cyber Threat: From the Pentagon to Your Passport",
-      "audioUrl": "https://traffic.megaphone.fm/APO1637692240.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Global-Cyber-Threat-From-the-Pentagon-to-Your-Passport-e3u2m9q",
-      "date": "2026-12-12T03:13:41.000Z",
-      "duration": "00:30:11",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797045200445-c05b1d0de82d9.jpg",
-      "desc": "In this Watch Floor Brief: Beyond the Headlines, former CIA targeting officer Sarah Adams examines recent cybersecurity incidents and their implications for national security, counterintelligence, border security and personal preparedness.Sarah discusses the reported breach of U.S. Cyber Command networks, the discovery of Chinese-developed code associated with Alibaba, Tencent, Huawei and Baidu wi",
-      "guestTags": [
-        "Sarah Adams"
       ]
     },
     {
@@ -139,6 +137,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM1139986728.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+      "date": "2026-12-14T09:00:00.000Z",
+      "duration": "8845",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/02593cb8-f76a-11f1-b930-2bca7ae66e26/image/23211d35b4e54d4ab8680c2f61e0ff2f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments. He also sha",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
       "title": "“Let Them Eat Cake!” - Julian ERUPTS on Hilton-Rothschild Scandal, Zorro Ranch &amp; Tate | Julian Dorey",
@@ -165,20 +175,6 @@
       "guestTags": [
         "Elon Musk",
         "Konstantin Kisin"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Global Cyber Threat: From the Pentagon to Your Passport",
-      "audioUrl": "https://traffic.megaphone.fm/APO1637692240.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Global-Cyber-Threat-From-the-Pentagon-to-Your-Passport-e3u2m9q",
-      "date": "2026-12-12T03:13:41.000Z",
-      "duration": "00:30:11",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797045200445-c05b1d0de82d9.jpg",
-      "desc": "In this Watch Floor Brief: Beyond the Headlines, former CIA targeting officer Sarah Adams examines recent cybersecurity incidents and their implications for national security, counterintelligence, border security and personal preparedness.Sarah discusses the reported breach of U.S. Cyber Command networks, the discovery of Chinese-developed code associated with Alibaba, Tencent, Huawei and Baidu wi",
-      "guestTags": [
-        "Sarah Adams"
       ]
     },
     {
@@ -327,9 +323,6 @@
     ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
-    ],
-    "Sarah Adams": [
-      "aHR0cHM6Ly90cmFmZmljLm1l"
     ],
     "Jensen Huang": [
       "aHR0cHM6Ly9kdHMucG9kdHJh",
