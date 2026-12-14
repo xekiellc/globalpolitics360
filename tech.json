@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:15:55.131Z",
+  "lastUpdated": "2026-12-14T00:15:59.648Z",
   "articleCount": 40,
   "articles": [
     {
@@ -19,6 +19,15 @@
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Introducing the Journal of Machine Led Discovery",
+      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
+      "source": "Techno-Optimist (Owen Lewis)",
+      "teaser": "Owen Lewis rounds up prehistoric developments and their relevance to modern innovation.",
+      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
@@ -352,15 +361,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "Diamandis identifies a sixth major civilizational fork point that may define the next era of human development.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "Ep 171: Texas Speaker of the House Dustin Burrows on the “Death Star” Bill, Soros-Backed DAs & the Most Important Battles Facing Texas",
-      "url": "https://blog.joelonsdale.com/p/ep-171-texas-speaker-of-the-house",
-      "date": "2026-11-27T20:53:31.000Z",
-      "image": "",
-      "source": "Joe Lonsdale / 8VC",
-      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
-      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
     }
   ]
 }
