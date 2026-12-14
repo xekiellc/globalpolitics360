@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-14T12:15:52.714Z",
+  "lastUpdated": "2026-12-14T15:15:58.650Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
+      "url": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
+      "date": "2026-12-14T14:48:04.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Trezor-Says-Skladon-Leaked-Two-More-Datasets-Covering-114133-Customers.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-99-bitcoin-at-50327",
+      "date": "2026-12-14T14:31:50.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/Strive-Expands-Bitcoin-Treasury-With-61.4-Million-Purchase-Holdings-Reach-14557-BTC.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork",
+      "url": "https://bitcoinmagazine.com/news/david-chaum-releases-quantum-proof",
+      "date": "2026-12-14T14:15:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/09/Pics-26.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
+      "date": "2026-12-14T13:31:21.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strategy-MSTR-Sells-Bitcoin-for-First-Time-in-Years-as-Bitcoin-Price-Tumbles.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
+      "date": "2026-12-14T13:28:52.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Trades-Near-64000-After-Weekend-Plunge-Below-62000.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
       "url": "https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good",
@@ -66,33 +111,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-      "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-      "date": "2026-12-11T17:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Goldman-Sachs-Withdraws-Planned-Bitcoin-Premium-Income-ETF-Before-Launch.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
-      "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-      "date": "2026-12-11T16:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Sinks-Below-Average-Holders-Cost-Basis-First-Time-Since-2023.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
-      "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
-      "date": "2026-12-11T15:30:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Lawmakers-Push-2-Billion-for-NSA-After-Classified-Briefings-on-AI-and-Encryption.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Charts of the Week: Agents Pay In Cache",
       "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
       "date": "2026-12-11T15:08:04.000Z",
@@ -100,24 +118,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
-      "url": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
-      "date": "2026-12-11T14:55:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Maxi-Jack-Dorsey-Unveils-Chat-App.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-      "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-      "date": "2026-12-11T14:26:59.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Weekly Dose of Optimism #223",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T12:15:52.714Z",
+  "lastUpdated": "2026-12-14T15:15:58.650Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,36 +7,28 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "XeUaOoWM0ag",
-      "show": "TRIGGERnometry",
-      "title": "Communism Promises Equality. It Delivers Poverty and Tyranny.",
-      "url": "https://www.youtube.com/watch?v=XeUaOoWM0ag",
-      "date": "2026-12-14T11:08:32.000Z",
-      "image": "https://i1.ytimg.com/vi/XeUaOoWM0ag/hqdefault.jpg",
-      "desc": "- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\nJoin our exclusive TRIGGERnometry community on Substack! https://triggernometry.substack.com/\n\nOR Support TRIGGERnometry Here:\nBitcoin: bc1qm6vvhduc6s3rvy8u76sllmrfpynfv94qw8p8d5\n\nShop Merch here - https://shop.triggerpod.co.uk/\n\nAdvertise on ",
-      "guestTags": [
-        "Konstantin Kisin"
-      ]
+      "videoId": "FKK-gwyFvz8",
+      "show": "Huberman Lab",
+      "title": "Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman",
+      "url": "https://www.youtube.com/watch?v=FKK-gwyFvz8",
+      "date": "2026-12-14T13:00:09.000Z",
+      "image": "https://i3.ytimg.com/vi/FKK-gwyFvz8/hqdefault.jpg",
+      "desc": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biolog",
+      "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "XeUaOoWM0ag",
-      "show": "TRIGGERnometry",
-      "title": "Communism Promises Equality. It Delivers Poverty and Tyranny.",
-      "url": "https://www.youtube.com/watch?v=XeUaOoWM0ag",
-      "date": "2026-12-14T11:08:32.000Z",
-      "image": "https://i1.ytimg.com/vi/XeUaOoWM0ag/hqdefault.jpg",
-      "desc": "- GET YOUR TRIGGER FUEL - https://fuel.triggerpod.co.uk\n\nJoin our exclusive TRIGGERnometry community on Substack! https://triggernometry.substack.com/\n\nOR Support TRIGGERnometry Here:\nBitcoin: bc1qm6vvhduc6s3rvy8u76sllmrfpynfv94qw8p8d5\n\nShop Merch here - https://shop.triggerpod.co.uk/\n\nAdvertise on ",
-      "guestTags": [
-        "Konstantin Kisin"
-      ]
+      "videoId": "FKK-gwyFvz8",
+      "show": "Huberman Lab",
+      "title": "Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman",
+      "url": "https://www.youtube.com/watch?v=FKK-gwyFvz8",
+      "date": "2026-12-14T13:00:09.000Z",
+      "image": "https://i3.ytimg.com/vi/FKK-gwyFvz8/hqdefault.jpg",
+      "desc": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biolog",
+      "guestTags": []
     }
   ],
-  "guestIndex": {
-    "Konstantin Kisin": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ]
-  }
+  "guestIndex": {}
 }
