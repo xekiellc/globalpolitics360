@@ -1,47 +1,34 @@
 {
-  "lastUpdated": "2026-12-14T03:16:08.582Z",
+  "lastUpdated": "2026-12-14T06:16:10.757Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 34,
+  "taggedCount": 10,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "sxvrIaZaNa4",
-      "show": "All-In Podcast",
-      "title": "Friedberg: “If they do this, the US is over.”",
-      "url": "https://www.youtube.com/watch?v=sxvrIaZaNa4",
-      "date": "2026-12-14T02:28:03.000Z",
-      "image": "https://i4.ytimg.com/vi/sxvrIaZaNa4/hqdefault.jpg",
-      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-      "guestTags": [
-        "Chamath",
-        "David Sacks"
-      ]
+      "videoId": "TT5ZWtlQg08",
+      "show": "Shawn Ryan Show",
+      "title": "The One Religion Prison Doesn't Respect 😳",
+      "url": "https://www.youtube.com/watch?v=TT5ZWtlQg08",
+      "date": "2026-12-13T19:00:12.000Z",
+      "image": "https://i1.ytimg.com/vi/TT5ZWtlQg08/hqdefault.jpg",
+      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
+      "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "sxvrIaZaNa4",
-      "show": "All-In Podcast",
-      "title": "Friedberg: “If they do this, the US is over.”",
-      "url": "https://www.youtube.com/watch?v=sxvrIaZaNa4",
-      "date": "2026-12-14T02:28:03.000Z",
-      "image": "https://i4.ytimg.com/vi/sxvrIaZaNa4/hqdefault.jpg",
-      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-      "guestTags": [
-        "Chamath",
-        "David Sacks"
-      ]
+      "videoId": "TT5ZWtlQg08",
+      "show": "Shawn Ryan Show",
+      "title": "The One Religion Prison Doesn't Respect 😳",
+      "url": "https://www.youtube.com/watch?v=TT5ZWtlQg08",
+      "date": "2026-12-13T19:00:12.000Z",
+      "image": "https://i1.ytimg.com/vi/TT5ZWtlQg08/hqdefault.jpg",
+      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
+      "guestTags": []
     }
   ],
-  "guestIndex": {
-    "Chamath": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ],
-    "David Sacks": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ]
-  }
+  "guestIndex": {}
 }
