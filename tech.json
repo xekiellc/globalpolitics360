@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-15T15:16:04.129Z",
+  "lastUpdated": "2026-12-15T18:16:11.397Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Investing in Manifest",
+      "url": "https://www.a16z.news/p/investing-in-manifest",
+      "date": "2026-12-15T17:50:28.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d850f32f-e83b-4e84-9cc8-585247f8362f_1200x630.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
+      "url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
+      "date": "2026-12-15T17:36:07.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nakamoto-and-UTXO-Report-Explains-Bitcoins-Proposed-Quantum-Upgrade-Built-on-SHRINCS.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+      "date": "2026-12-15T16:30:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/BlackRock-Coinbase-Strategy-Back-Developer-Push-for-Post-Quantum-Bitcoin-Signatures.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next",
+      "url": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
+      "date": "2026-12-15T15:46:44.000Z",
+      "image": "https://www.youtube.com/embed/Zvssk_32B84",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
       "url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
@@ -61,33 +97,6 @@
       "url": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
       "date": "2026-12-14T22:30:01.000Z",
       "image": "https://img.youtube.com/vi/Zvssk_32B84/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Sen. Lummis Warns Bitcoiners the Government Is &#8216;Going to Be Up to No Good&#8217;",
-      "url": "https://bitcoinmagazine.com/news/sen-lummis-warns-bitcoiners-the-government",
-      "date": "2026-12-14T22:15:00.000Z",
-      "image": "https://www.youtube.com/embed/AgUGQ420aK8",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin: Crashing Upward",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
-      "date": "2026-12-14T21:30:02.000Z",
-      "image": "https://img.youtube.com/vi/ohTHKGsBYGU/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
-      "url": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
-      "date": "2026-12-14T20:50:38.000Z",
-      "image": "https://img.youtube.com/vi/0gMz0GOCmYQ/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
       "date": "2026-12-01T15:03:03.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/b1b0f171-f51c-412c-81e7-67a9cd847f52_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Investing in Pure",
-      "url": "https://www.a16z.news/p/investing-in-pure",
-      "date": "2026-12-01T15:01:21.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/589e9c7c-89d7-49f3-8842-7d4c74ff821e_1800x945.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"

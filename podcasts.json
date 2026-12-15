@@ -1,10 +1,34 @@
 {
-  "lastUpdated": "2026-12-15T15:16:04.129Z",
+  "lastUpdated": "2026-12-15T18:16:11.397Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
   "taggedCount": 2247,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2596 - William Shatner",
+      "audioUrl": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "date": "2026-12-15T18:00:00.000Z",
+      "duration": "12070",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/d094be70-f820-11f1-a55b-830b27c3ed42/image/acde6c8878927c5ae4a596d588635174.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "William Shatner is an Emmy and Golden Globe Award-winning actor, author, and musician best known for his role as Captain James T. Kirk on \"Star Trek,\" as well as for his leading roles on \"T.J. Hooker\" and \"Boston Legal.\" More recently, Shatner produced the documentary \"The Sixty-Year Mission: How Star Trek Changed Television and the World,\" recorded a new album, \"What the F is Heavy Metal,\" with h",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/15/26: 2028 Dem Field Wide Open, Rubio &amp; Vance Tease 2028 Runs, Trump G20 Humiliation",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/d18838f6-5bc2-4024-867f-b5210107e22f/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-15-26-2028-dem-field-wide-open-rubio-vance-tease-2028-runs-trump-g20-humiliation",
+      "date": "2026-12-15T16:46:09.000Z",
+      "duration": "3771",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal, Saagar, Ryan and Emily discuss AOC says entire 2028 field needs to shift left, Rubio and Vance tease 2028 messaging, Trump hosts G20 summit at Miami golf club. &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
       "show": "John Kiriakou",
@@ -16,20 +40,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Unfinished Fight to Secure America's Border | Cory Gautereaux",
-      "audioUrl": "https://traffic.megaphone.fm/APO7553556131.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Unfinished-Fight-to-Secure-Americas-Border--Cory-Gautereaux-e3u932n",
-      "date": "2026-12-15T11:00:00.000Z",
-      "duration": "01:23:39",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797308026333-0e41f243368ef.jpg",
-      "desc": "Securing America&#39;s border is far more complicated than reducing illegal crossings. While significant progress has been made, many of the national security consequences of the unprecedented influx between 2022 and 2024 remain unaddressed.In this episode of The Watch Floor, I sit down with Cory Gautereaux, a U.S. Army veteran and Founder and President of The GOAT Initiative, a citizen-led nonpro",
-      "guestTags": [
-        "Sarah Adams"
-      ]
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -67,18 +77,6 @@
       "duration": "11104",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/d7554184-f691-11f1-af9d-bfa5f999553d/image/61611ea795754c46b3d1430a87966b9b.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Darknet Diaries host and Dark Web Insider, Jack Rhysider, joins the show in disguise to discuss NSO Group's infamous Pegasus malware, the CIA's Secret Tech exposed in Vault 7 Leaks, the hacking underworld  –– and incredible stories from the internet underworld.\n\n\n\nSPONSORS:\n\n1) ULTRA POUCHES: Don’t sleep on [@ultrapouches]. New customers get 15% Off with code JULIAN at https://takeultra.com! #Ultr",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/14/26: Protests Erupt In Israel, US Begs Ships To Transit Hormuz, Tucker Flames Rubio On Cuba Regime Change",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/08242ae1-fc26-49bf-bc8c-b5200107c176/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-14-26-protests-erupt-in-israel-us-begs-ships-to-transit-hormuz-tucker-flames-rubio-on-cuba-regime-change",
-      "date": "2026-12-14T16:26:22.000Z",
-      "duration": "3335",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Saagar discuss Bibi launches protest wave in Israel, US begs ships to transit Hormuz, Tucker flames Rubio over Cuba regime change. &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio.com/listener for privacy ",
       "guestTags": []
     },
     {
@@ -132,6 +130,30 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2596 - William Shatner",
+      "audioUrl": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "date": "2026-12-15T18:00:00.000Z",
+      "duration": "12070",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/d094be70-f820-11f1-a55b-830b27c3ed42/image/acde6c8878927c5ae4a596d588635174.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "William Shatner is an Emmy and Golden Globe Award-winning actor, author, and musician best known for his role as Captain James T. Kirk on \"Star Trek,\" as well as for his leading roles on \"T.J. Hooker\" and \"Boston Legal.\" More recently, Shatner produced the documentary \"The Sixty-Year Mission: How Star Trek Changed Television and the World,\" recorded a new album, \"What the F is Heavy Metal,\" with h",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
+      "show": "Breaking Points",
+      "title": "12/15/26: 2028 Dem Field Wide Open, Rubio &amp; Vance Tease 2028 Runs, Trump G20 Humiliation",
+      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/d18838f6-5bc2-4024-867f-b5210107e22f/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
+      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-15-26-2028-dem-field-wide-open-rubio-vance-tease-2028-runs-trump-g20-humiliation",
+      "date": "2026-12-15T16:46:09.000Z",
+      "duration": "3771",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
+      "desc": "Krystal, Saagar, Ryan and Emily discuss AOC says entire 2028 field needs to shift left, Rubio and Vance tease 2028 messaging, Trump hosts G20 summit at Miami golf club. &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
       "show": "John Kiriakou",
       "title": "Nine Days Without Your 401(k)",
@@ -142,20 +164,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "The Unfinished Fight to Secure America's Border | Cory Gautereaux",
-      "audioUrl": "https://traffic.megaphone.fm/APO7553556131.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/The-Unfinished-Fight-to-Secure-Americas-Border--Cory-Gautereaux-e3u932n",
-      "date": "2026-12-15T11:00:00.000Z",
-      "duration": "01:23:39",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797308026333-0e41f243368ef.jpg",
-      "desc": "Securing America&#39;s border is far more complicated than reducing illegal crossings. While significant progress has been made, many of the national security consequences of the unprecedented influx between 2022 and 2024 remain unaddressed.In this episode of The Watch Floor, I sit down with Cory Gautereaux, a U.S. Army veteran and Founder and President of The GOAT Initiative, a citizen-led nonpro",
-      "guestTags": [
-        "Sarah Adams"
-      ]
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -193,18 +201,6 @@
       "duration": "11104",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/d7554184-f691-11f1-af9d-bfa5f999553d/image/61611ea795754c46b3d1430a87966b9b.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Darknet Diaries host and Dark Web Insider, Jack Rhysider, joins the show in disguise to discuss NSO Group's infamous Pegasus malware, the CIA's Secret Tech exposed in Vault 7 Leaks, the hacking underworld  –– and incredible stories from the internet underworld.\n\n\n\nSPONSORS:\n\n1) ULTRA POUCHES: Don’t sleep on [@ultrapouches]. New customers get 15% Off with code JULIAN at https://takeultra.com! #Ultr",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
-      "show": "Breaking Points",
-      "title": "12/14/26: Protests Erupt In Israel, US Begs Ships To Transit Hormuz, Tucker Flames Rubio On Cuba Regime Change",
-      "audioUrl": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/08242ae1-fc26-49bf-bc8c-b5200107c176/audio.mp3?utm_source=Podcast&amp;in_playlist=4c1a5135-4197-47c9-b19b-b0ab0164b667",
-      "listenUrl": "https://omny.fm/shows/breaking-points-with-krystal-and-saagar/12-14-26-protests-erupt-in-israel-us-begs-ships-to-transit-hormuz-tucker-flames-rubio-on-cuba-regime-change",
-      "date": "2026-12-14T16:26:22.000Z",
-      "duration": "3335",
-      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
-      "desc": "Krystal and Saagar discuss Bibi launches protest wave in Israel, US begs ships to transit Hormuz, Tucker flames Rubio over Cuba regime change. &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio.com/listener for privacy ",
       "guestTags": []
     },
     {
@@ -305,9 +301,6 @@
     }
   ],
   "guestIndex": {
-    "Sarah Adams": [
-      "aHR0cHM6Ly90cmFmZmljLm1l"
-    ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
     ]
