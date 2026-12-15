@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-15T12:16:09.962Z",
+  "lastUpdated": "2026-12-15T15:16:04.129Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+      "url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+      "date": "2026-12-15T14:05:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Traces-Bitcoin-Taproot-Flaw-to-Random-Number-Bug-in-Its-Operating-System.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-raises-sata-dividend-to-13-50",
+      "date": "2026-12-15T13:18:04.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/05/Strive-ASST-Buys-1109-Bitcoin-Lifts-Holdings-to-16500-BTC.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
+      "date": "2026-12-15T12:49:34.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/08/Bitcoin-Shrugs-off-Coldcard-Hack-and-Clarity-Act-Delays-Price-Chops-Higher.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
       "url": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
@@ -73,33 +100,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report",
-      "url": "https://bitcoinmagazine.com/news/trump-media-djt-shareholders-approve",
-      "date": "2026-12-14T18:30:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/New-Clarity-Act-Draft-Would-Bar-Trump-and-Officials-From-Issuing-Crypto-With-a-2029-Sunset.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "The Global Issue:",
-      "url": "https://bitcoinmagazine.com/print/the-global-issue",
-      "date": "2026-12-14T16:56:20.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/The_Global_Issue-Article-Header-2400x1256-1.png",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
-      "url": "https://bitcoinmagazine.com/news/bitget-unveils-post-quantum-roadmap",
-      "date": "2026-12-14T16:55:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitget-Unveils-Post-Quantum-Roadmap-to-Move-Cold-Storage-Bitcoin-by-Year-End.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Ridicule is a Feature",
