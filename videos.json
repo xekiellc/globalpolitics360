@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-15T06:15:56.623Z",
+  "lastUpdated": "2026-12-15T09:15:48.761Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 5,
+  "taggedCount": 31,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "kuKBOvGO_jg",
-      "show": "Huberman Lab",
-      "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman",
-      "url": "https://www.youtube.com/watch?v=kuKBOvGO_jg",
-      "date": "2026-12-14T17:25:12.000Z",
-      "image": "https://i4.ytimg.com/vi/kuKBOvGO_jg/hqdefault.jpg",
-      "desc": "My guest on the Huberman Lab podcast out today is Dr. Daniel Lieberman, PhD, professor of Human Evolutionary Biology at Harvard University. Dan is a renowned scientist and author expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vig",
+      "videoId": "OLZ23bZGSYk",
+      "show": "The Free Press",
+      "title": "Vince Vaughn's first encounter with the Amish 🐎",
+      "url": "https://www.youtube.com/watch?v=OLZ23bZGSYk",
+      "date": "2026-12-15T04:33:59.000Z",
+      "image": "https://i4.ytimg.com/vi/OLZ23bZGSYk/hqdefault.jpg",
+      "desc": "https://bit.ly/theo-von",
       "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "kuKBOvGO_jg",
-      "show": "Huberman Lab",
-      "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman",
-      "url": "https://www.youtube.com/watch?v=kuKBOvGO_jg",
-      "date": "2026-12-14T17:25:12.000Z",
-      "image": "https://i4.ytimg.com/vi/kuKBOvGO_jg/hqdefault.jpg",
-      "desc": "My guest on the Huberman Lab podcast out today is Dr. Daniel Lieberman, PhD, professor of Human Evolutionary Biology at Harvard University. Dan is a renowned scientist and author expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vig",
+      "videoId": "OLZ23bZGSYk",
+      "show": "The Free Press",
+      "title": "Vince Vaughn's first encounter with the Amish 🐎",
+      "url": "https://www.youtube.com/watch?v=OLZ23bZGSYk",
+      "date": "2026-12-15T04:33:59.000Z",
+      "image": "https://i4.ytimg.com/vi/OLZ23bZGSYk/hqdefault.jpg",
+      "desc": "https://bit.ly/theo-von",
       "guestTags": []
     }
   ],
