@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-14T21:16:12.321Z",
+  "lastUpdated": "2026-12-15T00:15:58.614Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2246,
+  "taggedCount": 2247,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "After Party with Emily Jashinsky",
+      "title": "Rubio vs. Vance in 2028? Kelsey Grammer Goes FULL Boomer &amp; Tarantino on Hollywood’s Man Problem, with Tom Bevan",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/65091587-00df-4a30-88a0-1a6957ad9d96/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=65091587-00df-4a30-88a0-1a6957ad9d96&amp;feed=SBwa8H9v",
+      "listenUrl": "https://www.siriusxm.com",
+      "date": "2026-12-14T21:30:00.000Z",
+      "duration": "01:00:24",
+      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/310c5852-cf0a-4e67-b030-b8ce80f5640d/3000x3000/ap_150_square.jpg?aid=rss_feed",
+      "desc": "Emily Jashinsky is joined by RealClearPolitics co-founder and president Tom Bevan to examine the shifting dynamics of the 2028 Republican presidential race as Marco Rubio overtakes JD Vance in the RCP polling average, including why the Republican donor class may be misreading Rubio. Emily and Tom react to Kelsey Grammer's advice to young Americans struggling financially and discuss why dismissing ",
+      "guestTags": [
+        "Emily Jashinsky"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "TRIGGERnometry",
@@ -54,20 +68,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/02593cb8-f76a-11f1-b930-2bca7ae66e26/image/23211d35b4e54d4ab8680c2f61e0ff2f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments. He also sha",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "All-In Podcast",
-      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
-      "listenUrl": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
-      "date": "2026-12-12T01:49:00.000Z",
-      "duration": "01:24:28",
-      "image": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png",
-      "desc": "(0:00) Episode 300 and Dario wins TIME Person of the Year! (4:07) Open source surging vs closed model token usage and spend (16:45) Anthropic's power grab, the end of open source? (44:13) Massive negative impact of potential open source restrictions (55:11) Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy (1:05:31) Recession",
-      "guestTags": [
-        "Jensen Huang"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -132,6 +132,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "After Party with Emily Jashinsky",
+      "title": "Rubio vs. Vance in 2028? Kelsey Grammer Goes FULL Boomer &amp; Tarantino on Hollywood’s Man Problem, with Tom Bevan",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/65091587-00df-4a30-88a0-1a6957ad9d96/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=65091587-00df-4a30-88a0-1a6957ad9d96&amp;feed=SBwa8H9v",
+      "listenUrl": "https://www.siriusxm.com",
+      "date": "2026-12-14T21:30:00.000Z",
+      "duration": "01:00:24",
+      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/310c5852-cf0a-4e67-b030-b8ce80f5640d/3000x3000/ap_150_square.jpg?aid=rss_feed",
+      "desc": "Emily Jashinsky is joined by RealClearPolitics co-founder and president Tom Bevan to examine the shifting dynamics of the 2028 Republican presidential race as Marco Rubio overtakes JD Vance in the RCP polling average, including why the Republican donor class may be misreading Rubio. Emily and Tom react to Kelsey Grammer's advice to young Americans struggling financially and discuss why dismissing ",
+      "guestTags": [
+        "Emily Jashinsky"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "TRIGGERnometry",
       "title": "The Grooming Gangs Scandal Britain Tried To Bury",
@@ -180,20 +194,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/02593cb8-f76a-11f1-b930-2bca7ae66e26/image/23211d35b4e54d4ab8680c2f61e0ff2f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments. He also sha",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "All-In Podcast",
-      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
-      "listenUrl": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
-      "date": "2026-12-12T01:49:00.000Z",
-      "duration": "01:24:28",
-      "image": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png",
-      "desc": "(0:00) Episode 300 and Dario wins TIME Person of the Year! (4:07) Open source surging vs closed model token usage and spend (16:45) Anthropic's power grab, the end of open source? (44:13) Massive negative impact of potential open source restrictions (55:11) Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy (1:05:31) Recession",
-      "guestTags": [
-        "Jensen Huang"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -305,11 +305,11 @@
     }
   ],
   "guestIndex": {
+    "Emily Jashinsky": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
-    ],
-    "Jensen Huang": [
-      "aHR0cHM6Ly9kdHMucG9kdHJh"
     ]
   }
 }
