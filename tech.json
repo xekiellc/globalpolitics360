@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T06:16:07.846Z",
+  "lastUpdated": "2026-12-16T09:16:06.632Z",
   "articleCount": 40,
   "articles": [
     {
@@ -118,6 +118,15 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Introducing the Journal of Machine Led Discovery",
+      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
+      "source": "Techno-Optimist (Owen Lewis)",
+      "teaser": "Lewis examines prehistoric developments and their relevance to modern technological discourse.",
+      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Charts of the Week: Agents Pay In Cache",
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
       "date": "2026-12-01T15:03:03.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/b1b0f171-f51c-412c-81e7-67a9cd847f52_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Investing in Pure",
-      "url": "https://www.a16z.news/p/investing-in-pure",
-      "date": "2026-12-01T15:01:21.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/589e9c7c-89d7-49f3-8842-7d4c74ff821e_1800x945.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
