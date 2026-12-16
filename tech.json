@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-16T12:15:53.404Z",
+  "lastUpdated": "2026-12-16T15:16:29.095Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Big Ideas 2027: Part 1",
+      "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+      "date": "2026-12-16T15:01:27.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/92481772-124f-4d9b-ba15-95e740f514d4_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+      "url": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+      "date": "2026-12-16T14:58:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
+      "url": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
+      "date": "2026-12-16T14:16:01.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-57.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+      "date": "2026-12-16T14:07:18.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
       "url": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
@@ -70,33 +106,6 @@
       "url": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
       "date": "2026-12-15T15:46:44.000Z",
       "image": "https://www.youtube.com/embed/Zvssk_32B84",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
-      "url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
-      "date": "2026-12-15T14:05:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Traces-Bitcoin-Taproot-Flaw-to-Random-Number-Bug-in-Its-Operating-System.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
-      "url": "https://bitcoinmagazine.com/news/strive-asst-raises-sata-dividend-to-13-50",
-      "date": "2026-12-15T13:18:04.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/05/Strive-ASST-Buys-1109-Bitcoin-Lifts-Holdings-to-16500-BTC.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
-      "date": "2026-12-15T12:49:34.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/08/Bitcoin-Shrugs-off-Coldcard-Hack-and-Clarity-Act-Delays-Price-Chops-Higher.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "What Anthropic’s quantum algorithms mean for lattice-based proof systems and Jolt",
-      "url": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
-      "date": "2026-12-01T15:03:03.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/b1b0f171-f51c-412c-81e7-67a9cd847f52_2844x1600.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
