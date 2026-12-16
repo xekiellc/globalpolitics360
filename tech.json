@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T00:16:01.635Z",
+  "lastUpdated": "2026-12-16T03:15:58.658Z",
   "articleCount": 40,
   "articles": [
     {
@@ -273,15 +273,6 @@
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     },
     {
-      "title": "Living Through the Singularity",
-      "url": "https://metatrends.substack.com/p/living-through-the-singularity",
-      "date": "2026-12-07T18:29:24.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!u9cD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95e77986-fd3c-479e-8263-e156997c057e_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "Emerging technology paradigm creates new era of innovation with far-reaching global implications.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
       "title": "The Innovator’s DiLLMa",
       "url": "https://www.a16z.news/p/the-innovators-dillma",
       "date": "2026-12-07T15:02:19.000Z",
@@ -358,6 +349,15 @@
       "url": "https://www.a16z.news/p/what-anthropics-quantum-algorithms",
       "date": "2026-12-01T15:03:03.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/b1b0f171-f51c-412c-81e7-67a9cd847f52_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Investing in Pure",
+      "url": "https://www.a16z.news/p/investing-in-pure",
+      "date": "2026-12-01T15:01:21.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/589e9c7c-89d7-49f3-8842-7d4c74ff821e_1800x945.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
