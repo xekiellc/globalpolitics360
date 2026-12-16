@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-16T09:16:06.632Z",
+  "lastUpdated": "2026-12-16T12:15:53.404Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2247,
+  "taggedCount": 2227,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "The Censors Change, the Censorship Doesn't (w/Nico Perrino) #588",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228323966/6401faaccae48c004bc61671af56e50d.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/the-censors-change-the-censorship",
+      "date": "2026-12-16T12:02:04.000Z",
+      "duration": "5531",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/228323966/a9e1aa9b57fa4ed2cbbda046dcf028af.jpg",
+      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIf you enjoyed this discussion you should pre-order the book, ya filthy animal. Link below.-Snitch lines come to suburban Massachusetts-America’s long history of censorship-Nat Hentoff and the lost generation of civil libertarians-When Jewish lawyers defended the rights of Nazis-What happened to the ACLU?-When words be",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
@@ -77,18 +89,6 @@
       "duration": "11104",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/d7554184-f691-11f1-af9d-bfa5f999553d/image/61611ea795754c46b3d1430a87966b9b.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Darknet Diaries host and Dark Web Insider, Jack Rhysider, joins the show in disguise to discuss NSO Group's infamous Pegasus malware, the CIA's Secret Tech exposed in Vault 7 Leaks, the hacking underworld  –– and incredible stories from the internet underworld.\n\n\n\nSPONSORS:\n\n1) ULTRA POUCHES: Don’t sleep on [@ultrapouches]. New customers get 15% Off with code JULIAN at https://takeultra.com! #Ultr",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "Libertarian Inflections and Infections w/ Liz Wolfe (# 587)",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228642507/68d60b88605d32baa6dbb3c9f90737bf.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/libertarian-inflections-and-infections",
-      "date": "2026-12-11T12:02:29.000Z",
-      "duration": "5658",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/228642507/8f9c77fce3559eec4c607ce46128c091.jpg",
-      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribe-Welcome back, Liz Wolfe! Wait, what?-It’s time for Matt and Michael to transition-A spiritually 16-year-old boy is having a little girl-The neuroses of affluent American parents-Free-range children, endless liability waivers-Do the kid bridge, Moynihan-",
       "guestTags": []
     },
     {
@@ -130,6 +130,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "The Censors Change, the Censorship Doesn't (w/Nico Perrino) #588",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228323966/6401faaccae48c004bc61671af56e50d.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/the-censors-change-the-censorship",
+      "date": "2026-12-16T12:02:04.000Z",
+      "duration": "5531",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/228323966/a9e1aa9b57fa4ed2cbbda046dcf028af.jpg",
+      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIf you enjoyed this discussion you should pre-order the book, ya filthy animal. Link below.-Snitch lines come to suburban Massachusetts-America’s long history of censorship-Nat Hentoff and the lost generation of civil libertarians-When Jewish lawyers defended the rights of Nazis-What happened to the ACLU?-When words be",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
       "title": "#2596 - William Shatner",
@@ -201,18 +213,6 @@
       "duration": "11104",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/d7554184-f691-11f1-af9d-bfa5f999553d/image/61611ea795754c46b3d1430a87966b9b.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Darknet Diaries host and Dark Web Insider, Jack Rhysider, joins the show in disguise to discuss NSO Group's infamous Pegasus malware, the CIA's Secret Tech exposed in Vault 7 Leaks, the hacking underworld  –– and incredible stories from the internet underworld.\n\n\n\nSPONSORS:\n\n1) ULTRA POUCHES: Don’t sleep on [@ultrapouches]. New customers get 15% Off with code JULIAN at https://takeultra.com! #Ultr",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "Libertarian Inflections and Infections w/ Liz Wolfe (# 587)",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228642507/68d60b88605d32baa6dbb3c9f90737bf.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/libertarian-inflections-and-infections",
-      "date": "2026-12-11T12:02:29.000Z",
-      "duration": "5658",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/228642507/8f9c77fce3559eec4c607ce46128c091.jpg",
-      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribe-Welcome back, Liz Wolfe! Wait, what?-It’s time for Matt and Michael to transition-A spiritually 16-year-old boy is having a little girl-The neuroses of affluent American parents-Free-range children, endless liability waivers-Do the kid bridge, Moynihan-",
       "guestTags": []
     },
     {
