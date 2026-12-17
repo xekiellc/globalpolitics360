@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-17T12:16:10.005Z",
+  "lastUpdated": "2026-12-17T15:16:03.627Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Stripe & the APIs of the Future",
+      "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+      "date": "2026-12-17T15:02:24.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/c4ad9a16-3eb1-4fb0-a6e5-d412dde54ec0_2842x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+      "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+      "date": "2026-12-17T14:58:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+      "url": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+      "date": "2026-12-17T14:25:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Brazil-Senate-Passes-Bill-to-Ring-Fence-Crypto-Customer-Funds.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+      "date": "2026-12-17T14:00:50.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+      "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+      "date": "2026-12-17T13:53:40.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/CleanSpark-Signs-6.6-Billion-Data-Center-Lease-as-Bitcoin-Miner-Pivots-to-Compute.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Onramp Says Bitcoin’s 68% Drop Came From Weak Support Around It, Not Bitcoin Itself",
+      "url": "https://bitcoinmagazine.com/news/onramp-says-bitcoins-68-drop",
+      "date": "2026-12-17T13:30:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Onramp-Says-Bitcoins-68-Drop-Came-From-Weak-Support-Around-It-Not-Bitcoin-Itself.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
       "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
@@ -48,15 +102,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Why Bitcoin is The Cybersecurity Highground",
-      "url": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-      "date": "2026-12-16T17:30:18.000Z",
-      "image": "https://img.youtube.com/vi/9RCIQVjYlCc/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Big Ideas 2027: Part 2",
       "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
       "date": "2026-12-16T17:02:04.000Z",
@@ -66,15 +111,6 @@
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     },
     {
-      "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-      "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-      "date": "2026-12-16T16:44:54.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/AI-Built-Paper-Claims-New-Method-for-Bitcoins-Elliptic-Curve-Keys-Author-Sees-No-Practical-Threat.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Big Ideas 2027: Part 1",
       "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
       "date": "2026-12-16T15:01:27.000Z",
@@ -82,33 +118,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-      "url": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-      "date": "2026-12-16T14:58:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-      "url": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-      "date": "2026-12-16T14:16:01.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-57.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-      "date": "2026-12-16T14:07:18.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Investing in Manifest",
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/investing-in-pangram",
       "date": "2026-12-03T15:02:00.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/fd200d4b-bced-41b3-b054-760022facfa2_1800x945.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Upside-down hiring",
-      "url": "https://www.a16z.news/p/upside-down-hiring",
-      "date": "2026-12-02T15:00:53.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/a3af0edd-5752-4d44-a6d8-fd49e7241fd7_2842x1600.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
