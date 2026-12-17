@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-17T18:16:07.291Z",
+  "lastUpdated": "2026-12-17T21:16:03.801Z",
   "articleCount": 60,
   "articles": [
+    {
+      "title": "Politics is Not a Way of Knowing",
+      "url": "https://eternallyradicalidea.com/p/politics-is-not-a-way-of-knowing",
+      "date": "2026-12-17T20:44:53.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/02408720-b1e7-4e64-93ff-9ca5c8b17663_1034x1034.webp",
+      "source": "Greg Lukianoff / FIRE",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9ldGVybmFsbHly"
+    },
+    {
+      "title": "Why Trump Fired His No. 2 Diplomat at the UN",
+      "url": "https://www.thefp.com/p/why-trump-fired-his-no-2-diplomat-united-nations-trump",
+      "date": "2026-12-17T20:43:03.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!ixhR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34c3e7a8-9f2b-49e8-a647-54a8d376a58d_1024x683.jpeg",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
+    {
+      "title": "Congress’ Christmastime Sneak Attack",
+      "url": "https://consortiumnews.com/2026/12/17/congress-christmastime-sneak-attack/",
+      "date": "2026-12-17T19:00:27.000Z",
+      "image": "",
+      "source": "Consortium News",
+      "teaser": "Analysis questions whether United States or Israel holds dominant position in bilateral relationship.",
+      "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
+    },
     {
       "title": "Ross Douthat: The AI Builders Losing Faith in the Future",
       "url": "https://www.thefp.com/p/ross-douthat-the-ai-builders-losing-faith-tech-business",
@@ -408,24 +435,6 @@
       "id": "aHR0cHM6Ly93d3cudGhlZnAu"
     },
     {
-      "title": "Tyler Cowen: How to Spot a Genius",
-      "url": "https://www.thefp.com/p/tyler-cowen-spotting-geniuses-talent",
-      "date": "2026-12-14T21:30:43.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ed73688c-fdd4-4ae1-8bf2-61a52e318900_1024x681.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
-      "title": "WATCH: No Argument for War on Iran",
-      "url": "https://consortiumnews.com/2026/12/14/watch-no-argument-for-war-on-iran/",
-      "date": "2026-12-14T19:00:06.000Z",
-      "image": "",
-      "source": "Consortium News",
-      "teaser": "Analysis questions whether United States or Israel holds dominant position in bilateral relationship.",
-      "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
-    },
-    {
       "title": "#5 Five Flaws in the Socialist Case Against the Family",
       "url": "https://www.restoringthewest.com/p/5-five-flaws-in-the-socialist-case",
       "date": "2026-12-14T17:59:27.000Z",
@@ -532,15 +541,6 @@
       "source": "Matt Taibbi / Racket News",
       "teaser": "Live news discussion and analysis covering the day's top political and cultural developments.",
       "id": "aHR0cHM6Ly93d3cucmFja2V0"
-    },
-    {
-      "title": "It Is Time to Recall AI Toys",
-      "url": "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
-      "date": "2026-12-11T12:02:33.000Z",
-      "image": "https://images.unsplash.com/photo-1537131849968-5ecde59f3577?fm=jpg&amp;q=60&amp;w=3000&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D",
-      "source": "Jonathan Haidt / After Babel",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cuYWZ0ZXJi"
     }
   ]
 }
