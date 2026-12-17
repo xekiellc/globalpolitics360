@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T09:15:51.329Z",
+  "lastUpdated": "2026-12-17T12:16:10.005Z",
   "articleCount": 40,
   "articles": [
     {
@@ -136,6 +136,15 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Introducing the Journal of Machine Led Discovery",
+      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
+      "source": "Techno-Optimist (Owen Lewis)",
+      "teaser": "Owen Lewis surveys recent developments in prehistoric studies and their modern implications.",
+      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Charts of the Week: Agents Pay In Cache",
@@ -352,15 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "My Essay on Michael Levin in LIFE",
-      "url": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
-      "date": "2026-12-02T13:57:37.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!82Qf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46370bbd-e533-4b5f-9c1d-f46914f67646_1674x1258.png",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
