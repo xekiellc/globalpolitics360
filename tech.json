@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-17T15:16:03.627Z",
+  "lastUpdated": "2026-12-17T18:16:07.291Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Your Next Career Starts at 65 Years Old",
+      "url": "https://metatrends.substack.com/p/future-of-retirement-ai-longevity",
+      "date": "2026-12-17T17:59:40.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!qyZ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71ef3bcf-7bed-4566-8cf7-67a83d99e6a4_1731x909.png",
+      "source": "Peter Diamandis / Metatrends",
+      "teaser": "Emerging technology patterns suggest fundamental shifts in work, wealth, and human capability.",
+      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
+    },
+    {
+      "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+      "date": "2026-12-17T16:55:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/European-Central-Bank-Raises-Rates-and-Bank-of-England-Holds-at-4-Adding-to-Pressure-on-Bitcoin.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
+      "url": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
+      "date": "2026-12-17T15:45:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/US-Jobless-Claims-Fall-to-181000-as-Housing-Starts-Slide-Bitcoin-Tops-46000.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Stripe & the APIs of the Future",
       "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
@@ -79,24 +106,6 @@
       "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
       "date": "2026-12-16T20:15:35.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Senate-Democrats-Elect-Crypto-Critic-Sherrod-Brown-to-Chair-Agriculture-Committee-Which-Oversees-the-CFTC.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
-      "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-      "date": "2026-12-16T20:10:37.000Z",
-      "image": "https://img.youtube.com/vi/HZuhJ49aLL4/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
-      "url": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-      "date": "2026-12-16T20:03:36.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Justice-Department-Emergency-Alert-System-Hit-in-AI-Powered-Cyberattack-Wave.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
       "date": "2026-12-03T18:30:55.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/8623302d-9b59-44ae-b4db-2f511734e311_1456x728.webp",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Investing in Pangram",
-      "url": "https://www.a16z.news/p/investing-in-pangram",
-      "date": "2026-12-03T15:02:00.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fd200d4b-bced-41b3-b054-760022facfa2_1800x945.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
