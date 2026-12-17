@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-17T06:15:58.380Z",
+  "lastUpdated": "2026-12-17T09:15:51.329Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 0,
+  "taggedCount": 21,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "3-AkTQWoj4s",
-      "show": "Huberman Lab",
-      "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
-      "url": "https://www.youtube.com/watch?v=3-AkTQWoj4s",
-      "date": "2026-12-15T19:17:09.000Z",
-      "image": "https://i4.ytimg.com/vi/3-AkTQWoj4s/hqdefault.jpg",
-      "desc": "METAPLASTICITY is a very important concept that I don’t think has ever been discussed broadly in the public space; certainly not on my podcast or here. It basically refers to how plastic your brain can/will be in response to an attempt to learn or change.\n\nIn this post, I explain what it is and the ",
+      "videoId": "lCpRZ1ZgJUM",
+      "show": "Danny Jones Podcast",
+      "title": "Why They're Putting Date Centers Close to Your Neighborhood.",
+      "url": "https://www.youtube.com/watch?v=lCpRZ1ZgJUM",
+      "date": "2026-12-16T20:00:35.000Z",
+      "image": "https://i1.ytimg.com/vi/lCpRZ1ZgJUM/hqdefault.jpg",
+      "desc": "Full Episode:\nhttps://youtu.be/BqdN-P--3k4",
       "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "3-AkTQWoj4s",
-      "show": "Huberman Lab",
-      "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
-      "url": "https://www.youtube.com/watch?v=3-AkTQWoj4s",
-      "date": "2026-12-15T19:17:09.000Z",
-      "image": "https://i4.ytimg.com/vi/3-AkTQWoj4s/hqdefault.jpg",
-      "desc": "METAPLASTICITY is a very important concept that I don’t think has ever been discussed broadly in the public space; certainly not on my podcast or here. It basically refers to how plastic your brain can/will be in response to an attempt to learn or change.\n\nIn this post, I explain what it is and the ",
+      "videoId": "lCpRZ1ZgJUM",
+      "show": "Danny Jones Podcast",
+      "title": "Why They're Putting Date Centers Close to Your Neighborhood.",
+      "url": "https://www.youtube.com/watch?v=lCpRZ1ZgJUM",
+      "date": "2026-12-16T20:00:35.000Z",
+      "image": "https://i1.ytimg.com/vi/lCpRZ1ZgJUM/hqdefault.jpg",
+      "desc": "Full Episode:\nhttps://youtu.be/BqdN-P--3k4",
       "guestTags": []
     }
   ],
