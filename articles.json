@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T03:15:54.483Z",
+  "lastUpdated": "2026-12-18T06:15:55.023Z",
   "articleCount": 60,
   "articles": [
     {
@@ -417,15 +417,6 @@
       "id": "aHR0cHM6Ly93d3cudGhlZnAu"
     },
     {
-      "title": "Good news!",
-      "url": "https://www.mtracey.net/p/good-news",
-      "date": "2026-12-15T02:19:43.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/5c6d47d9-4b1d-474d-b1b5-f256972a93d8_1200x630.png",
-      "source": "Michael Tracey",
-      "teaser": "Michael Tracey criticizes The Young Turks' commentary and understanding of Epstein case details.",
-      "id": "aHR0cHM6Ly93d3cubXRyYWNl"
-    },
-    {
       "title": "Blacks Keep Killing Asians in America",
       "url": "https://www.ngocomment.com/p/blacks-keep-killing-asians-in-america",
       "date": "2026-12-15T01:57:59.000Z",
@@ -541,6 +532,15 @@
       "source": "Matt Taibbi / Racket News",
       "teaser": "Live news discussion and analysis covering the day's top political and cultural developments.",
       "id": "aHR0cHM6Ly93d3cucmFja2V0"
+    },
+    {
+      "title": "It Is Time to Recall AI Toys",
+      "url": "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
+      "date": "2026-12-11T12:02:33.000Z",
+      "image": "https://images.unsplash.com/photo-1537131849968-5ecde59f3577?fm=jpg&amp;q=60&amp;w=3000&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D",
+      "source": "Jonathan Haidt / After Babel",
+      "teaser": "",
+      "id": "aHR0cHM6Ly93d3cuYWZ0ZXJi"
     }
   ]
 }
