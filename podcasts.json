@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-18T09:16:01.067Z",
+  "lastUpdated": "2026-12-18T12:16:14.804Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
   "taggedCount": 2253,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "The Revolutionaries (w/ Garrett Graff) -- #6",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/229750029/79f7bebaafde16be661028baf1eb0936.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/the-revolutionaries-w-garrett-graff",
+      "date": "2026-12-18T12:02:40.000Z",
+      "duration": "456",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/229750029/6ce2f78717ed31c44077591d40feb179.jpg",
+      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIt’s baaaaaaack! Just when you thought we were done with our little miniseries-within-a-podcast, along comes journalist/historian Garrett M. Graff with a late-breaking semiquincentennial-themed book, America in 25 Revolutions: The Story of Our Imperfect Nation’s 250-Year Quest to Become a More Perfect Union. And in fac",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -72,18 +84,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "The Censors Change, the Censorship Doesn't (w/Nico Perrino) #588",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228323966/6401faaccae48c004bc61671af56e50d.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/the-censors-change-the-censorship",
-      "date": "2026-12-16T12:02:04.000Z",
-      "duration": "5531",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/228323966/a9e1aa9b57fa4ed2cbbda046dcf028af.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIf you enjoyed this discussion you should pre-order the book, ya filthy animal. Link below.-Snitch lines come to suburban Massachusetts-America’s long history of censorship-Nat Hentoff and the lost generation of civil libertarians-When Jewish lawyers defended the rights of Nazis-What happened to the ACLU?-When words be",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
@@ -136,6 +136,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "The Revolutionaries (w/ Garrett Graff) -- #6",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/229750029/79f7bebaafde16be661028baf1eb0936.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/the-revolutionaries-w-garrett-graff",
+      "date": "2026-12-18T12:02:40.000Z",
+      "duration": "456",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/229750029/6ce2f78717ed31c44077591d40feb179.jpg",
+      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIt’s baaaaaaack! Just when you thought we were done with our little miniseries-within-a-podcast, along comes journalist/historian Garrett M. Graff with a late-breaking semiquincentennial-themed book, America in 25 Revolutions: The Story of Our Imperfect Nation’s 250-Year Quest to Become a More Perfect Union. And in fac",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "Massie Wrecks The Epstein Class",
@@ -202,18 +214,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "The Censors Change, the Censorship Doesn't (w/Nico Perrino) #588",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228323966/6401faaccae48c004bc61671af56e50d.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/the-censors-change-the-censorship",
-      "date": "2026-12-16T12:02:04.000Z",
-      "duration": "5531",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/228323966/a9e1aa9b57fa4ed2cbbda046dcf028af.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIf you enjoyed this discussion you should pre-order the book, ya filthy animal. Link below.-Snitch lines come to suburban Massachusetts-America’s long history of censorship-Nat Hentoff and the lost generation of civil libertarians-When Jewish lawyers defended the rights of Nazis-What happened to the ACLU?-When words be",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9qb2hua2lyaWFr",

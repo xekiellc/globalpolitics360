@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-18T09:16:01.067Z",
+  "lastUpdated": "2026-12-18T12:16:14.804Z",
   "articleCount": 60,
   "articles": [
+    {
+      "title": "TGIF: The Birds and the Buildings",
+      "url": "https://www.thefp.com/p/tgif-the-birds-and-the-buildings",
+      "date": "2026-12-18T11:02:37.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!uWFI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4699f451-456d-44bc-a203-20bc7e928952_1024x692.jpeg",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
+    {
+      "title": "The AI Movie Coming to Theaters, with Zack London",
+      "url": "https://www.thefp.com/p/the-ai-movie-coming-to-theaters-with-zack-london-gossip-goblin",
+      "date": "2026-12-18T10:01:57.000Z",
+      "image": "https://substack-video.s3.amazonaws.com/video_upload/post/229790648/031a7882-f3f6-4983-9562-39183361618f/transcoded-1797546275.png",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
+    {
+      "title": "Hans Morgenthau and the War for America’s Soul",
+      "url": "https://www.thefp.com/p/hans-morgenthau-and-the-war-for-americas",
+      "date": "2026-12-18T10:01:54.000Z",
+      "image": "https://substack-video.s3.amazonaws.com/video_upload/post/229803506/78a2121b-5dec-4f1b-9033-1b2d0c3e693b/transcoded-1797546082.png",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
     {
       "title": "From Manufacturing Consent to Abandoning It: How Trump Took America to War With Iran",
       "url": "https://consortiumnews.com/2026/12/18/from-manufacturing-consent-to-abandoning-it-how-trump-took-america-to-war-with-iran/",
@@ -118,6 +145,15 @@
       "source": "Michael Shellenberger / Public",
       "teaser": "Shellenberger argues leftist policies and rhetoric are contributing to violent incidents.",
       "id": "aHR0cHM6Ly93d3cucHVibGlj"
+    },
+    {
+      "title": "From Oysters to AI",
+      "url": "https://www.realityslaststand.com/p/from-oysters-to-ai",
+      "date": "2026-12-17T14:19:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!OvpK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e5949ca-bfc5-42c4-b98f-f0710ca5fac7_1536x1024.png",
+      "source": "Colin Wright / Reality's Last Stand",
+      "teaser": "",
+      "id": "aHR0cHM6Ly93d3cucmVhbGl0"
     },
     {
       "title": "Is It Over for Nvidia? Plus. . .",
@@ -363,33 +399,6 @@
       "id": "aHR0cHM6Ly93d3cuYWZ0ZXJi"
     },
     {
-      "title": "Does China Still Control TikTok’s Algorithm? Plus. . .",
-      "url": "https://www.thefp.com/p/does-china-still-control-tiktoks-algorithm-plus",
-      "date": "2026-12-15T11:01:06.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/157bf963-ebe1-4e2c-babc-3bb13beb8b0e_1086x1448.png",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
-      "title": "Mark Montgomery: Is AI Going to Kill Us All?",
-      "url": "https://www.thefp.com/p/mark-montgomery-is-ai-going-to-kill-us-all",
-      "date": "2026-12-15T10:02:21.000Z",
-      "image": "",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
-      "title": "Does China Still Control TikTok’s Algorithm?",
-      "url": "https://www.thefp.com/p/china-control-tiktok-algorithm-congress",
-      "date": "2026-12-15T03:41:51.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/187caf2d-543b-4c06-bd35-f606d1ad56fa_1086x1448.png",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
       "title": "Good news!",
       "url": "https://www.mtracey.net/p/good-news",
       "date": "2026-12-15T02:19:43.000Z",
@@ -532,15 +541,6 @@
       "source": "Jesse Singal / Singal-Minded",
       "teaser": "",
       "id": "aHR0cHM6Ly9qZXNzZXNpbmdh"
-    },
-    {
-      "title": "A conversation with Vanderbilt Chancellor Daniel Diermeier",
-      "url": "https://eternallyradicalidea.com/p/a-conversation-with-vanderbilt-chancellor",
-      "date": "2026-12-10T19:44:21.000Z",
-      "image": "",
-      "source": "Greg Lukianoff / FIRE",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9ldGVybmFsbHly"
     }
   ]
 }
