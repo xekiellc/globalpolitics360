@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-18T12:16:14.804Z",
+  "lastUpdated": "2026-12-18T15:15:51.729Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
+      "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
+      "date": "2026-12-18T14:49:21.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+      "date": "2026-12-18T14:03:57.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Weekly Dose of Optimism #224",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+      "date": "2026-12-18T13:55:05.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!DhVp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe746e215-407e-4c83-9aa8-9ae96f00ff03_1200x600.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+      "url": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+      "date": "2026-12-18T13:54:50.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-—-Its-Private-Blockchains.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
       "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
@@ -82,33 +118,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
-      "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
-      "date": "2026-12-17T14:58:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
-      "url": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
-      "date": "2026-12-17T14:25:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Brazil-Senate-Passes-Bill-to-Ring-Fence-Crypto-Customer-Funds.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
-      "date": "2026-12-17T14:00:50.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Big Ideas 2027: Part 2",
@@ -352,15 +361,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Infinite Hands: Healthcare’s Robotics Moment",
-      "url": "https://www.a16z.news/p/infinite-hands-healthcares-robotics",
-      "date": "2026-12-03T18:30:55.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/8623302d-9b59-44ae-b4db-2f511734e311_1456x728.webp",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
