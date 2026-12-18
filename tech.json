@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-18T15:15:51.729Z",
+  "lastUpdated": "2026-12-18T18:15:54.753Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+      "date": "2026-12-18T16:55:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+      "date": "2026-12-18T16:30:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+      "url": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
+      "date": "2026-12-18T15:45:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+      "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "date": "2026-12-18T15:20:27.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/a8ec9b27-b5bf-4a08-9e5e-867d66ad0c25_2844x1600.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
     {
       "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
       "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
@@ -75,15 +111,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity &#124; Frank Corva",
-      "url": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-      "date": "2026-12-17T18:35:29.000Z",
-      "image": "https://img.youtube.com/vi/Rx_RkcfdUjc/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Your Next Career Starts at 65 Years Old",
       "url": "https://metatrends.substack.com/p/future-of-retirement-ai-longevity",
       "date": "2026-12-17T17:59:40.000Z",
@@ -91,24 +118,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "Personalized AI tutoring and automation are radically condensing formal education timelines for young learners.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-      "url": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-      "date": "2026-12-17T16:55:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/European-Central-Bank-Raises-Rates-and-Bank-of-England-Holds-at-4-Adding-to-Pressure-on-Bitcoin.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
-      "url": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
-      "date": "2026-12-17T15:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/US-Jobless-Claims-Fall-to-181000-as-Housing-Starts-Slide-Bitcoin-Tops-46000.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Stripe & the APIs of the Future",
@@ -352,15 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Weekly Dose of Optimism #222",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
-      "date": "2026-12-04T13:59:21.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!319Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ad5e992-a93e-4076-8489-70056b068a76_960x540.gif",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
