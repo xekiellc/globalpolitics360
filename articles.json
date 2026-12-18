@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T00:15:55.035Z",
+  "lastUpdated": "2026-12-18T03:15:54.483Z",
   "articleCount": 60,
   "articles": [
+    {
+      "title": "EXCLUSIVE: Elizabeth Holmes Says She Has New Evidence Proving Her Innocence",
+      "url": "https://www.thefp.com/p/exclusive-elizabeth-holmes-says-she",
+      "date": "2026-12-18T01:51:37.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!zNUh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ca335b2-2540-46d6-bbb6-8ece0beefd72_1024x722.jpeg",
+      "source": "The Free Press (Bari Weiss)",
+      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
+      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
+    },
     {
       "title": "Niall Ferguson: The Colonization of Europe",
       "url": "https://www.thefp.com/p/niall-ferguson-the-colonization-of-europe",
@@ -255,15 +264,6 @@
       "id": "aHR0cHM6Ly9hbGV4YmVyZW5z"
     },
     {
-      "title": "Another Unimpressive Republican Senator Succumbs to TDS",
-      "url": "https://www.declassified.live/p/another-unimpressive-republican-senator",
-      "date": "2026-12-16T14:37:13.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!NxzC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09a32b92-faf9-4607-8c97-528e04b74655_708x392.png",
-      "source": "Julie Kelly / J6",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cuZGVjbGFz"
-    },
-    {
       "title": "The Blue-Collar New Yorkers Who’ve Had Enough. Plus. . .",
       "url": "https://www.thefp.com/p/the-blue-collar-new-yorkers-whove",
       "date": "2026-12-16T11:02:10.000Z",
@@ -417,15 +417,6 @@
       "id": "aHR0cHM6Ly93d3cudGhlZnAu"
     },
     {
-      "title": "Douglas Murray: Who Is Really to Blame for the Milwaukee Mosque Shooting?",
-      "url": "https://www.thefp.com/p/douglas-murray-milwaukee-mosque-shooting",
-      "date": "2026-12-15T03:29:56.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!iIwQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd4f2432-711d-4e35-97fa-437552ad7df7_1024x682.jpeg",
-      "source": "The Free Press (Bari Weiss)",
-      "teaser": "Former British Prime Minister examines why Western governments struggle to combat rising antisemitism effectively.",
-      "id": "aHR0cHM6Ly93d3cudGhlZnAu"
-    },
-    {
       "title": "Good news!",
       "url": "https://www.mtracey.net/p/good-news",
       "date": "2026-12-15T02:19:43.000Z",
@@ -541,6 +532,15 @@
       "source": "Ayaan Hirsi Ali / Restoration",
       "teaser": "",
       "id": "aHR0cHM6Ly93d3cucmVzdG9y"
+    },
+    {
+      "title": "America This Week, Dec 11, 2026: “AOC Drops Out; Poe Invents the Detective Story?”",
+      "url": "https://www.racket.news/p/america-this-week-dec-11-2026-aoc",
+      "date": "2026-12-11T13:31:15.000Z",
+      "image": "",
+      "source": "Matt Taibbi / Racket News",
+      "teaser": "Live news discussion and analysis covering the day's top political and cultural developments.",
+      "id": "aHR0cHM6Ly93d3cucmFja2V0"
     }
   ]
 }
