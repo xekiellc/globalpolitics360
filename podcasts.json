@@ -1,10 +1,26 @@
 {
-  "lastUpdated": "2026-12-19T00:15:49.815Z",
+  "lastUpdated": "2026-12-19T03:15:51.112Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2256,
+  "taggedCount": 2257,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "All-In Podcast",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "date": "2026-12-19T00:45:00.000Z",
+      "duration": "01:17:42",
+      "image": "https://static.libsyn.com/p/assets/d/0/8/1/d081a02b79299dcfe55e3c100dce7605/1_Pod_E301.png",
+      "desc": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdani scores big win over Amazon in NYC over DSP drivers (49:55) Reacting to Warren Buffett's leaked $160B will Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https",
+      "guestTags": [
+        "Chamath",
+        "David Sacks",
+        "Jensen Huang"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Theo Von - This Past Weekend",
@@ -16,20 +32,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/0d42d91a-fb3c-11f1-b9f2-0bb5ca7975d6/image/e42ea987854873252f32c27574424278.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Thomas Massie is a Republican congressman for Kentucky's 4th district. He is also a farmer and engineer with a Masters degree from MIT.&amp;nbsp;\n\nRep. Massie returns to talk about his explosive final hours in Congress, why the passage of the Epstein Files Transparency Act is just the tip of the iceberg, and what he plans to do next.&amp;nbsp;\n\nRep. Thomas Massie: https://www.instagram.com/repthom",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "“Happy Hour”: The Double Standard Over Tucker’s Christmas Party, Mamdani’s Biggest Test &amp; When Retirement Takes Priority Over Family: Emily Answers YOUR Questions",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/ae9e31b9-79c3-4fb6-b2ff-2fc34ca8a3b5/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=ae9e31b9-79c3-4fb6-b2ff-2fc34ca8a3b5&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-18T21:30:00.000Z",
-      "duration": "01:45:24",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "On this week’s edition of “Happy Hour,” Emily Jashinsky examines public safety in New York City, Zohran Mamdani’s emergence as a leader of the Democratic Party, and why she believes the democratic socialist experiment hinges on his ability to maintain public order. She revisits the debate over having children in an uncertain world, discusses whether some baby boomers are prioritizing retirement ex",
-      "guestTags": [
-        "Emily Jashinsky"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -132,6 +134,22 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "All-In Podcast",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "date": "2026-12-19T00:45:00.000Z",
+      "duration": "01:17:42",
+      "image": "https://static.libsyn.com/p/assets/d/0/8/1/d081a02b79299dcfe55e3c100dce7605/1_Pod_E301.png",
+      "desc": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdani scores big win over Amazon in NYC over DSP drivers (49:55) Reacting to Warren Buffett's leaked $160B will Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https",
+      "guestTags": [
+        "Chamath",
+        "David Sacks",
+        "Jensen Huang"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Theo Von - This Past Weekend",
       "title": "#702 - Thomas Massie",
@@ -142,20 +160,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/0d42d91a-fb3c-11f1-b9f2-0bb5ca7975d6/image/e42ea987854873252f32c27574424278.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Thomas Massie is a Republican congressman for Kentucky's 4th district. He is also a farmer and engineer with a Masters degree from MIT.&amp;nbsp;\n\nRep. Massie returns to talk about his explosive final hours in Congress, why the passage of the Epstein Files Transparency Act is just the tip of the iceberg, and what he plans to do next.&amp;nbsp;\n\nRep. Thomas Massie: https://www.instagram.com/repthom",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "“Happy Hour”: The Double Standard Over Tucker’s Christmas Party, Mamdani’s Biggest Test &amp; When Retirement Takes Priority Over Family: Emily Answers YOUR Questions",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/ae9e31b9-79c3-4fb6-b2ff-2fc34ca8a3b5/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=ae9e31b9-79c3-4fb6-b2ff-2fc34ca8a3b5&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-18T21:30:00.000Z",
-      "duration": "01:45:24",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "On this week’s edition of “Happy Hour,” Emily Jashinsky examines public safety in New York City, Zohran Mamdani’s emergence as a leader of the Democratic Party, and why she believes the democratic socialist experiment hinges on his ability to maintain public order. She revisits the debate over having children in an uncertain world, discusses whether some baby boomers are prioritizing retirement ex",
-      "guestTags": [
-        "Emily Jashinsky"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -305,7 +309,13 @@
     }
   ],
   "guestIndex": {
-    "Emily Jashinsky": [
+    "Chamath": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
+    "David Sacks": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
+    "Jensen Huang": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
     ],
     "Julian Dorey": [
