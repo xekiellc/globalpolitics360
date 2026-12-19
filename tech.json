@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-19T15:15:54.760Z",
+  "lastUpdated": "2026-12-19T18:16:06.681Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate &#124; Leon Wankum",
+      "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+      "date": "2026-12-19T16:00:11.000Z",
+      "image": "https://img.youtube.com/vi/0AGERAchdtE/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
       "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
@@ -111,13 +120,13 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027",
-      "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
-      "date": "2026-12-17T20:35:38.000Z",
-      "image": "https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+      "title": "Your Next Career Starts at 65 Years Old",
+      "url": "https://metatrends.substack.com/p/future-of-retirement-ai-longevity",
+      "date": "2026-12-17T17:59:40.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!qyZ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71ef3bcf-7bed-4566-8cf7-67a83d99e6a4_1731x909.png",
+      "source": "Peter Diamandis / Metatrends",
+      "teaser": "AI tutoring and adaptive learning are radically condensing traditional school schedules.",
+      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     },
     {
       "title": "Stripe & the APIs of the Future",
@@ -327,6 +336,15 @@
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     },
     {
+      "title": "Living Through the Singularity",
+      "url": "https://metatrends.substack.com/p/living-through-the-singularity",
+      "date": "2026-12-07T18:29:24.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!u9cD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95e77986-fd3c-479e-8263-e156997c057e_1731x909.png",
+      "source": "Peter Diamandis / Metatrends",
+      "teaser": "AI tutoring and adaptive learning are radically condensing traditional school schedules.",
+      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
+    },
+    {
       "title": "The Innovator’s DiLLMa",
       "url": "https://www.a16z.news/p/the-innovators-dillma",
       "date": "2026-12-07T15:02:19.000Z",
@@ -343,24 +361,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Charts of the Week: Situation Monitoring Is So Back",
-      "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
-      "date": "2026-12-04T15:02:00.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Weekly Dose of Optimism #222",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
-      "date": "2026-12-04T13:59:21.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!319Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ad5e992-a93e-4076-8489-70056b068a76_960x540.gif",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
