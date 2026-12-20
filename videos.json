@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T12:15:57.016Z",
+  "lastUpdated": "2026-12-20T15:16:00.427Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,28 +7,41 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "jhzb3UddGk4",
-      "show": "Shawn Ryan Show",
-      "title": "The Christmas Morning Call He Can't Take Back 😔",
-      "url": "https://www.youtube.com/watch?v=jhzb3UddGk4",
-      "date": "2026-12-19T23:00:06.000Z",
-      "image": "https://i3.ytimg.com/vi/jhzb3UddGk4/hqdefault.jpg",
-      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
-      "guestTags": []
+      "videoId": "QPk9k1xeJcs",
+      "show": "All-In Podcast",
+      "title": "“It’s Too Late”: Chamath Explains Why Nobody Can Stop AI",
+      "url": "https://www.youtube.com/watch?v=QPk9k1xeJcs",
+      "date": "2026-12-19T21:00:18.000Z",
+      "image": "https://i2.ytimg.com/vi/QPk9k1xeJcs/hqdefault.jpg",
+      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+      "guestTags": [
+        "Chamath",
+        "David Sacks"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "jhzb3UddGk4",
-      "show": "Shawn Ryan Show",
-      "title": "The Christmas Morning Call He Can't Take Back 😔",
-      "url": "https://www.youtube.com/watch?v=jhzb3UddGk4",
-      "date": "2026-12-19T23:00:06.000Z",
-      "image": "https://i3.ytimg.com/vi/jhzb3UddGk4/hqdefault.jpg",
-      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
-      "guestTags": []
+      "videoId": "QPk9k1xeJcs",
+      "show": "All-In Podcast",
+      "title": "“It’s Too Late”: Chamath Explains Why Nobody Can Stop AI",
+      "url": "https://www.youtube.com/watch?v=QPk9k1xeJcs",
+      "date": "2026-12-19T21:00:18.000Z",
+      "image": "https://i2.ytimg.com/vi/QPk9k1xeJcs/hqdefault.jpg",
+      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
+      "guestTags": [
+        "Chamath",
+        "David Sacks"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Chamath": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ],
+    "David Sacks": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
