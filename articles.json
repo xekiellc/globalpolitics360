@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-20T15:16:00.427Z",
+  "lastUpdated": "2026-12-20T18:15:56.247Z",
   "articleCount": 60,
   "articles": [
+    {
+      "title": "Book Club #4: Martin Kramer",
+      "url": "https://www.restoringthewest.com/p/book-club-4-martin-kramer",
+      "date": "2026-12-20T16:59:30.000Z",
+      "image": "",
+      "source": "Ayaan Hirsi Ali / Restoration",
+      "teaser": "",
+      "id": "aHR0cHM6Ly93d3cucmVzdG9y"
+    },
+    {
+      "title": "Built on Shifting Sand: How Middle Eastern Studies Lost Its Footing",
+      "url": "https://www.restoringthewest.com/p/built-on-shifting-sand-how-middle",
+      "date": "2026-12-20T15:59:34.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!7so3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9da66593-8d14-43f1-8a84-e16bf8854f89_1456x1048.jpeg",
+      "source": "Ayaan Hirsi Ali / Restoration",
+      "teaser": "",
+      "id": "aHR0cHM6Ly93d3cucmVzdG9y"
+    },
     {
       "title": "Obama’s internet FCC! VICTORY in Tennessee! SOAPBOX is online for all to see! & more...see!",
       "url": "https://eternallyradicalidea.com/p/obamas-internet-fcc-victory-in-tennessee",
@@ -523,24 +541,6 @@
       "source": "Matt Taibbi / Racket News",
       "teaser": "Live news discussion and analysis covering the day's top political and cultural developments.",
       "id": "aHR0cHM6Ly93d3cucmFja2V0"
-    },
-    {
-      "title": "Is a drink or two a day dangerous?",
-      "url": "https://alexberenson.substack.com/p/is-a-drink-or-two-a-day-dangerous",
-      "date": "2026-12-16T15:43:48.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!VuPt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe47ca73-48bc-46d5-aae2-d247f5cef16a_586x654.png",
-      "source": "Alex Berenson / Unreported Truths",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9hbGV4YmVyZW5z"
-    },
-    {
-      "title": "Another Unimpressive Republican Senator Succumbs to TDS",
-      "url": "https://www.declassified.live/p/another-unimpressive-republican-senator",
-      "date": "2026-12-16T14:37:13.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!NxzC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09a32b92-faf9-4607-8c97-528e04b74655_708x392.png",
-      "source": "Julie Kelly / J6",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cuZGVjbGFz"
     }
   ]
 }
