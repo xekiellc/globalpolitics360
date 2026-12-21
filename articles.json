@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T12:16:14.112Z",
+  "lastUpdated": "2026-12-21T15:15:49.506Z",
   "articleCount": 60,
   "articles": [
     {
@@ -516,15 +516,6 @@
       "id": "aHR0cHM6Ly93d3cucHVibGlj"
     },
     {
-      "title": "From Oysters to AI",
-      "url": "https://www.realityslaststand.com/p/from-oysters-to-ai",
-      "date": "2026-12-17T14:19:00.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!OvpK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e5949ca-bfc5-42c4-b98f-f0710ca5fac7_1536x1024.png",
-      "source": "Colin Wright / Reality's Last Stand",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cucmVhbGl0"
-    },
-    {
       "title": "Hedges Report: Truth Under the Rubble",
       "url": "https://consortiumnews.com/2026/12/17/hedges-report-truth-under-the-rubble/",
       "date": "2026-12-17T07:00:27.000Z",
@@ -541,6 +532,15 @@
       "source": "Miranda Devine / NY Post",
       "teaser": "Miranda Devine criticizes Supreme Court Justice Jackson for applauding anti-ICE statements at Grammy Awards.",
       "id": "aHR0cHM6Ly9ueXBvc3QuY29t"
+    },
+    {
+      "title": "The Spanish Setback for Palestine",
+      "url": "https://consortiumnews.com/2026/12/16/the-spanish-setback-for-palestine/",
+      "date": "2026-12-16T19:00:44.000Z",
+      "image": "",
+      "source": "Consortium News",
+      "teaser": "Analysis questions whether United States or Israel holds dominant position in bilateral relationship.",
+      "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
     }
   ]
 }
