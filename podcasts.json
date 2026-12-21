@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-20T21:15:49.683Z",
+  "lastUpdated": "2026-12-21T00:15:46.446Z",
   "showCount": 22,
   "episodeCount": 10,
   "archiveCount": 14,
   "taggedCount": 2259,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
+      "show": "The Lex Fridman Podcast",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+      "listenUrl": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse",
+      "date": "2026-12-20T22:41:25.000Z",
+      "duration": "2:40:26",
+      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+      "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
@@ -95,18 +107,6 @@
       "duration": "",
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
-      "show": "The Lex Fridman Podcast",
-      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
-      "listenUrl": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=daniel-kokotajlo",
-      "date": "2026-12-01T22:43:29.000Z",
-      "duration": "3:48:01",
-      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
-      "desc": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTr",
       "guestTags": []
     },
     {
@@ -136,6 +136,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
+      "show": "The Lex Fridman Podcast",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+      "listenUrl": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse",
+      "date": "2026-12-20T22:41:25.000Z",
+      "duration": "2:40:26",
+      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+      "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Julian Dorey Podcast",
       "title": "Julian FINALLY Unloads the Clip on Trump's Epstein Coverup | Julian Dorey",
@@ -225,18 +237,6 @@
       "duration": "",
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
-      "show": "The Lex Fridman Podcast",
-      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3",
-      "listenUrl": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=daniel-kokotajlo",
-      "date": "2026-12-01T22:43:29.000Z",
-      "duration": "3:48:01",
-      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
-      "desc": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTr",
       "guestTags": []
     },
     {
