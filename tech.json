@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-21T18:16:01.580Z",
+  "lastUpdated": "2026-12-21T21:15:55.092Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
+      "url": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
+      "date": "2026-12-21T20:18:06.000Z",
+      "image": "https://img.youtube.com/vi/LAHggOQy5I8/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
       "url": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
@@ -93,15 +102,6 @@
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
     },
     {
-      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-      "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-      "date": "2026-12-18T19:16:12.000Z",
-      "image": "https://img.youtube.com/vi/ZpCY6NFZQpQ/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
       "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
       "date": "2026-12-18T15:20:27.000Z",
@@ -181,15 +181,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Introducing the Journal of Machine Led Discovery",
-      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
-      "date": "2026-12-12T15:00:00.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
-      "source": "Techno-Optimist (Owen Lewis)",
-      "teaser": "Owen Lewis surveys recent developments in prehistoric technology and anthropology.",
-      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Charts of the Week: Agents Pay In Cache",
@@ -361,6 +352,15 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
+    {
+      "title": "Charts of the Week: Situation Monitoring Is So Back",
+      "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+      "date": "2026-12-04T15:02:00.000Z",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png",
+      "source": "a16z",
+      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
+      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
