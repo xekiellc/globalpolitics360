@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-21T03:15:55.462Z",
+  "lastUpdated": "2026-12-21T06:15:52.762Z",
   "showCount": 22,
-  "episodeCount": 10,
+  "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2259,
+  "taggedCount": 2260,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Sunday Edition | Christmas Ceasefires, Global Threats & Political Transitions",
+      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/131874224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Ff21a6885-ebd7-8663-5cf4-c1c78c7e0f88.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Sunday-Edition--Christmas-Ceasefires--Global-Threats--Political-Transitions-e3umvvg",
+      "date": "2026-12-21T06:07:46.000Z",
+      "duration": "00:37:52",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797833214391-6036ba8952eba8.jpg",
+      "desc": "In this week&#39;s Sunday Edition of The Watch Floor, Sarah Adams examines what to watch and why it matters as we head into Christmas week.The discussion covers the planned Russia-Ukraine holiday ceasefires, renewed ISIS threats and Christmas market security in Europe, Spain&#39;s new parliament, and reports of a potential military leadership transition involving Saddam Haftar in Libya.We also loo",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
       "show": "The Lex Fridman Podcast",
@@ -135,6 +149,20 @@
     }
   ],
   "archive": [
+    {
+      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Sunday Edition | Christmas Ceasefires, Global Threats & Political Transitions",
+      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/131874224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Ff21a6885-ebd7-8663-5cf4-c1c78c7e0f88.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Sunday-Edition--Christmas-Ceasefires--Global-Threats--Political-Transitions-e3umvvg",
+      "date": "2026-12-21T06:07:46.000Z",
+      "duration": "00:37:52",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797833214391-6036ba8952eba8.jpg",
+      "desc": "In this week&#39;s Sunday Edition of The Watch Floor, Sarah Adams examines what to watch and why it matters as we head into Christmas week.The discussion covers the planned Russia-Ukraine holiday ceasefires, renewed ISIS threats and Christmas market security in Europe, Spain&#39;s new parliament, and reports of a potential military leadership transition involving Saddam Haftar in Libya.We also loo",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
       "show": "The Lex Fridman Podcast",
@@ -288,18 +316,6 @@
       "guestTags": []
     },
     {
-      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "How Ordinary Girls Become ISIS Brides",
-      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/123247055/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-24%2F428517535-44100-2-7811b325954a.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/How-Ordinary-Girls-Become-ISIS-Brides-e3mfn0f",
-      "date": "2026-01-28T18:19:00.000Z",
-      "duration": "00:28:35",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/444b3ccd454bd376.png",
-      "desc": "Today we are talking about why and how Western women are recruited into terrorist movements and, more importantly, why the idea that these women are naïve, coerced, or just victims is not only wrong, it is dangerous. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "guestTags": []
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuYnV6enNw",
       "show": "Danny Jones Podcast",
       "title": "Ep.14 - #1 Whisky of 2022 Part 2 of 2",
@@ -313,6 +329,9 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly9hbmNob3IuZm0v"
+    ],
     "Julian Dorey": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
