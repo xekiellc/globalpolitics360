@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T00:16:28.963Z",
+  "lastUpdated": "2026-12-22T03:16:01.981Z",
   "showCount": 22,
-  "episodeCount": 10,
+  "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2260,
+  "taggedCount": 2262,
   "latest": [
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
@@ -105,6 +105,18 @@
       "duration": "501",
       "image": "https://substackcdn.com/feed/podcast/815642/post/229750029/6ce2f78717ed31c44077591d40feb179.jpg",
       "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIt’s baaaaaaack! Just when you thought we were done with our little miniseries-within-a-podcast, along comes journalist/historian Garrett M. Graff with a late-breaking semiquincentennial-themed book, America in 25 Revolutions: The Story of Our Imperfect Nation’s 250-Year Quest to Become a More Perfect Union. And in fac",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
+      "show": "John Kiriakou",
+      "title": "Nine Days Without Your 401(k)",
+      "audioUrl": "",
+      "listenUrl": "https://johnkiriakou.substack.com/p/nine-days-without-your-401k",
+      "date": "2026-12-15T15:02:35.000Z",
+      "duration": "",
+      "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
+      "desc": "Paid Sponsorship",
       "guestTags": []
     },
     {
