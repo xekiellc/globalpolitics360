@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-21T21:15:55.092Z",
+  "lastUpdated": "2026-12-22T00:16:28.963Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+      "date": "2026-12-21T22:00:12.000Z",
+      "image": "https://img.youtube.com/vi/ALN5SV4DjUE/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Coinbase CTO Responds to Bitcoin AI &#038; Quantum Threats &#124; Rob Witoff",
+      "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+      "date": "2026-12-21T21:00:24.000Z",
+      "image": "https://img.youtube.com/vi/JRBzpgd3yBY/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
       "url": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
@@ -70,24 +88,6 @@
       "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
       "date": "2026-12-19T18:30:04.000Z",
       "image": "https://img.youtube.com/vi/2zOgSpP1Bfg/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate &#124; Leon Wankum",
-      "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "date": "2026-12-19T16:00:11.000Z",
-      "image": "https://img.youtube.com/vi/0AGERAchdtE/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-      "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-      "date": "2026-12-18T21:00:02.000Z",
-      "image": "https://img.youtube.com/vi/192E5RG-slE/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -181,6 +181,15 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Introducing the Journal of Machine Led Discovery",
+      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
+      "source": "Techno-Optimist (Owen Lewis)",
+      "teaser": "Historical overview of prehistoric developments and their relevance to modern technological thought.",
+      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Charts of the Week: Agents Pay In Cache",
@@ -352,15 +361,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Charts of the Week: Situation Monitoring Is So Back",
-      "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
-      "date": "2026-12-04T15:02:00.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/4bdd7a2d-a136-44e1-988e-acaf246aa6f1_5688x2990.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
