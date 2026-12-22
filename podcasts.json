@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-22T12:15:51.900Z",
+  "lastUpdated": "2026-12-22T15:15:50.739Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2262,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
+      "show": "Part of the Problem (Dave Smith)",
+      "title": "J.D. Vance Crumbles at TPUSA",
+      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/f66c6c9e-9d83-4d96-b79c-c6907141f8b6.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/f66c6c9e-9d83-4d96-b79c-c6907141f8b6.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "date": "2026-12-22T14:00:00.000Z",
+      "duration": "01:10:58",
+      "image": "https://content.production.cdn.art19.com/images/fe/9c/60/31/fe9c6031-9ed4-4979-bc5a-f13e634f87db/ce2cbae5a7e9f349bb53abfa21b56f61f6aaae38d8f9ae8fd67bc63639554a05c29762c0ea5f5d528c9957a99b8d91719b1822a1a7b14f587cfb8b2f5ca36469.jpeg",
+      "desc": "Dave Smith brings you the latest in politics! On this episode of Part Of The Problem, Dave and Robbie \"the Fire\" Bernstein discuss Turning Point's \"Amfest\", J.D. Vance being booed while onstage, Tulsi Gabbard's speech, predictions for republican candidates in the next presidential election, and more.Support Our Sponsors:BodyBrain - Go to BodyBrainCoffee.com, use code DAVE30 for 30% offRidge - http",
+      "guestTags": [
+        "Dave Smith"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "After Party with Emily Jashinsky",
@@ -42,20 +56,6 @@
       "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
       "desc": "Emily and Saagar are joined by Tom O'Neill to break down the CIA's mind control experiments and the JFK assassination. &nbsp; Tom O'Neill: https://www.amazon.com/stores/Tom-ONeill/author/B07SHTR4KT?ref=ap_rdr&amp;shoppingPortalEnabled=true&nbsp; &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &n",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
-      "show": "Julian Dorey Podcast",
-      "title": "“Peter Thiel Called Me TRAITOR!” - Google Whistleblower WARNS Vatican on AI Fallout | Tristan Harris",
-      "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/JULIANDOREYPODCAST3567618029.mp3",
-      "listenUrl": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/JULIANDOREYPODCAST3567618029.mp3",
-      "date": "2026-12-21T17:00:00.000Z",
-      "duration": "11336",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/ebb5353e-fd31-11f1-883c-8ff96d28b330/image/06f8e5dd601cd3f632e86b08f147c492.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Tristan Harris — Co-Founder of the Center for Humane Technology, former Google Design Ethicist, and the whistleblower behind Netflix's \"The Social Dilemma\" — joins Julian Dorey to expose the \"new atomic bomb\" arms race happening inside AI labs right now, the surveillance powers AI already has over our phones and passwords, and why he believes we're sleepwalking into a world where citizens have no ",
-      "guestTags": [
-        "Julian Dorey"
-      ]
     },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
@@ -146,6 +146,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
+      "show": "Part of the Problem (Dave Smith)",
+      "title": "J.D. Vance Crumbles at TPUSA",
+      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/f66c6c9e-9d83-4d96-b79c-c6907141f8b6.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/f66c6c9e-9d83-4d96-b79c-c6907141f8b6.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "date": "2026-12-22T14:00:00.000Z",
+      "duration": "01:10:58",
+      "image": "https://content.production.cdn.art19.com/images/fe/9c/60/31/fe9c6031-9ed4-4979-bc5a-f13e634f87db/ce2cbae5a7e9f349bb53abfa21b56f61f6aaae38d8f9ae8fd67bc63639554a05c29762c0ea5f5d528c9957a99b8d91719b1822a1a7b14f587cfb8b2f5ca36469.jpeg",
+      "desc": "Dave Smith brings you the latest in politics! On this episode of Part Of The Problem, Dave and Robbie \"the Fire\" Bernstein discuss Turning Point's \"Amfest\", J.D. Vance being booed while onstage, Tulsi Gabbard's speech, predictions for republican candidates in the next presidential election, and more.Support Our Sponsors:BodyBrain - Go to BodyBrainCoffee.com, use code DAVE30 for 30% offRidge - http",
+      "guestTags": [
+        "Dave Smith"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "After Party with Emily Jashinsky",
       "title": "What Tim Miller GOT WRONG About MAGA, the Rise of &quot;The Bulwark&quot; &amp; His JD Vance Hot Take",
@@ -182,20 +196,6 @@
       "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
       "desc": "Emily and Saagar are joined by Tom O'Neill to break down the CIA's mind control experiments and the JFK assassination. &nbsp; Tom O'Neill: https://www.amazon.com/stores/Tom-ONeill/author/B07SHTR4KT?ref=ap_rdr&amp;shoppingPortalEnabled=true&nbsp; &nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &n",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
-      "show": "Julian Dorey Podcast",
-      "title": "“Peter Thiel Called Me TRAITOR!” - Google Whistleblower WARNS Vatican on AI Fallout | Tristan Harris",
-      "audioUrl": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/JULIANDOREYPODCAST3567618029.mp3",
-      "listenUrl": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/JULIANDOREYPODCAST3567618029.mp3",
-      "date": "2026-12-21T17:00:00.000Z",
-      "duration": "11336",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/ebb5353e-fd31-11f1-883c-8ff96d28b330/image/06f8e5dd601cd3f632e86b08f147c492.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Tristan Harris — Co-Founder of the Center for Humane Technology, former Google Design Ethicist, and the whistleblower behind Netflix's \"The Social Dilemma\" — joins Julian Dorey to expose the \"new atomic bomb\" arms race happening inside AI labs right now, the surveillance powers AI already has over our phones and passwords, and why he believes we're sleepwalking into a world where citizens have no ",
-      "guestTags": [
-        "Julian Dorey"
-      ]
     },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
@@ -321,11 +321,11 @@
     }
   ],
   "guestIndex": {
+    "Dave Smith": [
+      "aHR0cHM6Ly9wZHN0LmZtL2Uv"
+    ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Julian Dorey": [
-      "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
     "Sarah Adams": [
       "aHR0cHM6Ly9hbmNob3IuZm0v"
