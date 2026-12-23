@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-22T21:15:52.871Z",
+  "lastUpdated": "2026-12-23T00:15:58.065Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+      "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+      "date": "2026-12-22T22:30:34.000Z",
+      "image": "https://img.youtube.com/vi/DMVCSLZjFzY/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+      "date": "2026-12-22T22:30:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomad-Exploiter-Pleads-Guilty-to-Laundering-2.89-Million-Including-Wrapped-Bitcoin.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+      "date": "2026-12-22T22:11:15.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+      "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+      "date": "2026-12-22T21:45:28.000Z",
+      "image": "https://img.youtube.com/vi/G5u496kREMo/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+      "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+      "date": "2026-12-22T21:45:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Alloc-Init-Releases-EPOQUE-Witness-Encryption-for-Post-Quantum-Bitcoin-Privacy.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Lyn Alden &#038; Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+      "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+      "date": "2026-12-22T21:11:02.000Z",
+      "image": "https://img.youtube.com/vi/Ln1nrQJQg_Y/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
       "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
@@ -39,33 +93,6 @@
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
-      "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
-      "url": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
-      "date": "2026-12-22T15:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/DOJ-Seizes-48-Web-Domains-Used-in-Crypto-Ponzi-Scheme-Targeting-Americans.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
-      "url": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
-      "date": "2026-12-22T15:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Galaxy-GLXY-Commits-5-Million-to-Prepare-Bitcoin-for-the-Quantum-Threat.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
-      "date": "2026-12-22T14:32:59.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Surges-Above-64000-as-Nvidia-Reinstates-CEO.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
       "title": "Safer Human Medicine Is a Mission Worth Defending",
       "url": "https://blog.joelonsdale.com/p/safer-human-medicine-is-a-mission",
       "date": "2026-12-22T12:35:30.000Z",
@@ -73,33 +100,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-      "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-      "date": "2026-12-22T00:45:45.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-CEO-Brian-Armstrong-Says-Bitcoin-Has-Probably-Bottomed.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-      "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-      "date": "2026-12-21T23:46:24.000Z",
-      "image": "https://img.youtube.com/vi/A1vGIHFyCcQ/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-      "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
-      "date": "2026-12-21T22:00:12.000Z",
-      "image": "https://img.youtube.com/vi/ALN5SV4DjUE/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Ep 174: Can Britain Be Saved? A Conversation with Reform UK Leader Nigel Farage",
