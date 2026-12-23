@@ -1,7 +1,70 @@
 {
-  "lastUpdated": "2026-12-23T15:15:58.069Z",
+  "lastUpdated": "2026-12-23T18:15:51.180Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+      "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+      "date": "2026-12-23T17:15:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+      "date": "2026-12-23T16:46:36.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Soars-Above-46000-as-Strategy-MSTR-and-Strive-ASST-Jump-10.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
+      "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
+      "date": "2026-12-23T16:38:08.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/House-Leaders-Urge-Financial-Institutions-to-Transition-to-Post-Quantum-Cryptography-‘Immediately.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+      "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+      "date": "2026-12-23T16:00:00.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/China-Proposes-Wider-Definition-of-Crypto-Mining-That-Covers-Rig-Production-Sales-and-Repairs.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
+      "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+      "date": "2026-12-23T15:59:00.000Z",
+      "image": "https://www.youtube.com/embed/Ln1nrQJQg_Y",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
+      "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
+      "date": "2026-12-23T15:38:56.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Zelenskyy-Signs-Ukraine-Crypto-Legalization-Law-With-Changes-Agreed-With-the-IMF-Due-by-March-2027.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
+      "url": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
+      "date": "2026-12-23T15:16:58.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/05/Foundation-Raises-6.4M-in-Fulgur-led-Round-to-Launch-Passport-Prime-a-‘Human-Authority-Device-to-Keep-AI-Agents-in-Check.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
       "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
@@ -25,69 +88,6 @@
       "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
       "date": "2026-12-22T22:30:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomad-Exploiter-Pleads-Guilty-to-Laundering-2.89-Million-Including-Wrapped-Bitcoin.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
-      "date": "2026-12-22T22:11:15.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
-      "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
-      "date": "2026-12-22T21:45:28.000Z",
-      "image": "https://img.youtube.com/vi/G5u496kREMo/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
-      "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
-      "date": "2026-12-22T21:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Alloc-Init-Releases-EPOQUE-Witness-Encryption-for-Post-Quantum-Bitcoin-Privacy.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Lyn Alden &#038; Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
-      "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
-      "date": "2026-12-22T21:11:02.000Z",
-      "image": "https://img.youtube.com/vi/Ln1nrQJQg_Y/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
-      "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
-      "date": "2026-12-22T21:02:05.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
-      "url": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
-      "date": "2026-12-22T20:24:03.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Supreme-Court-Ends-Custodia-Banks-Fight-for-a-Fed-Master-Account-Leaving-the-Fed-Free-to-Deny-Crypto-Banks-Access.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027",
-      "url": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
-      "date": "2026-12-22T17:23:27.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
