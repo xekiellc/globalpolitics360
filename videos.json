@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-23T06:16:11.170Z",
+  "lastUpdated": "2026-12-23T09:15:58.657Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 18,
+  "taggedCount": 32,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "IDCQ2iGG2Fs",
-      "show": "Jordan Peterson",
-      "title": "Ninety minutes a week with your wife, or with her divorce lawyer",
-      "url": "https://www.youtube.com/watch?v=IDCQ2iGG2Fs",
-      "date": "2026-12-22T17:00:35.000Z",
-      "image": "https://i2.ytimg.com/vi/IDCQ2iGG2Fs/hqdefault.jpg",
-      "desc": "From my tour stop in Abbotsford, Canada\n\n#JordanPeterson #Marriage #Communication #Relationships #Advice",
+      "videoId": "xbyIgxtpGBM",
+      "show": "Danny Jones Podcast",
+      "title": "Why The Titan Submarine Was Destined To Fail.",
+      "url": "https://www.youtube.com/watch?v=xbyIgxtpGBM",
+      "date": "2026-12-23T05:00:25.000Z",
+      "image": "https://i1.ytimg.com/vi/xbyIgxtpGBM/hqdefault.jpg",
+      "desc": "Full episode:\nhttps://youtu.be/n-d1itEdKio?si=F6lGgmXRpNT1lkcK",
       "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "IDCQ2iGG2Fs",
-      "show": "Jordan Peterson",
-      "title": "Ninety minutes a week with your wife, or with her divorce lawyer",
-      "url": "https://www.youtube.com/watch?v=IDCQ2iGG2Fs",
-      "date": "2026-12-22T17:00:35.000Z",
-      "image": "https://i2.ytimg.com/vi/IDCQ2iGG2Fs/hqdefault.jpg",
-      "desc": "From my tour stop in Abbotsford, Canada\n\n#JordanPeterson #Marriage #Communication #Relationships #Advice",
+      "videoId": "xbyIgxtpGBM",
+      "show": "Danny Jones Podcast",
+      "title": "Why The Titan Submarine Was Destined To Fail.",
+      "url": "https://www.youtube.com/watch?v=xbyIgxtpGBM",
+      "date": "2026-12-23T05:00:25.000Z",
+      "image": "https://i1.ytimg.com/vi/xbyIgxtpGBM/hqdefault.jpg",
+      "desc": "Full episode:\nhttps://youtu.be/n-d1itEdKio?si=F6lGgmXRpNT1lkcK",
       "guestTags": []
     }
   ],
