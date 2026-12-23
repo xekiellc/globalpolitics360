@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T03:15:56.627Z",
+  "lastUpdated": "2026-12-23T06:16:11.170Z",
   "articleCount": 40,
   "articles": [
     {
@@ -192,15 +192,6 @@
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     },
     {
-      "title": "Introducing the Journal of Machine Led Discovery",
-      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
-      "date": "2026-12-12T15:00:00.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
-      "source": "Techno-Optimist (Owen Lewis)",
-      "teaser": "Historical overview of prehistoric developments and their relevance to modern technological thought.",
-      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
-    },
-    {
       "title": "Charts of the Week: Agents Pay In Cache",
       "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
       "date": "2026-12-11T15:08:04.000Z",
@@ -361,6 +352,15 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "Ep 172: The Economist Who Inspired Javier Milei: Axel Kaiser on Fighting Marxists & Why We're Too Soft on Communism",
+      "url": "https://blog.joelonsdale.com/p/ep-172-the-economist-who-inspired",
+      "date": "2026-12-04T16:34:44.000Z",
+      "image": "",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
     }
   ]
 }
