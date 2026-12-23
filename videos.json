@@ -1,34 +1,42 @@
 {
-  "lastUpdated": "2026-12-23T18:15:51.180Z",
+  "lastUpdated": "2026-12-23T21:15:58.201Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 32,
+  "taggedCount": 31,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "RZwcxE-dn-0",
-      "show": "Jordan Peterson",
-      "title": "Don't let your children do what makes you dislike them",
-      "url": "https://www.youtube.com/watch?v=RZwcxE-dn-0",
-      "date": "2026-12-23T17:00:39.000Z",
-      "image": "https://i3.ytimg.com/vi/RZwcxE-dn-0/hqdefault.jpg",
-      "desc": "From my tour stop in Mexico City, Mexico\n\n#JordanPeterson #Parenting #RaisingChildren #Discipline #Family",
-      "guestTags": []
+      "videoId": "K9MEaSTX020",
+      "show": "TRIGGERnometry",
+      "title": "&quot;I Wanted to Be an Imam, Then I Read the Quran&quot; – Ex-Muslim Danny Burmawi",
+      "url": "https://www.youtube.com/watch?v=K9MEaSTX020",
+      "date": "2026-12-23T19:00:35.000Z",
+      "image": "https://i4.ytimg.com/vi/K9MEaSTX020/hqdefault.jpg",
+      "desc": "Triggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- Glean, the context platform for enterprise AI. Get an exclusive offer: https://glean.com/trig\n\n- Take Hillsdale College’s online courses for free at https://hillsdale.edu/trigger\n\n- 10% Discount with Cod",
+      "guestTags": [
+        "Konstantin Kisin"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "RZwcxE-dn-0",
-      "show": "Jordan Peterson",
-      "title": "Don't let your children do what makes you dislike them",
-      "url": "https://www.youtube.com/watch?v=RZwcxE-dn-0",
-      "date": "2026-12-23T17:00:39.000Z",
-      "image": "https://i3.ytimg.com/vi/RZwcxE-dn-0/hqdefault.jpg",
-      "desc": "From my tour stop in Mexico City, Mexico\n\n#JordanPeterson #Parenting #RaisingChildren #Discipline #Family",
-      "guestTags": []
+      "videoId": "K9MEaSTX020",
+      "show": "TRIGGERnometry",
+      "title": "&quot;I Wanted to Be an Imam, Then I Read the Quran&quot; – Ex-Muslim Danny Burmawi",
+      "url": "https://www.youtube.com/watch?v=K9MEaSTX020",
+      "date": "2026-12-23T19:00:35.000Z",
+      "image": "https://i4.ytimg.com/vi/K9MEaSTX020/hqdefault.jpg",
+      "desc": "Triggernometry is proudly independent. Thanks to the sponsors below for making that possible:\n\n- Glean, the context platform for enterprise AI. Get an exclusive offer: https://glean.com/trig\n\n- Take Hillsdale College’s online courses for free at https://hillsdale.edu/trigger\n\n- 10% Discount with Cod",
+      "guestTags": [
+        "Konstantin Kisin"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Konstantin Kisin": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
