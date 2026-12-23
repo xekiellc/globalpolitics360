@@ -1,10 +1,36 @@
 {
-  "lastUpdated": "2026-12-23T09:15:58.657Z",
+  "lastUpdated": "2026-12-23T12:16:01.256Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2262,
+  "taggedCount": 2263,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "Have No Fears, We’ve Got Stories For Years #588",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/230503822/1dfc080498b0ef4cd4e36672fc57326a.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/sorryfortheclipshow",
+      "date": "2026-12-23T12:02:01.000Z",
+      "duration": "6719",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/230503822/2826509af46798683442438e6864606a.jpg",
+      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeIt’s that time of year when broadcasters and publishers of all stripes decide it’s a worthwhile thing to do to look back on the year, not because it was so monumental (though it was), but because they (we) need to take a few days off. So go back in time ",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "From War and Captivity to Faith and Purpose with Paul “The Rebel Reverend” Rees",
+      "audioUrl": "https://traffic.megaphone.fm/APO2524124523.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/From-War-and-Captivity-to-Faith-and-Purpose-with-Paul-The-Rebel-Reverend-Rees-e3ursjr",
+      "date": "2026-12-23T11:00:00.000Z",
+      "duration": "02:01:29",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797992811607-5a5c034184b918.jpg",
+      "desc": "Sarah Adams sits down with Paul “The Rebel Reverend” Rees, a British Army veteran, former global security and counterterrorism expert, Christian pastor, and host of The Rebel Reverend Podcast.From his military service with the 1st The Queen’s Dragoon Guards to his security and crisis management work in Libya, Paul&#39;s experiences have taken him into war zones across Bosnia, Iraq, and Libya. He r",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -18,18 +44,6 @@
       "guestTags": [
         "Dave Smith"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2600 - Matt McCusker",
-      "audioUrl": "https://traffic.megaphone.fm/GLT7726486199.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT7726486199.mp3",
-      "date": "2026-12-22T18:00:00.000Z",
-      "duration": "10383",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/67424ec4-fdb1-11f1-a69b-7f8895deb00e/image/fc600af9503baa93962c9a16a13dbc41.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Matt McCusker is a comedian, writer, actor, and co-host of “Matt and Shane’s Secret Podcast” with Shane Gillis. He is currently touring.www.netflix.com/title/82014936www.youtube.com/@MSsecretpodwww.youtube.com/@mattmccusker9943https://mattmccusker.substack.comwww.mssecretpodcast.comwww.mattmccusker.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\n50% off ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -93,18 +107,6 @@
       "duration": "2:40:26",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "The Revolutionaries (w/ Garrett Graff) -- #6",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/229750029/2864d803e52be63ea13b829d4c5d6d11.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/the-revolutionaries-w-garrett-graff",
-      "date": "2026-12-18T12:02:40.000Z",
-      "duration": "501",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/229750029/6ce2f78717ed31c44077591d40feb179.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIt’s baaaaaaack! Just when you thought we were done with our little miniseries-within-a-podcast, along comes journalist/historian Garrett M. Graff with a late-breaking semiquincentennial-themed book, America in 25 Revolutions: The Story of Our Imperfect Nation’s 250-Year Quest to Become a More Perfect Union. And in fac",
       "guestTags": []
     },
     {
@@ -146,6 +148,32 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "Have No Fears, We’ve Got Stories For Years #588",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/230503822/1dfc080498b0ef4cd4e36672fc57326a.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/sorryfortheclipshow",
+      "date": "2026-12-23T12:02:01.000Z",
+      "duration": "6719",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/230503822/2826509af46798683442438e6864606a.jpg",
+      "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeIt’s that time of year when broadcasters and publishers of all stripes decide it’s a worthwhile thing to do to look back on the year, not because it was so monumental (though it was), but because they (we) need to take a few days off. So go back in time ",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "From War and Captivity to Faith and Purpose with Paul “The Rebel Reverend” Rees",
+      "audioUrl": "https://traffic.megaphone.fm/APO2524124523.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/From-War-and-Captivity-to-Faith-and-Purpose-with-Paul-The-Rebel-Reverend-Rees-e3ursjr",
+      "date": "2026-12-23T11:00:00.000Z",
+      "duration": "02:01:29",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1797992811607-5a5c034184b918.jpg",
+      "desc": "Sarah Adams sits down with Paul “The Rebel Reverend” Rees, a British Army veteran, former global security and counterterrorism expert, Christian pastor, and host of The Rebel Reverend Podcast.From his military service with the 1st The Queen’s Dragoon Guards to his security and crisis management work in Libya, Paul&#39;s experiences have taken him into war zones across Bosnia, Iraq, and Libya. He r",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "Debunking WWII w/ Keith Knight",
@@ -158,18 +186,6 @@
       "guestTags": [
         "Dave Smith"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2600 - Matt McCusker",
-      "audioUrl": "https://traffic.megaphone.fm/GLT7726486199.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT7726486199.mp3",
-      "date": "2026-12-22T18:00:00.000Z",
-      "duration": "10383",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/67424ec4-fdb1-11f1-a69b-7f8895deb00e/image/fc600af9503baa93962c9a16a13dbc41.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Matt McCusker is a comedian, writer, actor, and co-host of “Matt and Shane’s Secret Podcast” with Shane Gillis. He is currently touring.www.netflix.com/title/82014936www.youtube.com/@MSsecretpodwww.youtube.com/@mattmccusker9943https://mattmccusker.substack.comwww.mssecretpodcast.comwww.mattmccusker.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\n50% off ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -233,18 +249,6 @@
       "duration": "2:40:26",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "The Fifth Column",
-      "title": "The Revolutionaries (w/ Garrett Graff) -- #6",
-      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/229750029/2864d803e52be63ea13b829d4c5d6d11.mp3",
-      "listenUrl": "https://www.wethefifth.com/p/the-revolutionaries-w-garrett-graff",
-      "date": "2026-12-18T12:02:40.000Z",
-      "duration": "501",
-      "image": "https://substackcdn.com/feed/podcast/815642/post/229750029/6ce2f78717ed31c44077591d40feb179.jpg",
-      "desc": "This is a free preview of a paid episode. To hear more, visit www.wethefifth.comIt’s baaaaaaack! Just when you thought we were done with our little miniseries-within-a-podcast, along comes journalist/historian Garrett M. Graff with a late-breaking semiquincentennial-themed book, America in 25 Revolutions: The Story of Our Imperfect Nation’s 250-Year Quest to Become a More Perfect Union. And in fac",
       "guestTags": []
     },
     {
@@ -321,14 +325,15 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly90cmFmZmljLm1l",
+      "aHR0cHM6Ly9hbmNob3IuZm0v"
+    ],
     "Dave Smith": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Sarah Adams": [
-      "aHR0cHM6Ly9hbmNob3IuZm0v"
     ]
   }
 }
