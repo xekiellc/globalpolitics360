@@ -1,34 +1,42 @@
 {
-  "lastUpdated": "2026-12-24T06:15:56.257Z",
+  "lastUpdated": "2026-12-24T09:16:12.587Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 0,
+  "taggedCount": 31,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "VEXMQl-hLf4",
-      "show": "Theo Von",
-      "title": "&quot;He's Never Read the Constitution&quot; | Thomas Massie on His Veto Showdown with Trump",
-      "url": "https://www.youtube.com/watch?v=VEXMQl-hLf4",
-      "date": "2026-12-23T12:00:35.000Z",
-      "image": "https://i3.ytimg.com/vi/VEXMQl-hLf4/hqdefault.jpg",
-      "desc": "Excerpt from This Past Weekend w/ Theo Von #702 Thomas Massie\nFull Episode: https://www.youtube.com/watch?v=sRqkUKovHFA\n\nFind Theo Von:\nWebsite: https://theovon.com \nInstagram: https://instagram.com/theovon\nFacebook: https://facebook.com/theovon\nFacebook Group: https://facebook.com/groups/thispastwe",
-      "guestTags": []
+      "videoId": "22RCfIWi4-Y",
+      "show": "All-In Podcast",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
+      "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+      "date": "2026-12-24T01:24:30.000Z",
+      "image": "https://i3.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
+      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason!\n(1:16) Open Source vs. Frontier Models\n(8:20) Inside the OpenAI Hugging Face Hack &amp; Guardrails That Backfire\n(21:15) NVIDIA's Hugging Face Deal &amp; Open Source Driving Down Frontier AI Prices\n(28:50) US vs. China in AI, Building vs. Rentin",
+      "guestTags": [
+        "Jensen Huang"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "VEXMQl-hLf4",
-      "show": "Theo Von",
-      "title": "&quot;He's Never Read the Constitution&quot; | Thomas Massie on His Veto Showdown with Trump",
-      "url": "https://www.youtube.com/watch?v=VEXMQl-hLf4",
-      "date": "2026-12-23T12:00:35.000Z",
-      "image": "https://i3.ytimg.com/vi/VEXMQl-hLf4/hqdefault.jpg",
-      "desc": "Excerpt from This Past Weekend w/ Theo Von #702 Thomas Massie\nFull Episode: https://www.youtube.com/watch?v=sRqkUKovHFA\n\nFind Theo Von:\nWebsite: https://theovon.com \nInstagram: https://instagram.com/theovon\nFacebook: https://facebook.com/theovon\nFacebook Group: https://facebook.com/groups/thispastwe",
-      "guestTags": []
+      "videoId": "22RCfIWi4-Y",
+      "show": "All-In Podcast",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
+      "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+      "date": "2026-12-24T01:24:30.000Z",
+      "image": "https://i3.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
+      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason!\n(1:16) Open Source vs. Frontier Models\n(8:20) Inside the OpenAI Hugging Face Hack &amp; Guardrails That Backfire\n(21:15) NVIDIA's Hugging Face Deal &amp; Open Source Driving Down Frontier AI Prices\n(28:50) US vs. China in AI, Building vs. Rentin",
+      "guestTags": [
+        "Jensen Huang"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Jensen Huang": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }

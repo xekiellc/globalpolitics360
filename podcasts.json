@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-24T06:15:56.257Z",
+  "lastUpdated": "2026-12-24T09:16:12.587Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2265,
+  "taggedCount": 2266,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Essentials: Harnessing Passion, Drive &amp; Persistence for Lifelong Success | Tony Hawk",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM5090856718.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+      "date": "2026-12-24T09:00:00.000Z",
+      "duration": "2218",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/26243282-ff5e-11f1-b4d6-d744f924fc87/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode of Huberman Lab Essentials, my guest is Tony Hawk, a legendary professional skateboarder and the founder of The Skatepark Project, a nonprofit that helps underserved communities create public skateparks. We discuss how he discovered skateboarding, how he develops new tricks and the intrinsic drive behind his decades of continual progress. We also discuss his recovery from a broken ",
+      "guestTags": [
+        "Elon Musk"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "All-In Podcast",
@@ -46,18 +60,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "JRE MMA Show #191 - Protect Ya Neck",
-      "audioUrl": "https://traffic.megaphone.fm/GLT6683942575.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT6683942575.mp3",
-      "date": "2026-12-23T18:00:00.000Z",
-      "duration": "11718",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/516cc506-fe6b-11f1-b67e-ffb702629817/image/96ce1cf9a26ff45dcb1246a94899120d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joe is joined by mixed martial artists John Rallo, Matt Serra, and Din Thomas.John Rallo owns Shogun Fights and is the owner and head coach of Ground Control Mixed Martial Arts Academy.www.groundcontrolbaltimore.comwww.shogunfights.comMatt Serra is a mixed martial artist, co-host of “UFC Unfiltered” with Jim Norton, and host of “Geeking Out with Matt Serra.” He owns and instructs at Serra BJJ.www.",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -148,6 +150,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Essentials: Harnessing Passion, Drive &amp; Persistence for Lifelong Success | Tony Hawk",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM5090856718.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+      "date": "2026-12-24T09:00:00.000Z",
+      "duration": "2218",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/26243282-ff5e-11f1-b4d6-d744f924fc87/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode of Huberman Lab Essentials, my guest is Tony Hawk, a legendary professional skateboarder and the founder of The Skatepark Project, a nonprofit that helps underserved communities create public skateparks. We discuss how he discovered skateboarding, how he develops new tricks and the intrinsic drive behind his decades of continual progress. We also discuss his recovery from a broken ",
+      "guestTags": [
+        "Elon Musk"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
       "show": "All-In Podcast",
       "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
@@ -188,18 +204,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "JRE MMA Show #191 - Protect Ya Neck",
-      "audioUrl": "https://traffic.megaphone.fm/GLT6683942575.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT6683942575.mp3",
-      "date": "2026-12-23T18:00:00.000Z",
-      "duration": "11718",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/516cc506-fe6b-11f1-b67e-ffb702629817/image/96ce1cf9a26ff45dcb1246a94899120d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joe is joined by mixed martial artists John Rallo, Matt Serra, and Din Thomas.John Rallo owns Shogun Fights and is the owner and head coach of Ground Control Mixed Martial Arts Academy.www.groundcontrolbaltimore.comwww.shogunfights.comMatt Serra is a mixed martial artist, co-host of “UFC Unfiltered” with Jim Norton, and host of “Geeking Out with Matt Serra.” He owns and instructs at Serra BJJ.www.",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -325,6 +329,9 @@
     }
   ],
   "guestIndex": {
+    "Elon Musk": [
+      "aHR0cHM6Ly90cmFmZmljLm1l"
+    ],
     "Jensen Huang": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
     ],
