@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-24T03:15:48.360Z",
+  "lastUpdated": "2026-12-24T06:15:56.257Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2264,
+  "taggedCount": 2265,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "All-In Podcast",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+      "date": "2026-12-24T04:08:00.000Z",
+      "duration": "53:47",
+      "image": "https://static.libsyn.com/p/assets/d/f/3/8/df38d220f64142ce27a2322813b393ee/clem.jpg",
+      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal & Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI & Protecting Your Edge (36:48) Backing Jensen, NVIDIA's Open-Source Commitment & Getting Back to Buildi",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -68,20 +82,6 @@
       "image": "https://substackcdn.com/feed/podcast/815642/post/230503822/2826509af46798683442438e6864606a.jpg",
       "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeIt’s that time of year when broadcasters and publishers of all stripes decide it’s a worthwhile thing to do to look back on the year, not because it was so monumental (though it was), but because they (we) need to take a few days off. So go back in time ",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "What Tim Miller GOT WRONG About MAGA, the Rise of &quot;The Bulwark&quot; &amp; His JD Vance Hot Take",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/10d7bc7c-c454-48b5-bcc7-abf237f56d74/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=10d7bc7c-c454-48b5-bcc7-abf237f56d74&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-21T21:30:00.000Z",
-      "duration": "01:07:35",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "Emily Jashinsky is joined by Tim Miller, host of \"The Bulwark Daily\" and author of \"Why We Did It,\" for a candid conversation about the political realignment of the last decade and what comes next in a post-Trump era. They discuss the surprising success of “The Bulwark,” &nbsp;Miller's regrets about his time as a Republican operative, how Washington's political culture has changed, the rise of pop",
-      "guestTags": [
-        "Emily Jashinsky"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
@@ -148,6 +148,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "All-In Podcast",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+      "listenUrl": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+      "date": "2026-12-24T04:08:00.000Z",
+      "duration": "53:47",
+      "image": "https://static.libsyn.com/p/assets/d/f/3/8/df38d220f64142ce27a2322813b393ee/clem.jpg",
+      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal & Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI & Protecting Your Edge (36:48) Backing Jensen, NVIDIA's Open-Source Commitment & Getting Back to Buildi",
+      "guestTags": [
+        "Jensen Huang"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "A Response to Sam Seder",
@@ -210,20 +224,6 @@
       "image": "https://substackcdn.com/feed/podcast/815642/post/230503822/2826509af46798683442438e6864606a.jpg",
       "desc": "This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.wethefifth.com/subscribeIt’s that time of year when broadcasters and publishers of all stripes decide it’s a worthwhile thing to do to look back on the year, not because it was so monumental (though it was), but because they (we) need to take a few days off. So go back in time ",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "After Party with Emily Jashinsky",
-      "title": "What Tim Miller GOT WRONG About MAGA, the Rise of &quot;The Bulwark&quot; &amp; His JD Vance Hot Take",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/10d7bc7c-c454-48b5-bcc7-abf237f56d74/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=10d7bc7c-c454-48b5-bcc7-abf237f56d74&amp;feed=SBwa8H9v",
-      "listenUrl": "https://www.siriusxm.com",
-      "date": "2026-12-21T21:30:00.000Z",
-      "duration": "01:07:35",
-      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "desc": "Emily Jashinsky is joined by Tim Miller, host of \"The Bulwark Daily\" and author of \"Why We Did It,\" for a candid conversation about the political realignment of the last decade and what comes next in a post-Trump era. They discuss the surprising success of “The Bulwark,” &nbsp;Miller's regrets about his time as a Republican operative, how Washington's political culture has changed, the rise of pop",
-      "guestTags": [
-        "Emily Jashinsky"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
@@ -325,14 +325,14 @@
     }
   ],
   "guestIndex": {
+    "Jensen Huang": [
+      "aHR0cHM6Ly9kdHMucG9kdHJh"
+    ],
     "Dave Smith": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
-    ],
-    "Emily Jashinsky": [
-      "aHR0cHM6Ly9kdHMucG9kdHJh"
     ],
     "Sarah Adams": [
       "aHR0cHM6Ly9hbmNob3IuZm0v"
