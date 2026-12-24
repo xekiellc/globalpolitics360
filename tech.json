@@ -1,12 +1,30 @@
 {
-  "lastUpdated": "2026-12-24T18:15:58.776Z",
+  "lastUpdated": "2026-12-24T21:16:06.641Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "date": "2026-12-24T19:30:24.000Z",
+      "image": "https://img.youtube.com/vi/xngz2HxH5_U/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Ep 175: WH Science & Technology Director Michael Kratsios on His Four-Point Plan for a New Golden Age of Science",
+      "url": "https://blog.joelonsdale.com/p/ep-175-wh-science-and-technology",
+      "date": "2026-12-24T19:03:27.000Z",
+      "image": "",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
       "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
       "date": "2026-12-24T17:30:07.000Z",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f9c2.png",
+      "image": "https://img.youtube.com/vi/pBN2IZFYA_w/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -79,15 +97,6 @@
       "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
       "date": "2026-12-23T15:59:00.000Z",
       "image": "https://www.youtube.com/embed/Ln1nrQJQg_Y",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
-      "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
-      "date": "2026-12-23T15:38:56.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Zelenskyy-Signs-Ukraine-Crypto-Legalization-Law-With-Changes-Agreed-With-the-IMF-Due-by-March-2027.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -352,15 +361,6 @@
       "source": "Peter Diamandis / Metatrends",
       "teaser": "AI tutoring and adaptive learning are radically condensing traditional school schedules.",
       "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
-    },
-    {
-      "title": "The Innovator’s DiLLMa",
-      "url": "https://www.a16z.news/p/the-innovators-dillma",
-      "date": "2026-12-07T15:02:19.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/62206887-c74e-4972-9088-544a8bc7b3ce_2048x1152.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
     }
   ]
 }
