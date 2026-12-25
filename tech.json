@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-25T12:16:01.361Z",
+  "lastUpdated": "2026-12-25T15:15:48.526Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "date": "2026-12-25T14:00:05.000Z",
+      "image": "https://img.youtube.com/vi/HZxDYo7v8Co/hqdefault.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Weekly Dose of Optimism #225",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+      "date": "2026-12-25T13:23:43.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!c7o5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc3e09728-114c-4a41-a39e-09e4651be0a4_1200x600.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
     {
       "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
       "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
@@ -88,15 +106,6 @@
       "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
       "date": "2026-12-23T16:00:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/China-Proposes-Wider-Definition-of-Crypto-Mining-That-Covers-Rig-Production-Sales-and-Repairs.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-      "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-      "date": "2026-12-23T15:59:00.000Z",
-      "image": "https://www.youtube.com/embed/Ln1nrQJQg_Y",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -199,15 +208,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Introducing the Journal of Machine Led Discovery",
-      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
-      "date": "2026-12-12T15:00:00.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
-      "source": "Techno-Optimist (Owen Lewis)",
-      "teaser": "Owen Lewis rounds up prehistoric developments and their relevance to modern technology.",
-      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Charts of the Week: Agents Pay In Cache",
