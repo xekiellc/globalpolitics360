@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-26T03:15:55.192Z",
+  "lastUpdated": "2026-12-26T06:15:57.819Z",
   "showCount": 22,
-  "episodeCount": 10,
+  "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2265,
+  "taggedCount": 2267,
   "latest": [
     {
       "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
@@ -105,6 +105,18 @@
       "duration": "2:40:26",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
+      "show": "John Kiriakou",
+      "title": "Nine Days Without Your 401(k)",
+      "audioUrl": "",
+      "listenUrl": "https://johnkiriakou.substack.com/p/nine-days-without-your-401k",
+      "date": "2026-12-15T15:02:35.000Z",
+      "duration": "",
+      "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
+      "desc": "Paid Sponsorship",
       "guestTags": []
     },
     {
