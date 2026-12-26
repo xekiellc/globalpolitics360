@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-25T21:16:05.144Z",
+  "lastUpdated": "2026-12-26T00:15:48.943Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2266,
+  "taggedCount": 2267,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "After Party with Emily Jashinsky",
+      "title": "Emily’s Mount Rushmore of Christmas Movies, the Race for 2028 &amp; When Your Job Conflicts With Your Values: Emily Answers YOUR Questions",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/f16efafc-ad5e-47f3-9111-e93b3dec4411/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=f16efafc-ad5e-47f3-9111-e93b3dec4411&amp;feed=SBwa8H9v",
+      "listenUrl": "https://www.siriusxm.com",
+      "date": "2026-12-25T21:30:00.000Z",
+      "duration": "00:47:17",
+      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
+      "desc": "On this special Christmas Day edition of “After Party,” Emily Jashinsky addresses the possibility of an ad-free subscription option for “After Party” and explains the importance of maintaining a firewall between the editorial and business sides of journalism. She examines the political futures of Tulsi Gabbard, JD Vance, and Marco Rubio, the challenges facing current and former Trump administratio",
+      "guestTags": [
+        "Emily Jashinsky"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
@@ -40,20 +54,6 @@
       "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
       "desc": "Ryan and Emily are joined by Jefferson Morley in an exclusive AMA on JFK. Jefferson Morley: https://jfkfacts.substack.com/&nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio.com/listener for privacy information.",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "All-In Podcast",
-      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
-      "listenUrl": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
-      "date": "2026-12-24T04:08:00.000Z",
-      "duration": "53:47",
-      "image": "https://static.libsyn.com/p/assets/d/f/3/8/df38d220f64142ce27a2322813b393ee/clem.jpg",
-      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal & Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI & Protecting Your Edge (36:48) Backing Jensen, NVIDIA's Open-Source Commitment & Getting Back to Buildi",
-      "guestTags": [
-        "Jensen Huang"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -146,6 +146,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
+      "show": "After Party with Emily Jashinsky",
+      "title": "Emily’s Mount Rushmore of Christmas Movies, the Race for 2028 &amp; When Your Job Conflicts With Your Values: Emily Answers YOUR Questions",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/f16efafc-ad5e-47f3-9111-e93b3dec4411/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&amp;awEpisodeId=f16efafc-ad5e-47f3-9111-e93b3dec4411&amp;feed=SBwa8H9v",
+      "listenUrl": "https://www.siriusxm.com",
+      "date": "2026-12-25T21:30:00.000Z",
+      "duration": "00:47:17",
+      "image": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
+      "desc": "On this special Christmas Day edition of “After Party,” Emily Jashinsky addresses the possibility of an ad-free subscription option for “After Party” and explains the importance of maintaining a firewall between the editorial and business sides of journalism. She examines the political futures of Tulsi Gabbard, JD Vance, and Marco Rubio, the challenges facing current and former Trump administratio",
+      "guestTags": [
+        "Emily Jashinsky"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
       "title": "#368 Matty Roberts - Navy SEAL Recounts Operation Red Wings &amp; Seeing Marcus Luttrell Alive",
@@ -180,20 +194,6 @@
       "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
       "desc": "Ryan and Emily are joined by Jefferson Morley in an exclusive AMA on JFK. Jefferson Morley: https://jfkfacts.substack.com/&nbsp; To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio.com/listener for privacy information.",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9kdHMucG9kdHJh",
-      "show": "All-In Podcast",
-      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
-      "listenUrl": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
-      "date": "2026-12-24T04:08:00.000Z",
-      "duration": "53:47",
-      "image": "https://static.libsyn.com/p/assets/d/f/3/8/df38d220f64142ce27a2322813b393ee/clem.jpg",
-      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal & Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI & Protecting Your Edge (36:48) Backing Jensen, NVIDIA's Open-Source Commitment & Getting Back to Buildi",
-      "guestTags": [
-        "Jensen Huang"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -321,7 +321,7 @@
     }
   ],
   "guestIndex": {
-    "Jensen Huang": [
+    "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
     ],
     "Dave Smith": [
