@@ -1,34 +1,42 @@
 {
-  "lastUpdated": "2026-12-27T03:15:56.250Z",
+  "lastUpdated": "2026-12-27T06:15:55.541Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 4,
+  "taggedCount": 25,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "xpNmIo5SOEU",
-      "show": "Jordan Peterson",
-      "title": "You can be cheated once, and then you stop playing",
-      "url": "https://www.youtube.com/watch?v=xpNmIo5SOEU",
-      "date": "2026-12-26T17:00:18.000Z",
-      "image": "https://i1.ytimg.com/vi/xpNmIo5SOEU/hqdefault.jpg",
-      "desc": "From my episode #480 with Keith Campbell\n\n#JordanPeterson #Trust #Character #Relationships #Psychology",
-      "guestTags": []
+      "videoId": "22RCfIWi4-Y",
+      "show": "All-In Podcast",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
+      "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+      "date": "2026-12-24T01:24:30.000Z",
+      "image": "https://i3.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
+      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason!\n(1:16) Open Source vs. Frontier Models\n(8:20) Inside the OpenAI Hugging Face Hack &amp; Guardrails That Backfire\n(21:15) NVIDIA's Hugging Face Deal &amp; Open Source Driving Down Frontier AI Prices\n(28:50) US vs. China in AI, Building vs. Rentin",
+      "guestTags": [
+        "Jensen Huang"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "xpNmIo5SOEU",
-      "show": "Jordan Peterson",
-      "title": "You can be cheated once, and then you stop playing",
-      "url": "https://www.youtube.com/watch?v=xpNmIo5SOEU",
-      "date": "2026-12-26T17:00:18.000Z",
-      "image": "https://i1.ytimg.com/vi/xpNmIo5SOEU/hqdefault.jpg",
-      "desc": "From my episode #480 with Keith Campbell\n\n#JordanPeterson #Trust #Character #Relationships #Psychology",
-      "guestTags": []
+      "videoId": "22RCfIWi4-Y",
+      "show": "All-In Podcast",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source",
+      "url": "https://www.youtube.com/watch?v=22RCfIWi4-Y",
+      "date": "2026-12-24T01:24:30.000Z",
+      "image": "https://i3.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
+      "desc": "(0:00) Hugging Face CEO, Clément Delangue joins Jason!\n(1:16) Open Source vs. Frontier Models\n(8:20) Inside the OpenAI Hugging Face Hack &amp; Guardrails That Backfire\n(21:15) NVIDIA's Hugging Face Deal &amp; Open Source Driving Down Frontier AI Prices\n(28:50) US vs. China in AI, Building vs. Rentin",
+      "guestTags": [
+        "Jensen Huang"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Jensen Huang": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
