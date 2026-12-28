@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-28T12:16:02.159Z",
+  "lastUpdated": "2026-12-28T15:16:05.400Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+      "date": "2026-12-28T14:57:58.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Strategy-MSTR-and-Strive-ASST-Sink-as-Bitcoin-Linked-Stocks-Close-at-New-Lows-1.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+      "date": "2026-12-28T14:26:30.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Crashes-Below-60000-as-Market-Selloff-Deepens.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+      "date": "2026-12-28T14:04:14.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/06/Strategy-MSTR-Sells-Bitcoin-for-First-Time-in-Years-as-Bitcoin-Price-Tumbles.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
     {
       "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
       "url": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
@@ -79,33 +106,6 @@
       "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
       "date": "2026-12-23T21:25:11.000Z",
       "image": "https://img.youtube.com/vi/4z4I7-gnggg/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
-      "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-      "date": "2026-12-23T17:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Asked-OpenAI-and-Anthropic-to-Pause-Cryptography-Research-Report.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-      "date": "2026-12-23T16:46:36.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Soars-Above-46000-as-Strategy-MSTR-and-Strive-ASST-Jump-10.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
-      "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
-      "date": "2026-12-23T16:38:08.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/House-Leaders-Urge-Financial-Institutions-to-Transition-to-Post-Quantum-Cryptography-‘Immediately.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -208,6 +208,15 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
+    {
+      "title": "Introducing the Journal of Machine Led Discovery",
+      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
+      "date": "2026-12-12T15:00:00.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
+      "source": "Techno-Optimist (Owen Lewis)",
+      "teaser": "Lewis examines prehistoric developments and their relevance to modern technological discourse.",
+      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
     },
     {
       "title": "Charts of the Week: Agents Pay In Cache",
@@ -352,15 +361,6 @@
       "source": "Not Boring (Packy McCormick)",
       "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
-    },
-    {
-      "title": "Living Through the Singularity",
-      "url": "https://metatrends.substack.com/p/living-through-the-singularity",
-      "date": "2026-12-07T18:29:24.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!u9cD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F95e77986-fd3c-479e-8263-e156997c057e_1731x909.png",
-      "source": "Peter Diamandis / Metatrends",
-      "teaser": "AI tutoring and adaptive learning are radically condensing traditional school schedules.",
-      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
     }
   ]
 }
