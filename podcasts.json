@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-28T06:15:56.154Z",
+  "lastUpdated": "2026-12-28T09:15:52.011Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2269,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Improve Fascia for Health, Mobility &amp; Pain Relief",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM7410957103.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/improve-fascia-for-health-mobility-and-pain-relief",
+      "date": "2026-12-28T09:00:00.000Z",
+      "duration": "5753",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/9679d4be-019e-11f2-b3cc-9be50bd614e9/image/91e597522753a0b8544001f2aa195f9d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can help reduce pain, improve mobility and posture, and overcome recent or longstanding injuries. I discuss how to do that through a process known as fascial plasticity, ",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
       "show": "The Watch Floor (Sarah Adams)",
@@ -59,18 +71,6 @@
       "duration": "17159",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Matthew “Matty” Roberts is a U.S. Navy SEAL and Silver Star recipient who served with SEAL Team Ten in Fallujah, Iraq, during Operation Iraqi Freedom. During his 2007 deployment, he participated in 44 direct-action missions. On September 12, he was wounded by enemy machine-gun fire while pursuing suspected insurgents. Despite his injuries, he moved forward to rescue a wounded teammate and was shot",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2601 - Brian Redban",
-      "audioUrl": "https://traffic.megaphone.fm/GLT8727673595.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT8727673595.mp3",
-      "date": "2026-12-24T18:00:00.000Z",
-      "duration": "9793",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/bf079cc0-ff3e-11f1-a811-0f3b61a92ee0/image/17758d2050c577f138fdba6e351de58c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Brian Redban is a comedian, producer, co-host of the podcast and live-streaming YouTube show “Kill Tony,” founder of the Deathsquad podcast network, and co-owner of the Sunset Strip Comedy Club in Austin.www.youtube.com/killtonywww.youtube.com/@redbanwww.sunsetstripatx.comwww.deathsquad.tv\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all",
       "guestTags": []
     },
     {
@@ -148,6 +148,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Improve Fascia for Health, Mobility &amp; Pain Relief",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM7410957103.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/improve-fascia-for-health-mobility-and-pain-relief",
+      "date": "2026-12-28T09:00:00.000Z",
+      "duration": "5753",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/9679d4be-019e-11f2-b3cc-9be50bd614e9/image/91e597522753a0b8544001f2aa195f9d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can help reduce pain, improve mobility and posture, and overcome recent or longstanding injuries. I discuss how to do that through a process known as fascial plasticity, ",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
       "show": "The Watch Floor (Sarah Adams)",
       "title": "Sunday Edition | The Week Ahead – December 27, 2026",
@@ -201,18 +213,6 @@
       "duration": "17159",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Matthew “Matty” Roberts is a U.S. Navy SEAL and Silver Star recipient who served with SEAL Team Ten in Fallujah, Iraq, during Operation Iraqi Freedom. During his 2007 deployment, he participated in 44 direct-action missions. On September 12, he was wounded by enemy machine-gun fire while pursuing suspected insurgents. Despite his injuries, he moved forward to rescue a wounded teammate and was shot",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2601 - Brian Redban",
-      "audioUrl": "https://traffic.megaphone.fm/GLT8727673595.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT8727673595.mp3",
-      "date": "2026-12-24T18:00:00.000Z",
-      "duration": "9793",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/bf079cc0-ff3e-11f1-a811-0f3b61a92ee0/image/17758d2050c577f138fdba6e351de58c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Brian Redban is a comedian, producer, co-host of the podcast and live-streaming YouTube show “Kill Tony,” founder of the Deathsquad podcast network, and co-owner of the Sunset Strip Comedy Club in Austin.www.youtube.com/killtonywww.youtube.com/@redbanwww.sunsetstripatx.comwww.deathsquad.tv\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nDon’t miss out on all",
       "guestTags": []
     },
     {
