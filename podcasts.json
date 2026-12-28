@@ -1,10 +1,38 @@
 {
-  "lastUpdated": "2026-12-28T09:15:52.011Z",
+  "lastUpdated": "2026-12-28T12:16:02.159Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2269,
+  "taggedCount": 2271,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Shawn Ryan Show",
+      "title": "#369 Bryon Hargis - Former SpaceX Exec: “We’ve Lost the World War II Mentality”",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8425281994.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8425281994.mp3",
+      "date": "2026-12-28T11:00:00.000Z",
+      "duration": "7511",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Bryon Hargis is the co-founder and CEO of Castelion, a defense technology company founded to restore America’s ability to field advanced weapons at speed and scale. Inspired by the engineering urgency of the WWII and Apollo eras, Castelion combines rapid iteration, vertical integration, and scalable manufacturing to deliver affordable, high-performance strike systems. A 20-year veteran of the aero",
+      "guestTags": [
+        "Elon Musk"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Watch Floor Brief | Is Cuba Next? Understanding America's Options",
+      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/132395880/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440752955-44100-2-02067e2ccf48d8.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Watch-Floor-Brief--Is-Cuba-Next--Understanding-Americas-Options-e3v6td8",
+      "date": "2026-12-28T11:00:00.000Z",
+      "duration": "00:29:50",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1798428426294-875eaa5fb80ff8.jpg",
+      "desc": "Following developments in Venezuela, attention is increasingly turning toward Cuba. What does the Trump administration hope to achieve, and what options are available to the United States?Sarah Adams examines recent Pentagon discussions, U.S. military activity at Guantánamo Bay, intelligence and diplomatic engagement involving John Ratcliffe and Marco Rubio, and the responses from Cuban President ",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "Huberman Lab",
@@ -16,20 +44,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/9679d4be-019e-11f2-b3cc-9be50bd614e9/image/91e597522753a0b8544001f2aa195f9d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can help reduce pain, improve mobility and posture, and overcome recent or longstanding injuries. I discuss how to do that through a process known as fascial plasticity, ",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "Sunday Edition | The Week Ahead – December 27, 2026",
-      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/132388968/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440743890-44100-2-dc932adcdcf35.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Sunday-Edition--The-Week-Ahead--December-27--2026-e3v6ml8",
-      "date": "2026-12-28T01:12:31.000Z",
-      "duration": "00:29:00",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1798420149052-9eb3703f9b6298.jpg",
-      "desc": "In the final Sunday Edition of 2026, Sarah Adams examines the geopolitical and national security developments shaping the week ahead.From the first Russia-Ukraine ceasefire period and Sheikh Hasina&#39;s planned return to Bangladesh to the terrorist threat emanating from Afghanistan and Iran&#39;s military rebuilding efforts, we break down what matters and why.We also examine advanced AI chip expo",
-      "guestTags": [
-        "Sarah Adams"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -60,18 +74,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Shawn Ryan Show",
-      "title": "#368 Matty Roberts - Navy SEAL Recounts Operation Red Wings &amp; Seeing Marcus Luttrell Alive",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2753211340.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2753211340.mp3",
-      "date": "2026-12-25T05:00:00.000Z",
-      "duration": "17159",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Matthew “Matty” Roberts is a U.S. Navy SEAL and Silver Star recipient who served with SEAL Team Ten in Fallujah, Iraq, during Operation Iraqi Freedom. During his 2007 deployment, he participated in 44 direct-action missions. On September 12, he was wounded by enemy machine-gun fire while pursuing suspected insurgents. Despite his injuries, he moved forward to rescue a wounded teammate and was shot",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -148,6 +150,34 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "Watch Floor Brief | Is Cuba Next? Understanding America's Options",
+      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/132395880/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440752955-44100-2-02067e2ccf48d8.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Watch-Floor-Brief--Is-Cuba-Next--Understanding-Americas-Options-e3v6td8",
+      "date": "2026-12-28T11:00:00.000Z",
+      "duration": "00:29:50",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1798428426294-875eaa5fb80ff8.jpg",
+      "desc": "Following developments in Venezuela, attention is increasingly turning toward Cuba. What does the Trump administration hope to achieve, and what options are available to the United States?Sarah Adams examines recent Pentagon discussions, U.S. military activity at Guantánamo Bay, intelligence and diplomatic engagement involving John Ratcliffe and Marco Rubio, and the responses from Cuban President ",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Shawn Ryan Show",
+      "title": "#369 Bryon Hargis - Former SpaceX Exec: “We’ve Lost the World War II Mentality”",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8425281994.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD8425281994.mp3",
+      "date": "2026-12-28T11:00:00.000Z",
+      "duration": "7511",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Bryon Hargis is the co-founder and CEO of Castelion, a defense technology company founded to restore America’s ability to field advanced weapons at speed and scale. Inspired by the engineering urgency of the WWII and Apollo eras, Castelion combines rapid iteration, vertical integration, and scalable manufacturing to deliver affordable, high-performance strike systems. A 20-year veteran of the aero",
+      "guestTags": [
+        "Elon Musk"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "Huberman Lab",
       "title": "Improve Fascia for Health, Mobility &amp; Pain Relief",
@@ -158,20 +188,6 @@
       "image": "https://megaphone-images.spotifycdn.com/podcasts/9679d4be-019e-11f2-b3cc-9be50bd614e9/image/91e597522753a0b8544001f2aa195f9d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can help reduce pain, improve mobility and posture, and overcome recent or longstanding injuries. I discuss how to do that through a process known as fascial plasticity, ",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
-      "show": "The Watch Floor (Sarah Adams)",
-      "title": "Sunday Edition | The Week Ahead – December 27, 2026",
-      "audioUrl": "https://anchor.fm/s/115428cfc/podcast/play/132388968/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440743890-44100-2-dc932adcdcf35.mp3",
-      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/Sunday-Edition--The-Week-Ahead--December-27--2026-e3v6ml8",
-      "date": "2026-12-28T01:12:31.000Z",
-      "duration": "00:29:00",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1798420149052-9eb3703f9b6298.jpg",
-      "desc": "In the final Sunday Edition of 2026, Sarah Adams examines the geopolitical and national security developments shaping the week ahead.From the first Russia-Ukraine ceasefire period and Sheikh Hasina&#39;s planned return to Bangladesh to the terrorist threat emanating from Afghanistan and Iran&#39;s military rebuilding efforts, we break down what matters and why.We also examine advanced AI chip expo",
-      "guestTags": [
-        "Sarah Adams"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
@@ -202,18 +218,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Shawn Ryan Show",
-      "title": "#368 Matty Roberts - Navy SEAL Recounts Operation Red Wings &amp; Seeing Marcus Luttrell Alive",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2753211340.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD2753211340.mp3",
-      "date": "2026-12-25T05:00:00.000Z",
-      "duration": "17159",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Matthew “Matty” Roberts is a U.S. Navy SEAL and Silver Star recipient who served with SEAL Team Ten in Fallujah, Iraq, during Operation Iraqi Freedom. During his 2007 deployment, he participated in 44 direct-action missions. On September 12, he was wounded by enemy machine-gun fire while pursuing suspected insurgents. Despite his injuries, he moved forward to rescue a wounded teammate and was shot",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -328,10 +332,11 @@
     "Sarah Adams": [
       "aHR0cHM6Ly9hbmNob3IuZm0v"
     ],
-    "Julian Dorey": [
+    "Elon Musk": [
+      "aHR0cHM6Ly93d3cucG9kdHJh",
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
-    "Elon Musk": [
+    "Julian Dorey": [
       "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
     "Edward Snowden": [
