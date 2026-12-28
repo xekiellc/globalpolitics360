@@ -1,12 +1,30 @@
 {
-  "lastUpdated": "2026-12-28T18:16:17.836Z",
+  "lastUpdated": "2026-12-28T21:16:00.218Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "America Needs a New Social Contract",
+      "url": "https://metatrends.substack.com/p/america-needs-a-new-social-contract",
+      "date": "2026-12-28T18:31:35.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!sFB2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93ac2487-f8a6-4e55-8385-f870de2f19fa_1731x909.png",
+      "source": "Peter Diamandis / Metatrends",
+      "teaser": "AI tutoring and adaptive learning are radically condensing traditional school schedules.",
+      "id": "aHR0cHM6Ly9tZXRhdHJlbmRz"
+    },
     {
       "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
       "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
       "date": "2026-12-28T17:36:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Mining-Difficulty-Falls-5.94-to-126.67-Trillion-Locking-In-Its-First-Annual-Decline-on-Record.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "date": "2026-12-28T17:30:23.000Z",
+      "image": "https://img.youtube.com/vi/k5_hAUFc36s/hqdefault.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -100,15 +118,6 @@
       "source": "Joe Lonsdale / 8VC",
       "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
       "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
-    },
-    {
-      "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
-      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
-      "date": "2026-12-24T17:30:07.000Z",
-      "image": "https://img.youtube.com/vi/pBN2IZFYA_w/hqdefault.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
     },
     {
       "title": "Safer Human Medicine Is a Mission Worth Defending",
@@ -352,15 +361,6 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "The Shape of Cars to Come",
-      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
-      "date": "2026-12-08T13:57:07.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!oDQa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a66af4-977e-4753-a766-3f7f4aa52087_960x540.gif",
-      "source": "Not Boring (Packy McCormick)",
-      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
-      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
