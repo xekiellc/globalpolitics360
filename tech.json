@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T00:15:47.211Z",
+  "lastUpdated": "2026-12-29T03:16:17.334Z",
   "articleCount": 40,
   "articles": [
     {
@@ -219,15 +219,6 @@
       "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     },
     {
-      "title": "Introducing the Journal of Machine Led Discovery",
-      "url": "https://technooptimist1.substack.com/p/introducing-the-journal-of-machine",
-      "date": "2026-12-12T15:00:00.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!r-bP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365ab0c5-4017-4f32-8e66-a10ec8e0ab35_2172x724.png",
-      "source": "Techno-Optimist (Owen Lewis)",
-      "teaser": "Lewis examines prehistoric developments and their relevance to modern technological discourse.",
-      "id": "aHR0cHM6Ly90ZWNobm9vcHRp"
-    },
-    {
       "title": "Charts of the Week: Agents Pay In Cache",
       "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
       "date": "2026-12-11T15:08:04.000Z",
@@ -361,6 +352,15 @@
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
+    },
+    {
+      "title": "The Shape of Cars to Come",
+      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+      "date": "2026-12-08T13:57:07.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!oDQa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a66af4-977e-4753-a766-3f7f4aa52087_960x540.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
     }
   ]
 }
