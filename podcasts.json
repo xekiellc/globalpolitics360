@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-29T09:16:15.472Z",
+  "lastUpdated": "2026-12-29T12:15:55.217Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2272,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Honestly with Bari Weiss",
+      "title": "What to Expect in 2027 with Ross Douthat, Nellie Bowles, Tyler Cowen, John McWhorter and More!",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/track/verifi.podscribe.com/rss/p/chrt.fm/track/384D27/pscrb.fm/rss/p/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9141558138.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/track/verifi.podscribe.com/rss/p/chrt.fm/track/384D27/pscrb.fm/rss/p/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9141558138.mp3",
+      "date": "2026-12-29T10:00:00.000Z",
+      "duration": "7837",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/61ed99e8-c300-11eb-988a-035a13090bdf/image/de7d459aa04f578168c94fa76dd04dc8.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Honestly is back! And what better way to kick things off than with one of our favorite annual traditions?\n\nEvery December, Bari asks some of the smartest people she knows to do something very smart people absolutely hate doing: predict the future. On tape.\n\nSo, what will 2027 bring? Will J.D. Vance or Marco Rubio emerge as the Republican front-runner for 2028? What will AI be capable of a year fro",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -32,18 +44,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "The Jordan B. Peterson Podcast",
-      "title": "Abraham's Hardest Test and the Cost of Loving a Child",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/2jSe3/claritaspod.com/measure/mgln.ai/e/121/traffic.megaphone.fm/ARNCE7039276921.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/2jSe3/claritaspod.com/measure/mgln.ai/e/121/traffic.megaphone.fm/ARNCE7039276921.mp3",
-      "date": "2026-12-28T21:15:00.000Z",
-      "duration": "6861",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/1142f28c-6c1f-11f0-b546-53440192b589/image/bbf4e5584dc96d3d17c75192fab2cf96.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "What could a grandfather making his baby granddaughter laugh, Moses striking a rock, and the rise of artificial intelligence possibly reveal about the same fundamental problem? At the final stop of his tour, Jordan Peterson begins with the mysterious opening of John's Gospel, \"In the beginning was the Word,\" and follows its implications into the ordinary power of language to turn a marriage toward",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -146,6 +146,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Honestly with Bari Weiss",
+      "title": "What to Expect in 2027 with Ross Douthat, Nellie Bowles, Tyler Cowen, John McWhorter and More!",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/track/verifi.podscribe.com/rss/p/chrt.fm/track/384D27/pscrb.fm/rss/p/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9141558138.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/track/verifi.podscribe.com/rss/p/chrt.fm/track/384D27/pscrb.fm/rss/p/tracking.swap.fm/track/VOdNgcECFk0maZgOJbmx/traffic.megaphone.fm/CBS9141558138.mp3",
+      "date": "2026-12-29T10:00:00.000Z",
+      "duration": "7837",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/61ed99e8-c300-11eb-988a-035a13090bdf/image/de7d459aa04f578168c94fa76dd04dc8.jpeg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Honestly is back! And what better way to kick things off than with one of our favorite annual traditions?\n\nEvery December, Bari asks some of the smartest people she knows to do something very smart people absolutely hate doing: predict the future. On tape.\n\nSo, what will 2027 bring? Will J.D. Vance or Marco Rubio emerge as the Republican front-runner for 2028? What will AI be capable of a year fro",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "War Is Socialism",
@@ -172,18 +184,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "The Jordan B. Peterson Podcast",
-      "title": "Abraham's Hardest Test and the Cost of Loving a Child",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/2jSe3/claritaspod.com/measure/mgln.ai/e/121/traffic.megaphone.fm/ARNCE7039276921.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/2jSe3/claritaspod.com/measure/mgln.ai/e/121/traffic.megaphone.fm/ARNCE7039276921.mp3",
-      "date": "2026-12-28T21:15:00.000Z",
-      "duration": "6861",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/1142f28c-6c1f-11f0-b546-53440192b589/image/bbf4e5584dc96d3d17c75192fab2cf96.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "What could a grandfather making his baby granddaughter laugh, Moses striking a rock, and the rise of artificial intelligence possibly reveal about the same fundamental problem? At the final stop of his tour, Jordan Peterson begins with the mysterious opening of John's Gospel, \"In the beginning was the Word,\" and follows its implications into the ordinary power of language to turn a marriage toward",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
