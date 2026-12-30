@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T18:15:55.369Z",
+  "lastUpdated": "2026-12-30T21:15:47.769Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,28 +7,36 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "wMpwnDNZqj4",
-      "show": "Jordan Peterson",
-      "title": "he lost everything—and calls it the best thing that happened to him",
-      "url": "https://www.youtube.com/watch?v=wMpwnDNZqj4",
-      "date": "2026-12-30T17:00:32.000Z",
-      "image": "https://i4.ytimg.com/vi/wMpwnDNZqj4/hqdefault.jpg",
-      "desc": "From my episode #411 with @lozzafox1\n\n#sacrifice #courage #integrity #responsibility",
-      "guestTags": []
+      "videoId": "LB2TUXepMhk",
+      "show": "Shawn Ryan Show",
+      "title": "Is America Still the Most Powerful Country in the World?",
+      "url": "https://www.youtube.com/watch?v=LB2TUXepMhk",
+      "date": "2026-12-30T21:00:30.000Z",
+      "image": "https://i1.ytimg.com/vi/LB2TUXepMhk/hqdefault.jpg",
+      "desc": "Former SpaceX executive and Castelion CEO Bryon Hargis joins Shawn Ryan to break down why America would run out of weapons in a major war, how much manufacturing ground the country has given up to China, and what it will take to build missiles at scale again.\n\n&quot;The loser is whoever runs out of ",
+      "guestTags": [
+        "Elon Musk"
+      ]
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "wMpwnDNZqj4",
-      "show": "Jordan Peterson",
-      "title": "he lost everything—and calls it the best thing that happened to him",
-      "url": "https://www.youtube.com/watch?v=wMpwnDNZqj4",
-      "date": "2026-12-30T17:00:32.000Z",
-      "image": "https://i4.ytimg.com/vi/wMpwnDNZqj4/hqdefault.jpg",
-      "desc": "From my episode #411 with @lozzafox1\n\n#sacrifice #courage #integrity #responsibility",
-      "guestTags": []
+      "videoId": "LB2TUXepMhk",
+      "show": "Shawn Ryan Show",
+      "title": "Is America Still the Most Powerful Country in the World?",
+      "url": "https://www.youtube.com/watch?v=LB2TUXepMhk",
+      "date": "2026-12-30T21:00:30.000Z",
+      "image": "https://i1.ytimg.com/vi/LB2TUXepMhk/hqdefault.jpg",
+      "desc": "Former SpaceX executive and Castelion CEO Bryon Hargis joins Shawn Ryan to break down why America would run out of weapons in a major war, how much manufacturing ground the country has given up to China, and what it will take to build missiles at scale again.\n\n&quot;The loser is whoever runs out of ",
+      "guestTags": [
+        "Elon Musk"
+      ]
     }
   ],
-  "guestIndex": {}
+  "guestIndex": {
+    "Elon Musk": [
+      "aHR0cHM6Ly93d3cueW91dHVi"
+    ]
+  }
 }
