@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-30T21:15:47.769Z",
+  "lastUpdated": "2026-12-31T00:15:56.497Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "date": "2026-12-30T22:36:25.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Soars-Above-46000-as-Strategy-MSTR-and-Strive-ASST-Jump-10.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "date": "2026-12-30T22:34:33.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s",
+      "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+      "date": "2026-12-30T22:32:39.000Z",
+      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Urges-Faster-Migration-to-Post-Quantum-Cryptography-After-AI-Discoveries.jpg",
+      "source": "Bitcoin Magazine",
+      "teaser": "",
+      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
+    },
+    {
+      "title": "Ep 176: Max Meyer on the Year in Review, Predictions for 2027 & Principles for a Superintelligent Future",
+      "url": "https://blog.joelonsdale.com/p/ep-176-max-meyer-on-the-year-in-review",
+      "date": "2026-12-30T22:23:27.000Z",
+      "image": "",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
       "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
@@ -61,33 +97,6 @@
       "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
       "date": "2026-12-29T14:30:00.000Z",
       "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/How-Bitcoin-Backed-Loans-and-SBA-Loans-Offer-Small-Businesses-Different-Trade-Offs-on-Speed-Terms-and-Risk.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-      "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-      "date": "2026-12-29T14:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-58.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-      "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-      "date": "2026-12-29T13:45:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Putin-Signs-Law-Making-Illegal-Crypto-Mining-in-Russia-a-Crime-With-Prison-Terms-of-Up-to-Five-Years.jpg",
-      "source": "Bitcoin Magazine",
-      "teaser": "",
-      "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
-    },
-    {
-      "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-      "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-      "date": "2026-12-29T13:15:00.000Z",
-      "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Kazakhstan-Moves-to-Build-a-National-Crypto-Reserve-Funded-by-Bitcoin-Miners.jpg",
       "source": "Bitcoin Magazine",
       "teaser": "",
       "id": "aHR0cHM6Ly9iaXRjb2lubWFn"
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder",
       "date": "2026-12-08T17:20:00.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/d3141fd6-6cdb-4d04-b83b-60b0ce621c5a_2048x1152.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "Investing in Formal",
-      "url": "https://www.a16z.news/p/investing-in-formal",
-      "date": "2026-12-08T16:55:02.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!UWQQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a133917-8c5a-4572-9da8-c3bd41ca3e0d_1800x945.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
