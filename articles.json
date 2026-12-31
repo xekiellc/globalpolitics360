@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T00:15:56.497Z",
+  "lastUpdated": "2026-12-31T03:15:56.298Z",
   "articleCount": 60,
   "articles": [
     {
@@ -262,15 +262,6 @@
       "source": "Consortium News",
       "teaser": "Analysis questions whether United States or Israel holds dominant position in bilateral relationship.",
       "id": "aHR0cHM6Ly9jb25zb3J0aXVt"
-    },
-    {
-      "title": "A Note to My Paid Subscribers",
-      "url": "https://www.declassified.live/p/a-note-to-my-paid-subscribers",
-      "date": "2026-12-28T18:17:47.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!q9v0!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff807e6f7-b640-4194-9db6-6d5e8764a9c3_596x596.png",
-      "source": "Julie Kelly / J6",
-      "teaser": "",
-      "id": "aHR0cHM6Ly93d3cuZGVjbGFz"
     },
     {
       "title": "The New Currency of the Anti-European Union",
@@ -541,6 +532,15 @@
       "source": "Alex Berenson / Unreported Truths",
       "teaser": "",
       "id": "aHR0cHM6Ly9hbGV4YmVyZW5z"
+    },
+    {
+      "title": "Goodbye, Clint Eastwood",
+      "url": "https://www.racket.news/p/goodbye-clint-eastwood",
+      "date": "2026-12-23T21:30:42.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!fgcF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c419428-8f73-4ff2-87ee-ad61f6474127_1902x1410.png",
+      "source": "Matt Taibbi / Racket News",
+      "teaser": "Live news discussion and analysis covering the day's top political and cultural developments.",
+      "id": "aHR0cHM6Ly93d3cucmFja2V0"
     }
   ]
 }

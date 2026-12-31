@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2026-12-31T00:15:56.497Z",
+  "lastUpdated": "2026-12-31T03:15:56.298Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2276,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
+      "show": "Part of the Problem (Dave Smith)",
+      "title": "All The War Lies",
+      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/bbfad7f7-352b-4837-8931-d71b97b9588e.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/bbfad7f7-352b-4837-8931-d71b97b9588e.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "date": "2026-12-31T01:00:00.000Z",
+      "duration": "01:05:24",
+      "image": "https://content.production.cdn.art19.com/images/ee/1b/14/f5/ee1b14f5-c549-4c5a-8b0e-da7e7e78f612/adbd92c9c8a3df5d44efc242c02a1d8053c85d6ae3b3a9f273282b25079b93500cefc3cac56e2b8bb24a4c29eaca86efbd0e5775dc36e8506b46fdaeadd394e9.jpeg",
+      "desc": "Dave Smith brings you the latest in politics! On this episode of Part Of The Problem, Dave discusses the Washington Post article about the lies that got us into war with Iran, Dave's thoughts on the discovery of academic fraud using AI, his response to Rathbone talking about Dave on his show, and more.Support Our Sponsors:Prolon - https://prolonlife.com/potpCrowdHealth - https://www.joincrowdhealt",
+      "guestTags": [
+        "Dave Smith"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
       "show": "The Fifth Column",
@@ -71,20 +85,6 @@
       "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
       "desc": "Ryan and Emily are joined by Christian Parenti to discuss the lasting impact of Iran Contra. Christian Parenti: https://www.amazon.com/stores/author/B001HD1LJS To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio.com/listener fo",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
-      "show": "Part of the Problem (Dave Smith)",
-      "title": "Scott Horton",
-      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/182a83f6-2fdc-4076-bd22-b62fdbf1d010.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
-      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/182a83f6-2fdc-4076-bd22-b62fdbf1d010.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
-      "date": "2026-12-30T01:00:00.000Z",
-      "duration": "01:20:59",
-      "image": "https://content.production.cdn.art19.com/images/31/9e/4b/ef/319e4bef-8324-44b1-af68-dd5ecc7e83c3/12955d84321952ba8537bbb5e207178788d2a993fe708ed21c20290b8b86647355664fc82baf2ccae042748c78ee885a5560c3c8b054d5b55727dee4cb497bc7.jpeg",
-      "desc": "Dave Smith brings you the latest in politics! On this episode of Part Of The Problem, Dave and Scott Horton discuss Dave's viral tweet about how the military is socialist, the recent bombing of Cuba, and more.Support Our Sponsors:BodyBrain - Go to BodyBrainCoffee.com, use code DAVE30 for 30% off your first order!Proton VPN -  Get Proton Drive using Dave's exclusive offer! -proton.me/davesmithGoldb",
-      "guestTags": [
-        "Dave Smith"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
@@ -151,6 +151,20 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
+      "show": "Part of the Problem (Dave Smith)",
+      "title": "All The War Lies",
+      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/bbfad7f7-352b-4837-8931-d71b97b9588e.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/bbfad7f7-352b-4837-8931-d71b97b9588e.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "date": "2026-12-31T01:00:00.000Z",
+      "duration": "01:05:24",
+      "image": "https://content.production.cdn.art19.com/images/ee/1b/14/f5/ee1b14f5-c549-4c5a-8b0e-da7e7e78f612/adbd92c9c8a3df5d44efc242c02a1d8053c85d6ae3b3a9f273282b25079b93500cefc3cac56e2b8bb24a4c29eaca86efbd0e5775dc36e8506b46fdaeadd394e9.jpeg",
+      "desc": "Dave Smith brings you the latest in politics! On this episode of Part Of The Problem, Dave discusses the Washington Post article about the lies that got us into war with Iran, Dave's thoughts on the discovery of academic fraud using AI, his response to Rathbone talking about Dave on his show, and more.Support Our Sponsors:Prolon - https://prolonlife.com/potpCrowdHealth - https://www.joincrowdhealt",
+      "guestTags": [
+        "Dave Smith"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
       "show": "The Fifth Column",
       "title": "The Jesse Singal Social Club (Members Only #358)",
@@ -216,20 +230,6 @@
       "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e7fd5ae7-7621-4e41-9b85-b0ab0164b634/image.jpg?t=1749829710&amp;size=Large",
       "desc": "Ryan and Emily are joined by Christian Parenti to discuss the lasting impact of Iran Contra. Christian Parenti: https://www.amazon.com/stores/author/B001HD1LJS To become a Breaking Points Premium Member and watch/listen to the show AD FREE, uncut and 1 hour early visit:&nbsp;www.breakingpoints.com&nbsp; &nbsp; Merch Store: https://shop.breakingpoints.com/&nbsp; &nbsp;See omnystudio.com/listener fo",
       "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
-      "show": "Part of the Problem (Dave Smith)",
-      "title": "Scott Horton",
-      "audioUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/182a83f6-2fdc-4076-bd22-b62fdbf1d010.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
-      "listenUrl": "https://pdst.fm/e/arttrk.com/p/GASD8/pscrb.fm/rss/p/clrtpod.com/m/mgln.ai/e/354/rss.art19.com/episodes/182a83f6-2fdc-4076-bd22-b62fdbf1d010.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
-      "date": "2026-12-30T01:00:00.000Z",
-      "duration": "01:20:59",
-      "image": "https://content.production.cdn.art19.com/images/31/9e/4b/ef/319e4bef-8324-44b1-af68-dd5ecc7e83c3/12955d84321952ba8537bbb5e207178788d2a993fe708ed21c20290b8b86647355664fc82baf2ccae042748c78ee885a5560c3c8b054d5b55727dee4cb497bc7.jpeg",
-      "desc": "Dave Smith brings you the latest in politics! On this episode of Part Of The Problem, Dave and Scott Horton discuss Dave's viral tweet about how the military is socialist, the recent bombing of Cuba, and more.Support Our Sponsors:BodyBrain - Go to BodyBrainCoffee.com, use code DAVE30 for 30% off your first order!Proton VPN -  Get Proton Drive using Dave's exclusive offer! -proton.me/davesmithGoldb",
-      "guestTags": [
-        "Dave Smith"
-      ]
     },
     {
       "id": "aHR0cHM6Ly9hbmNob3IuZm0v",
@@ -331,6 +331,9 @@
     }
   ],
   "guestIndex": {
+    "Dave Smith": [
+      "aHR0cHM6Ly9wZHN0LmZtL2Uv"
+    ],
     "Jesse Singal": [
       "aHR0cHM6Ly9wc2NyYi5mbS9y"
     ],
@@ -342,9 +345,6 @@
     ],
     "Konstantin Kisin": [
       "aHR0cHM6Ly93d3cucG9kdHJh"
-    ],
-    "Dave Smith": [
-      "aHR0cHM6Ly9wZHN0LmZtL2Uv"
     ],
     "Sarah Adams": [
       "aHR0cHM6Ly9hbmNob3IuZm0v"
