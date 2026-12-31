@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-31T15:15:55.719Z",
+  "lastUpdated": "2026-12-31T18:16:01.755Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 31,
+  "taggedCount": 28,
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "LGcT228mV1Y",
-      "show": "Huberman Lab",
-      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
-      "url": "https://www.youtube.com/watch?v=LGcT228mV1Y",
-      "date": "2026-12-31T13:00:34.000Z",
-      "image": "https://i1.ytimg.com/vi/LGcT228mV1Y/hqdefault.jpg",
-      "desc": "In this episode of Huberman Lab Essentials, I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health. I describe how to structure each day of the week, including long endurance work, resistance training for the legs, torso,",
+      "videoId": "s4Y1aUbOqFU",
+      "show": "Jordan Peterson",
+      "title": "The same coach can build a man or break him",
+      "url": "https://www.youtube.com/watch?v=s4Y1aUbOqFU",
+      "date": "2026-12-31T17:00:21.000Z",
+      "image": "https://i4.ytimg.com/vi/s4Y1aUbOqFU/hqdefault.jpg",
+      "desc": "From my episode #560 with David French\n\n#JordanPeterson #Coaching #Mentorship #Discipline #Responsibility",
       "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "LGcT228mV1Y",
-      "show": "Huberman Lab",
-      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
-      "url": "https://www.youtube.com/watch?v=LGcT228mV1Y",
-      "date": "2026-12-31T13:00:34.000Z",
-      "image": "https://i1.ytimg.com/vi/LGcT228mV1Y/hqdefault.jpg",
-      "desc": "In this episode of Huberman Lab Essentials, I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health. I describe how to structure each day of the week, including long endurance work, resistance training for the legs, torso,",
+      "videoId": "s4Y1aUbOqFU",
+      "show": "Jordan Peterson",
+      "title": "The same coach can build a man or break him",
+      "url": "https://www.youtube.com/watch?v=s4Y1aUbOqFU",
+      "date": "2026-12-31T17:00:21.000Z",
+      "image": "https://i4.ytimg.com/vi/s4Y1aUbOqFU/hqdefault.jpg",
+      "desc": "From my episode #560 with David French\n\n#JordanPeterson #Coaching #Mentorship #Discipline #Responsibility",
       "guestTags": []
     }
   ],
