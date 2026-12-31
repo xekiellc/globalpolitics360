@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2026-12-31T06:15:53.012Z",
+  "lastUpdated": "2026-12-31T09:15:55.596Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2276,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM4022493996.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/essentials-fitness-toolkit-for-improved-physical-health",
+      "date": "2026-12-31T09:00:00.000Z",
+      "duration": "2136",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e8287138-04d4-11f2-80fb-af17f005c707/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode of Huberman Lab Essentials, I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health. I describe how to structure each day of the week, including long endurance work, resistance training for the legs, torso, arms and neck, moderate and high-intensity cardiovascular training, and heat-cold contrast for reco",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
@@ -61,18 +73,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "JRE MMA Show #192 - John Danaher &amp; Gordon Ryan",
-      "audioUrl": "https://traffic.megaphone.fm/GLT1891185557.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT1891185557.mp3",
-      "date": "2026-12-30T18:00:00.000Z",
-      "duration": "10672",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/13e59eb2-03ff-11f2-af3b-df76ef63a066/image/9ab5ed4579fc5d41889982b8d236a0ff.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joe sits down with renowned jiu-jitsu practitioners and Kingsway BJJ co-founders and instructors  John Danaher and Gordon Ryan.www.bjjfanatics.com/collections/instructional-videos/fighter_john-danaherwww.youtube.com/@Gordonlovesjiujitsuwww.gordonthekingryan.comwww.kingswayjiujitsu.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nTry ZipRecruiter FOR FREE ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
@@ -151,6 +151,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "Huberman Lab",
+      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+      "audioUrl": "https://traffic.megaphone.fm/SCIM4022493996.mp3",
+      "listenUrl": "https://www.hubermanlab.com/episode/essentials-fitness-toolkit-for-improved-physical-health",
+      "date": "2026-12-31T09:00:00.000Z",
+      "duration": "2136",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e8287138-04d4-11f2-80fb-af17f005c707/image/c939ff80ce31857dd7c3855498b342f4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "In this episode of Huberman Lab Essentials, I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health. I describe how to structure each day of the week, including long endurance work, resistance training for the legs, torso, arms and neck, moderate and high-intensity cardiovascular training, and heat-cold contrast for reco",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wZHN0LmZtL2Uv",
       "show": "Part of the Problem (Dave Smith)",
       "title": "All The War Lies",
@@ -206,18 +218,6 @@
       "guestTags": [
         "Konstantin Kisin"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "JRE MMA Show #192 - John Danaher &amp; Gordon Ryan",
-      "audioUrl": "https://traffic.megaphone.fm/GLT1891185557.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT1891185557.mp3",
-      "date": "2026-12-30T18:00:00.000Z",
-      "duration": "10672",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/13e59eb2-03ff-11f2-af3b-df76ef63a066/image/9ab5ed4579fc5d41889982b8d236a0ff.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joe sits down with renowned jiu-jitsu practitioners and Kingsway BJJ co-founders and instructors  John Danaher and Gordon Ryan.www.bjjfanatics.com/collections/instructional-videos/fighter_john-danaherwww.youtube.com/@Gordonlovesjiujitsuwww.gordonthekingryan.comwww.kingswayjiujitsu.com\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\n\n\n\nTry ZipRecruiter FOR FREE ",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
