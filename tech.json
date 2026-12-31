@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-31T09:15:55.596Z",
+  "lastUpdated": "2026-12-31T12:15:52.630Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Recapping 2026 and Predicting 2027 with Max Meyer from Arena Magazine",
+      "url": "https://blog.joelonsdale.com/p/recapping-2026-and-predicting-2027",
+      "date": "2026-12-31T12:02:35.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!f3P1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9440d45-908e-4bd7-9799-4b2562656cf2_4126x2264.png",
+      "source": "Joe Lonsdale / 8VC",
+      "teaser": "Tennessee senator discusses urban revitalization strategies and regulatory approaches for emerging AI and cryptocurrency technologies.",
+      "id": "aHR0cHM6Ly9ibG9nLmpvZWxv"
+    },
     {
       "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
       "date": "2026-12-08T17:30:58.000Z",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/06fb6cd8-64cf-40fe-8f2f-5008ea6db823_1800x945.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "The Venture Barbell is a Founder Preference",
-      "url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder",
-      "date": "2026-12-08T17:20:00.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d3141fd6-6cdb-4d04-b83b-60b0ce621c5a_2048x1152.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
