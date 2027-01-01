@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2027-01-01T12:15:52.955Z",
+  "lastUpdated": "2027-01-01T15:15:55.493Z",
   "articleCount": 40,
   "articles": [
+    {
+      "title": "Weekly Dose of Optimism #226",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+      "date": "2027-01-01T13:58:40.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!FHUT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6af162e-212b-424c-8653-225c640f2735_1200x600.gif",
+      "source": "Not Boring (Packy McCormick)",
+      "teaser": "Weekly compilation of encouraging news stories and positive developments from various technology and business sectors.",
+      "id": "aHR0cHM6Ly93d3cubm90Ym9y"
+    },
     {
       "title": "Recapping 2026 and Predicting 2027 with Max Meyer from Arena Magazine",
       "url": "https://blog.joelonsdale.com/p/recapping-2026-and-predicting-2027",
@@ -349,15 +358,6 @@
       "url": "https://www.a16z.news/p/investing-in-kaon",
       "date": "2026-12-09T15:02:29.000Z",
       "image": "https://substackcdn.com/image/fetch/$s_!roTZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F585e499c-43f3-4df1-adc9-5e68879180c3_1800x945.png",
-      "source": "a16z",
-      "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
-      "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
-    },
-    {
-      "title": "The a16z Growth Engineer Fellowship is back",
-      "url": "https://www.a16z.news/p/the-a16z-growth-engineer-fellowship",
-      "date": "2026-12-08T17:30:58.000Z",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/06fb6cd8-64cf-40fe-8f2f-5008ea6db823_1800x945.png",
       "source": "a16z",
       "teaser": "a16z backs Nexthop AI, a startup building artificial intelligence solutions for logistics and supply chain.",
       "id": "aHR0cHM6Ly93d3cuYTE2ei5u"
