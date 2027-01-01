@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2027-01-01T03:15:58.882Z",
+  "lastUpdated": "2027-01-01T06:15:51.834Z",
   "showCount": 22,
-  "episodeCount": 11,
+  "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2276,
+  "taggedCount": 2274,
   "latest": [
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
@@ -104,18 +104,6 @@
       "guestTags": [
         "Sarah Adams"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
-      "show": "John Kiriakou",
-      "title": "Nine Days Without Your 401(k)",
-      "audioUrl": "",
-      "listenUrl": "https://johnkiriakou.substack.com/p/nine-days-without-your-401k",
-      "date": "2026-12-15T15:02:35.000Z",
-      "duration": "",
-      "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
-      "desc": "Paid Sponsorship",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9tYXJ0aW5zaGty",

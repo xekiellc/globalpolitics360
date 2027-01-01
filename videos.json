@@ -1,22 +1,10 @@
 {
-  "lastUpdated": "2027-01-01T03:15:58.882Z",
+  "lastUpdated": "2027-01-01T06:15:51.834Z",
   "channelCount": 12,
-  "videoCount": 1,
+  "videoCount": 0,
   "archiveCount": 1,
-  "taggedCount": 5,
-  "latest": [
-    {
-      "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "NljjYWP_4g0",
-      "show": "Lex Fridman",
-      "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying &amp; Privacy | Lex Fridman Podcast #508",
-      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
-      "date": "2026-12-31T23:18:28.000Z",
-      "image": "https://i3.ytimg.com/vi/NljjYWP_4g0/hqdefault.jpg",
-      "desc": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out o",
-      "guestTags": []
-    }
-  ],
+  "taggedCount": 0,
+  "latest": [],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
