@@ -1,10 +1,34 @@
 {
-  "lastUpdated": "2026-12-31T21:16:00.279Z",
+  "lastUpdated": "2027-01-01T00:15:58.327Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2276,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "The Fifth Annual New Year’s Shitshow",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/231859204/b362f9ecda7a91f18b3289a7a335cef5.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/the-fifth-annual-new-years-shitshow",
+      "date": "2026-12-31T23:50:27.000Z",
+      "duration": "5237",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/231859204/8565c67eaad799721d7d8a178febd27e.jpg",
+      "desc": "You didn’t ask for it, so here it is. Pour yourself a drink (or three), hit play at precisely 11 p.m. ET (or the top of any hour), and sync up with something very special.-An unnecessarily complicated New Year’s Eve experiment-A very special New Year’s message from Lauren Boebert-Matt’s New Year’s resolution-Meanwhile, on Kazakh state television…-Moynihan, Woody Allen, Soon-Yi, and some spectacula",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
+      "show": "The Lex Fridman Podcast",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3",
+      "listenUrl": "https://lexfridman.com/bruce-schneier/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bruce-schneier",
+      "date": "2026-12-31T23:31:18.000Z",
+      "duration": "2:47:45",
+      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+      "desc": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker&#8217;s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sc\nSee below for timestamps, transcript, an",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
@@ -15,18 +39,6 @@
       "duration": "11597",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com/@bswithbriansimpsonhttps://www.briansimpsoncomedy.com\n\n\n\nPerplexity: Download the app or ask Perple",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "Dalton Fischer Podcast",
-      "title": "Inside The CIA Unit No One Talks About | Ex-CIA Ground Branch Operator Joe Teti",
-      "audioUrl": "https://pscrb.fm/rss/p/www.buzzsprout.com/2373344/episodes/20346091-inside-the-cia-unit-no-one-talks-about-ex-cia-ground-branch-operator-joe-teti.mp3",
-      "listenUrl": "https://pscrb.fm/rss/p/www.buzzsprout.com/2373344/episodes/20346091-inside-the-cia-unit-no-one-talks-about-ex-cia-ground-branch-operator-joe-teti.mp3",
-      "date": "2026-12-31T18:00:00.000Z",
-      "duration": "21194",
-      "image": "https://storage.buzzsprout.com/nffjkgdtdic3704mh42vhcsoqefl?.jpg",
-      "desc": "Joe Teti is a former Marine, Army Special Forces soldier, CIA Ground Branch Operator and co-star of Discovery Channel’s Dual Survival.Show Sponsors:- Don’t sleep on Ultra Pouches! New customers get 15% Off with code DALTON at https://takeultra.com- Sign up for a $1 per month trial of Shopify at https://www.shopify.com/daltonJoe’s Links:Website: https://www.joeteti.com Dalton’s Links:Podcast IG: ht",
       "guestTags": []
     },
     {
@@ -92,18 +104,6 @@
       "guestTags": [
         "Sarah Adams"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
-      "show": "The Lex Fridman Podcast",
-      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming",
-      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
-      "listenUrl": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse",
-      "date": "2026-12-20T22:41:25.000Z",
-      "duration": "2:40:26",
-      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
-      "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
@@ -144,6 +144,30 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
+      "show": "The Fifth Column",
+      "title": "The Fifth Annual New Year’s Shitshow",
+      "audioUrl": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/231859204/b362f9ecda7a91f18b3289a7a335cef5.mp3",
+      "listenUrl": "https://www.wethefifth.com/p/the-fifth-annual-new-years-shitshow",
+      "date": "2026-12-31T23:50:27.000Z",
+      "duration": "5237",
+      "image": "https://substackcdn.com/feed/podcast/815642/post/231859204/8565c67eaad799721d7d8a178febd27e.jpg",
+      "desc": "You didn’t ask for it, so here it is. Pour yourself a drink (or three), hit play at precisely 11 p.m. ET (or the top of any hour), and sync up with something very special.-An unnecessarily complicated New Year’s Eve experiment-A very special New Year’s message from Lauren Boebert-Matt’s New Year’s resolution-Meanwhile, on Kazakh state television…-Moynihan, Woody Allen, Soon-Yi, and some spectacula",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
+      "show": "The Lex Fridman Podcast",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &#038; Privacy",
+      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3",
+      "listenUrl": "https://lexfridman.com/bruce-schneier/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bruce-schneier",
+      "date": "2026-12-31T23:31:18.000Z",
+      "duration": "2:47:45",
+      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+      "desc": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker&#8217;s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sc\nSee below for timestamps, transcript, an",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
       "show": "The Joe Rogan Experience",
       "title": "#2603 - Brian Simpson",
@@ -153,18 +177,6 @@
       "duration": "11597",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com/@bswithbriansimpsonhttps://www.briansimpsoncomedy.com\n\n\n\nPerplexity: Download the app or ask Perple",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
-      "show": "Dalton Fischer Podcast",
-      "title": "Inside The CIA Unit No One Talks About | Ex-CIA Ground Branch Operator Joe Teti",
-      "audioUrl": "https://pscrb.fm/rss/p/www.buzzsprout.com/2373344/episodes/20346091-inside-the-cia-unit-no-one-talks-about-ex-cia-ground-branch-operator-joe-teti.mp3",
-      "listenUrl": "https://pscrb.fm/rss/p/www.buzzsprout.com/2373344/episodes/20346091-inside-the-cia-unit-no-one-talks-about-ex-cia-ground-branch-operator-joe-teti.mp3",
-      "date": "2026-12-31T18:00:00.000Z",
-      "duration": "21194",
-      "image": "https://storage.buzzsprout.com/nffjkgdtdic3704mh42vhcsoqefl?.jpg",
-      "desc": "Joe Teti is a former Marine, Army Special Forces soldier, CIA Ground Branch Operator and co-star of Discovery Channel’s Dual Survival.Show Sponsors:- Don’t sleep on Ultra Pouches! New customers get 15% Off with code DALTON at https://takeultra.com- Sign up for a $1 per month trial of Shopify at https://www.shopify.com/daltonJoe’s Links:Website: https://www.joeteti.com Dalton’s Links:Podcast IG: ht",
       "guestTags": []
     },
     {
@@ -230,18 +242,6 @@
       "guestTags": [
         "Sarah Adams"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly9tZWRpYS5ibHVi",
-      "show": "The Lex Fridman Podcast",
-      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents &#038; the Future of Programming",
-      "audioUrl": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
-      "listenUrl": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=boris-cherny-katelyn-lesse",
-      "date": "2026-12-20T22:41:25.000Z",
-      "duration": "2:40:26",
-      "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
-      "desc": "Boris Cherny is the creator &#38; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\nTranscript:\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\nCONTACT LE",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly9qb2hua2lyaWFr",
