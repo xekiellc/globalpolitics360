@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2027-01-01T09:15:53.070Z",
+  "lastUpdated": "2027-01-01T12:15:52.955Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2276,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Shawn Ryan Show",
+      "title": "#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD6216522923.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD6216522923.mp3",
+      "date": "2027-01-01T11:00:00.000Z",
+      "duration": "5163",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Rob Luna is an entrepreneur, investor, and internationally recognized wealth strategist with nearly three decades of experience working with some of the world’s most successful individuals.\n\nRob built a successful wealth advisory firm from a spare bedroom and successfully sold it to a publicly traded company. Throughout his career, he’s worked with celebrities, professional athletes, senior execut",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
       "show": "The Fifth Column",
@@ -39,18 +51,6 @@
       "duration": "11597",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com/@bswithbriansimpsonhttps://www.briansimpsoncomedy.com\n\n\n\nPerplexity: Download the app or ask Perple",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Theo Von - This Past Weekend",
-      "title": "BEST OF: This Past Weekend w/ Theo Von 2026",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER1809438745.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER1809438745.mp3",
-      "date": "2026-12-31T17:43:00.000Z",
-      "duration": "9398",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/77b32ce4-b2db-11ed-9447-83efd7382a7a/image/image.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Some of our favorite moments from 2026. Thank you all for the support. Onward!\n\n-------------------------------------------------\n\nTour Dates!⁠ https://theovon.com/tour⁠\n\nNew Merch:⁠ https://www.theovonstore.com⁠\n\n-------------------------------------------------\n\nSponsored By:\n\nCelsius: Go to the Celsius Amazon store to check out all of their flavors. #CELSIUSBrandPartner @CelsiusOfficial ⁠https:",
       "guestTags": []
     },
     {
@@ -144,6 +144,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
+      "show": "Shawn Ryan Show",
+      "title": "#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD6216522923.mp3",
+      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD6216522923.mp3",
+      "date": "2027-01-01T11:00:00.000Z",
+      "duration": "5163",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/c8f5c08a-65ec-11ed-9372-0ba8e8e7be01/image/6923a66e291cd9b5437c4203bea06b8f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Rob Luna is an entrepreneur, investor, and internationally recognized wealth strategist with nearly three decades of experience working with some of the world’s most successful individuals.\n\nRob built a successful wealth advisory firm from a spare bedroom and successfully sold it to a publicly traded company. Throughout his career, he’s worked with celebrities, professional athletes, senior execut",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly9wc2NyYi5mbS9y",
       "show": "The Fifth Column",
       "title": "The Fifth Annual New Year’s Shitshow",
@@ -177,18 +189,6 @@
       "duration": "11597",
       "image": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "desc": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com/@bswithbriansimpsonhttps://www.briansimpsoncomedy.com\n\n\n\nPerplexity: Download the app or ask Perple",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucG9kdHJh",
-      "show": "Theo Von - This Past Weekend",
-      "title": "BEST OF: This Past Weekend w/ Theo Von 2026",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER1809438745.mp3",
-      "listenUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/ROOSTER1809438745.mp3",
-      "date": "2026-12-31T17:43:00.000Z",
-      "duration": "9398",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/77b32ce4-b2db-11ed-9447-83efd7382a7a/image/image.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Some of our favorite moments from 2026. Thank you all for the support. Onward!\n\n-------------------------------------------------\n\nTour Dates!⁠ https://theovon.com/tour⁠\n\nNew Merch:⁠ https://www.theovonstore.com⁠\n\n-------------------------------------------------\n\nSponsored By:\n\nCelsius: Go to the Celsius Amazon store to check out all of their flavors. #CELSIUSBrandPartner @CelsiusOfficial ⁠https:",
       "guestTags": []
     },
     {
