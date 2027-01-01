@@ -1,10 +1,22 @@
 {
-  "lastUpdated": "2027-01-01T15:15:55.493Z",
+  "lastUpdated": "2027-01-01T18:16:16.148Z",
   "showCount": 22,
   "episodeCount": 11,
   "archiveCount": 14,
   "taggedCount": 2276,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2604 - Joey Diaz",
+      "audioUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+      "date": "2027-01-01T18:00:00.000Z",
+      "duration": "9150",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Joey&amp;nbsp;Diaz&amp;nbsp;is a stand-up comedian, actor, and writer. He is the host of the podcast “The Church of What’s Happening Now: The New Testament” and the author of “Tremendous: The Life of a Comedy Savage.” \n\nEpisode recorded : 12/17/26www.youtube.com/@JoeyDiazwww.patreon.com/JoeyDiazwww.joeydiaz.net\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\nLe",
+      "guestTags": []
+    },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
@@ -39,18 +51,6 @@
       "duration": "2:47:45",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker&#8217;s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sc\nSee below for timestamps, transcript, an",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2603 - Brian Simpson",
-      "audioUrl": "https://traffic.megaphone.fm/GLT2704339099.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT2704339099.mp3",
-      "date": "2026-12-31T18:00:00.000Z",
-      "duration": "11597",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com/@bswithbriansimpsonhttps://www.briansimpsoncomedy.com\n\n\n\nPerplexity: Download the app or ask Perple",
       "guestTags": []
     },
     {
@@ -144,6 +144,18 @@
   ],
   "archive": [
     {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Joe Rogan Experience",
+      "title": "#2604 - Joey Diaz",
+      "audioUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+      "listenUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+      "date": "2027-01-01T18:00:00.000Z",
+      "duration": "9150",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "desc": "Joey&amp;nbsp;Diaz&amp;nbsp;is a stand-up comedian, actor, and writer. He is the host of the podcast “The Church of What’s Happening Now: The New Testament” and the author of “Tremendous: The Life of a Comedy Savage.” \n\nEpisode recorded : 12/17/26www.youtube.com/@JoeyDiazwww.patreon.com/JoeyDiazwww.joeydiaz.net\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\nLe",
+      "guestTags": []
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
       "show": "Shawn Ryan Show",
       "title": "#370 Rob Luna - Will AI Take Your Job in the Next 2 Years?",
@@ -177,18 +189,6 @@
       "duration": "2:47:45",
       "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
       "desc": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker&#8217;s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sc\nSee below for timestamps, transcript, an",
-      "guestTags": []
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2603 - Brian Simpson",
-      "audioUrl": "https://traffic.megaphone.fm/GLT2704339099.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT2704339099.mp3",
-      "date": "2026-12-31T18:00:00.000Z",
-      "duration": "11597",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" is available on YouTube. He is currently on tour.https://youtu.be/NqK1gyTYt8Mhttps://www.youtube.com/@bswithbriansimpsonhttps://www.briansimpsoncomedy.com\n\n\n\nPerplexity: Download the app or ask Perple",
       "guestTags": []
     },
     {

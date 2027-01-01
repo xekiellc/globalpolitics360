@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T15:15:55.493Z",
+  "lastUpdated": "2027-01-01T18:16:16.148Z",
   "channelCount": 12,
   "videoCount": 1,
   "archiveCount": 1,
@@ -7,41 +7,28 @@
   "latest": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "53leRzooW98",
-      "show": "All-In Podcast",
-      "title": "Jason Calacanis: Bitcoin Will NEVER Hit an All-Time High Again",
-      "url": "https://www.youtube.com/watch?v=53leRzooW98",
-      "date": "2027-01-01T01:30:27.000Z",
-      "image": "https://i2.ytimg.com/vi/53leRzooW98/hqdefault.jpg",
-      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-      "guestTags": [
-        "Chamath",
-        "David Sacks"
-      ]
+      "videoId": "FTGvy9Bi0SY",
+      "show": "Theo Von",
+      "title": "Theo and Gary Owen Talk NFL vs College Football",
+      "url": "https://www.youtube.com/watch?v=FTGvy9Bi0SY",
+      "date": "2027-01-01T18:09:11.000Z",
+      "image": "https://i3.ytimg.com/vi/FTGvy9Bi0SY/hqdefault.jpg",
+      "desc": "Excerpt from This Past Weekend #701 - Gary Owen\nFull Episode: https://www.youtube.com/watch?v=vvuQqGprMRY\n\nFind Theo Von:\nWebsite: https://theovon.com \nInstagram: https://instagram.com/theovon\nFacebook: https://facebook.com/theovon\nFacebook Group: https://facebook.com/groups/thispastweekend \nTwitter",
+      "guestTags": []
     }
   ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
-      "videoId": "53leRzooW98",
-      "show": "All-In Podcast",
-      "title": "Jason Calacanis: Bitcoin Will NEVER Hit an All-Time High Again",
-      "url": "https://www.youtube.com/watch?v=53leRzooW98",
-      "date": "2027-01-01T01:30:27.000Z",
-      "image": "https://i2.ytimg.com/vi/53leRzooW98/hqdefault.jpg",
-      "desc": "Follow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linke",
-      "guestTags": [
-        "Chamath",
-        "David Sacks"
-      ]
+      "videoId": "FTGvy9Bi0SY",
+      "show": "Theo Von",
+      "title": "Theo and Gary Owen Talk NFL vs College Football",
+      "url": "https://www.youtube.com/watch?v=FTGvy9Bi0SY",
+      "date": "2027-01-01T18:09:11.000Z",
+      "image": "https://i3.ytimg.com/vi/FTGvy9Bi0SY/hqdefault.jpg",
+      "desc": "Excerpt from This Past Weekend #701 - Gary Owen\nFull Episode: https://www.youtube.com/watch?v=vvuQqGprMRY\n\nFind Theo Von:\nWebsite: https://theovon.com \nInstagram: https://instagram.com/theovon\nFacebook: https://facebook.com/theovon\nFacebook Group: https://facebook.com/groups/thispastweekend \nTwitter",
+      "guestTags": []
     }
   ],
-  "guestIndex": {
-    "Chamath": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ],
-    "David Sacks": [
-      "aHR0cHM6Ly93d3cueW91dHVi"
-    ]
-  }
+  "guestIndex": {}
 }
