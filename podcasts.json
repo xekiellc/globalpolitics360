@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2027-01-02T09:15:47.695Z",
+  "lastUpdated": "2027-01-02T12:15:52.821Z",
   "showCount": 22,
-  "episodeCount": 10,
+  "episodeCount": 11,
   "archiveCount": 14,
-  "taggedCount": 2276,
+  "taggedCount": 2278,
   "latest": [
     {
       "id": "aHR0cHM6Ly90cmFmZmljLm1l",
@@ -117,6 +117,18 @@
       "duration": "",
       "image": "https://substackcdn.com/image/fetch/$s_!XCGg!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fjohnkiriakou.substack.com%2Fimg%2Fsubstack.png",
       "desc": "Paid Sponsorship",
+      "guestTags": []
+    },
+    {
+      "id": "aHR0cHM6Ly9tYXJ0aW5zaGty",
+      "show": "Martin Shkreli",
+      "title": "SF Trip: March 2026 - Part 2: Peptides",
+      "audioUrl": "",
+      "listenUrl": "https://martinshkreli.substack.com/p/sf-trip-march-2026-part-2-peptides",
+      "date": "2026-03-17T16:23:25.000Z",
+      "duration": "",
+      "image": "https://substackcdn.com/image/fetch/$s_!ffU3!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fmartinshkreli.substack.com%2Fimg%2Fsubstack.png",
+      "desc": "trigger warning",
       "guestTags": []
     },
     {
