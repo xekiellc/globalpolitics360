@@ -1,16 +1,28 @@
 {
-  "lastUpdated": "2027-01-02T06:16:17.930Z",
+  "lastUpdated": "2027-01-02T09:15:47.695Z",
   "channelCount": 12,
-  "videoCount": 0,
+  "videoCount": 1,
   "archiveCount": 1,
-  "taggedCount": 0,
-  "latest": [],
+  "taggedCount": 29,
+  "latest": [
+    {
+      "id": "aHR0cHM6Ly93d3cueW91dHVi",
+      "videoId": "sXe49uvnlLM",
+      "show": "Shawn Ryan Show",
+      "title": "Why This Wealth Strategist Sold His Crypto 😳",
+      "url": "https://www.youtube.com/watch?v=sXe49uvnlLM",
+      "date": "2027-01-02T03:00:29.000Z",
+      "image": "https://i4.ytimg.com/vi/sXe49uvnlLM/hqdefault.jpg",
+      "desc": "Privacy Isn't Paranoia, It's Protection.\nDownload the Glacier app today: https://srs.site/glacierapp\n\nSupport the Shawn Ryan Show for $5 and get the chance to watch the shows AD FREE, with the exception of Shawn's personal reads, before they release!! Sign up here: https://www.patreon.com/VigilanceE",
+      "guestTags": []
+    }
+  ],
   "archive": [
     {
       "id": "aHR0cHM6Ly93d3cueW91dHVi",
       "videoId": "sXe49uvnlLM",
       "show": "Shawn Ryan Show",
-      "title": "Crypto Fans Are Not Going to Like This 😳",
+      "title": "Why This Wealth Strategist Sold His Crypto 😳",
       "url": "https://www.youtube.com/watch?v=sXe49uvnlLM",
       "date": "2027-01-02T03:00:29.000Z",
       "image": "https://i4.ytimg.com/vi/sXe49uvnlLM/hqdefault.jpg",

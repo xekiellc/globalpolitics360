@@ -1,10 +1,24 @@
 {
-  "lastUpdated": "2027-01-02T06:16:17.930Z",
+  "lastUpdated": "2027-01-02T09:15:47.695Z",
   "showCount": 22,
-  "episodeCount": 11,
+  "episodeCount": 10,
   "archiveCount": 14,
-  "taggedCount": 2277,
+  "taggedCount": 2276,
   "latest": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "2027 Global Threat Assessment | The Threats Facing America and the World",
+      "audioUrl": "https://traffic.megaphone.fm/APO5617744072.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/2027-Global-Threat-Assessment--The-Threats-Facing-America-and-the-World-e3vjqoo",
+      "date": "2027-01-02T04:34:28.000Z",
+      "duration": "00:56:41",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1798862996682-70b63473467fa.jpg",
+      "desc": "What threats will define 2027, and are we prepared to confront them?In this special edition of The Watch Floor, former CIA targeting officer Sarah Adams examines the global threat landscape for the year ahead, with an emphasis on U.S. homeland security and the interconnected challenges facing the international community.From al-Qaeda&#39;s external operations threat and foreign intelligence activi",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
       "show": "Breaking Points",
@@ -30,18 +44,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2604 - Joey Diaz",
-      "audioUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
-      "date": "2027-01-01T18:00:00.000Z",
-      "duration": "9150",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joey&amp;nbsp;Diaz&amp;nbsp;is a stand-up comedian, actor, and writer. He is the host of the podcast “The Church of What’s Happening Now: The New Testament” and the author of “Tremendous: The Life of a Comedy Savage.” \n\nEpisode recorded : 12/17/26www.youtube.com/@JoeyDiazwww.patreon.com/JoeyDiazwww.joeydiaz.net\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\nLe",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -118,18 +120,6 @@
       "guestTags": []
     },
     {
-      "id": "aHR0cHM6Ly9tYXJ0aW5zaGty",
-      "show": "Martin Shkreli",
-      "title": "SF Trip: March 2026 - Part 2: Peptides",
-      "audioUrl": "",
-      "listenUrl": "https://martinshkreli.substack.com/p/sf-trip-march-2026-part-2-peptides",
-      "date": "2026-03-17T16:23:25.000Z",
-      "duration": "",
-      "image": "https://substackcdn.com/image/fetch/$s_!ffU3!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fmartinshkreli.substack.com%2Fimg%2Fsubstack.png",
-      "desc": "trigger warning",
-      "guestTags": []
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuYnV6enNw",
       "show": "Danny Jones Podcast",
       "title": "Ep.14 - #1 Whisky of 2022 Part 2 of 2",
@@ -143,6 +133,20 @@
     }
   ],
   "archive": [
+    {
+      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
+      "show": "The Watch Floor (Sarah Adams)",
+      "title": "2027 Global Threat Assessment | The Threats Facing America and the World",
+      "audioUrl": "https://traffic.megaphone.fm/APO5617744072.mp3",
+      "listenUrl": "https://podcasters.spotify.com/pod/show/sarahadams-us9/episodes/2027-Global-Threat-Assessment--The-Threats-Facing-America-and-the-World-e3vjqoo",
+      "date": "2027-01-02T04:34:28.000Z",
+      "duration": "00:56:41",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46416503/46416503-1798862996682-70b63473467fa.jpg",
+      "desc": "What threats will define 2027, and are we prepared to confront them?In this special edition of The Watch Floor, former CIA targeting officer Sarah Adams examines the global threat landscape for the year ahead, with an emphasis on U.S. homeland security and the interconnected challenges facing the international community.From al-Qaeda&#39;s external operations threat and foreign intelligence activi",
+      "guestTags": [
+        "Sarah Adams"
+      ]
+    },
     {
       "id": "aHR0cHM6Ly9wb2R0cmFjLmNv",
       "show": "Breaking Points",
@@ -168,18 +172,6 @@
       "guestTags": [
         "Emily Jashinsky"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly90cmFmZmljLm1l",
-      "show": "The Joe Rogan Experience",
-      "title": "#2604 - Joey Diaz",
-      "audioUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
-      "listenUrl": "https://traffic.megaphone.fm/GLT9384942284.mp3",
-      "date": "2027-01-01T18:00:00.000Z",
-      "duration": "9150",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "desc": "Joey&amp;nbsp;Diaz&amp;nbsp;is a stand-up comedian, actor, and writer. He is the host of the podcast “The Church of What’s Happening Now: The New Testament” and the author of “Tremendous: The Life of a Comedy Savage.” \n\nEpisode recorded : 12/17/26www.youtube.com/@JoeyDiazwww.patreon.com/JoeyDiazwww.joeydiaz.net\n\n\n\nPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.\nLe",
-      "guestTags": []
     },
     {
       "id": "aHR0cHM6Ly93d3cucG9kdHJh",
@@ -317,11 +309,12 @@
     }
   ],
   "guestIndex": {
+    "Sarah Adams": [
+      "aHR0cHM6Ly90cmFmZmljLm1l",
+      "aHR0cHM6Ly9hbmNob3IuZm0v"
+    ],
     "Emily Jashinsky": [
       "aHR0cHM6Ly9kdHMucG9kdHJh"
-    ],
-    "Sarah Adams": [
-      "aHR0cHM6Ly9hbmNob3IuZm0v"
     ]
   }
 }
